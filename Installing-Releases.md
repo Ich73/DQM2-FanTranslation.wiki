@@ -70,8 +70,8 @@ Now you need to rebuild a `.cia` file that you can install on your 3DS.
 The last step is to install the `.cia` file on your 3DS.
   * Copy the file `DQM2_Edited.cia` to the folder `/cias` on the SD card of your 3DS
   * Boot the 3DS and start [FBI](https://github.com/Steveice10/FBI/tree/2.6.0)
-  * Navigate to `SD` -> `cias`
-  * Select the file `DQM2_Edited.cia`
+  * Navigate to `SD > cias`
+  * Select the file `DQM2_Edited.cia` and press `A`
   * Select `Install and delete CIA` and press `A` to confirm
   * Wait until the installation is finished
 
