@@ -3,7 +3,7 @@
   * [Developing Translations](https://github.com/Ich73/DQM2-FanTranslation/wiki/Developing-Translations)
 
 **Editing**
-  * [Editing The Banner]()
+  * [Editing the Banner]()
   * [Editing .bcfnt Files]()
   * [Editing .arc Files]()
   * [Editing .binJ Files]()
