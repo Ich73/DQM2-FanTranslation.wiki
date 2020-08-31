@@ -96,10 +96,10 @@ Then you need to send those files to the 3DS using FTP.
     * Enter `S` to send
     * Enter the folder from the `D` script (e.g. `_dist_EN`)
     * Enter `00040000000cf500` (the title ID)
-    * Enter the IP of your 3DS for the FTP connection
-    * Enter the Port for the FTP connection
-    * Enter the username for the FTP connection
-    * Enter the password for the FTP connection
+    * Enter the IP of your 3DS for the FTP connection. FTPD displays it on the top screen (e.g. **[192.168.1.1]**:5000).
+    * Enter the Port for the FTP connection. FTPD displays it on the top screen (e.g. [192.168.1.1]:**5000**).
+    * Enter the username for the FTP connection. In FTPD you can configure this in the settings by opening the Menu (Y) and selecting Settings.
+    * Enter the password for the FTP connection. This value can be configured the same way as the username can.
     * Enter `y` to start the script
     * Wait until the process is finished
 
@@ -133,15 +133,15 @@ If you want to release patches your own you can follow these steps.
       * Enter `B` to edit the banner
       * Enter `2` to rebuild the banner
     * Open the terminal
-      * Enter `xdelta -f -s banner-JA.bin banner.bin banner.xdelta`
+      * Run `xdelta -f -s banner-JA.bin banner.bin banner.xdelta`
   * Create RomFS patch
     * Go to your CIA folder (e.g. `DQM2`)
     * Run `HackingToolkit3DS.exe`
       * Enter `RFSB` to open the RomFS Builder
       * Select the `ExtractedRomFS` folder
       * Click `Go`
-      * Select the `CustomRomFS.bin` file inside your main folder (e.g. DQM2/CustomRomFS.bin)
+      * Select the `CustomRomFS.bin` file inside your main folder (e.g. `DQM2/CustomRomFS.bin`)
     * Open the terminal
-      * Enter `xdelta -f -s DecryptedRomFS.bin CustomRomFS.bin RomFS.xdelta`
+      * Run `xdelta -f -s DecryptedRomFS.bin CustomRomFS.bin RomFS.xdelta`
   * Archive patches
     * Bundle `banner.xdelta` and `RomFS.xdelta` into `Patches-<LANG>.zip`
