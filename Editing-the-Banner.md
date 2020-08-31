@@ -1,6 +1,6 @@
 The banner consists of three files. The important file is `banner.cgfx`.  
   
-The tool for editing `.cgfx` files is [Kukkii](https://github.com/IcySon55/Kuriimu). 
+The tool for editing `.cgfx` files is [Kukkii](https://github.com/IcySon55/Kuriimu).  
 The tool for viewing `.cgfx` files is [Ohana3DS](https://gbatemp.net/threads/wip-ohana3ds-tool.392576/).
 
 ### View
