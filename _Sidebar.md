@@ -3,10 +3,10 @@
   * [Developing Translations](https://github.com/Ich73/DQM2-FanTranslation/wiki/Developing-Translations)
 
 **Editing**
-  * [Editing the Banner]()
-  * [Editing .bcfnt Files]()
-  * [Editing .arc Files]()
-  * [Editing .binJ Files]()
+  * [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner)
+  * [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files)
+  * [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files)
+  * [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files)
 
 **Progress**
   * `DE` [German](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-DE-(German))
