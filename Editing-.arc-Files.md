@@ -16,9 +16,9 @@ You need:
 ### Extract Archives
 The first step is to make sure _all_ `.arc` files are located in every's language folder. For that we copy the original files and apply all patches (again).
   * Repeat this for all `<LANG>` you want to edit (e.g. `EN`)
-    * Go to `DQM2-Translation/Layout_JA` and copy all `.arc` files
+    * Go to `DQM2-Translation/Layout_JA` and copy all files
     * Go to `DQM2-Translation/Layout_<LANG>` and paste
-    * Go to `DQM2-Translation/NaviMap_JA` and copy all `.arc` files
+    * Go to `DQM2-Translation/NaviMap_JA` and copy all files
     * Go to `DQM2-Translation/NaviMap_<LANG>` and paste
   * Run `TranslationToolkit.exe`
     * Enter `AP` to apply all patches
