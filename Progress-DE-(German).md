@@ -72,3 +72,4 @@ _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information r
 | `Y_button_04.bclim` | `100%` | 🗸 |
 | `Y_button_08.bclim` |   `0%` | what does that say? |
 | `Y_button_09.bclim` | `100%` | 🗸 |
+| ... | ... | |
