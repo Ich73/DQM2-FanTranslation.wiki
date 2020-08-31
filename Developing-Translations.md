@@ -6,6 +6,7 @@ Navigation:
   3. [Editing Files](#editing-files)
   4. [Game Patching](#game-patching)
   5. [Contributing](#contributing)
+  6. [Releasing Patches](#releasing-patches)
 
 ## Prerequisites
 You need:
@@ -44,6 +45,7 @@ The next step is to extract the `.cia`.
     * When asked to decompress the `code.bin` file, answer `n`
     * Wait until the process is finished
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
+  * Copy the file `ExtractedExeFS/banner.bin` to the root of your translation folder (e.g. `DQM2-Translation`) and rename it to `banner-JA.bin`
 
 ### The Translation
 Now it is time to prepare your workspace.
@@ -113,3 +115,33 @@ You can use the `Translation Toolkit` to create all needed patches for your comm
     * Wait until the process finishes
 
 Now all patches were created and you can commit the changes and create a pull request.
+
+## Releasing Patches
+If you want to release patches your own you can follow these steps.
+  * Distribute files
+    * Go to your translation folder (e.g. `DQM2-Translation`)
+    * Run `TranslationToolkit.exe`
+      * Enter `D` to distribute
+      * Enter the language you want to distribute (e.g. `EN` _or_ `DE,EN`)
+      * Enter the destination folder (e.g. `_dist_EN` _or_ `_dist_DE_EN`)
+      * Enter `y` to start the script
+      * Wait until the process is finished
+    * Copy all contents from the output folder (e.g. `_dist_EN`) to your CIA folder (e.g. `DQM2`) and override them
+  * Create banner patch
+    * Go to your CIA folder (e.g. `DQM2`)
+    * Run `HackingToolkit3DS.exe`
+      * Enter `B` to edit the banner
+      * Enter `2` to rebuild the banner
+    * Open the terminal
+      * Enter `xdelta -f -s banner-JA.bin banner.bin banner.xdelta`
+  * Create RomFS patch
+    * Go to your CIA folder (e.g. `DQM2`)
+    * Run `HackingToolkit3DS.exe`
+      * Enter `RFSB` to open the RomFS Builder
+      * Select the `ExtractedRomFS` folder
+      * Click `Go`
+      * Select the `CustomRomFS.bin` file inside your main folder (e.g. DQM2/CustomRomFS.bin)
+    * Open the terminal
+      * Enter `xdelta -f -s DecryptedRomFS.bin CustomRomFS.bin RomFS.xdelta`
+  * Archive patches
+    * Bundle `banner.xdelta` and `RomFS.xdelta` into `Patches-<LANG>.zip`
