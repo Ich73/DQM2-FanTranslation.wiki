@@ -3,6 +3,7 @@ These instructions show you how to install a [release](https://github.com/Ich73/
 ## Prerequisites
 You need:
   * a 3DS with CFW (see [3DS Hacks Guide](https://3ds.hacks.guide/))
+    * including [FBI](https://github.com/Steveice10/FBI/tree/2.6.0)
   * a [release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) you want to install
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
@@ -69,7 +70,7 @@ Now you need to rebuild a `.cia` file that you can install on your 3DS.
 ## Installing
 The last step is to install the `.cia` file on your 3DS.
   * Copy the file `DQM2_Edited.cia` to the folder `/cias` on the SD card of your 3DS
-  * Boot the 3DS and start [FBI](https://github.com/Steveice10/FBI/tree/2.6.0)
+  * Boot the 3DS and start FBI
   * Navigate to `SD > cias`
   * Select the file `DQM2_Edited.cia` and press `A`
   * Select `Install and delete CIA` and press `A` to confirm
