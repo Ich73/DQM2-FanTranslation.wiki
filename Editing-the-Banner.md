@@ -15,7 +15,8 @@ The tool for editing `.cgfx` files is [Kukkii](https://github.com/IcySon55/Kurii
     * Click `Save`
 
 ### Edit
-You can edit the png file with an image editor of your choice. It should support transparency. I recommend checking out [GIMP](https://www.gimp.org/).
+You can edit the png file with an image editor of your choice. It has to support transparency.  
+I recommend checking out [GIMP](https://www.gimp.org/).
 
 ### Archive
   * Run `Kukkii.exe`
