@@ -9,8 +9,8 @@
   * [Editing .binJ Files]()
 
 **Progress**
-  * `DE` [German]()
-  * `EN` [English]()
-  * `ES` [Spanish]()
-  * `FR` [French]()
-  * `IT` [Italian]()
+  * `DE` [German](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-DE-(German))
+  * `EN` [English](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-EN-(English))
+  * `ES` [Spanish](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-ES-(Spanish))
+  * `FR` [French](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-FR-(French))
+  * `IT` [Italian](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-IT-(Italian))
