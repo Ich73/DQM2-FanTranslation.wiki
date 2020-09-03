@@ -36,7 +36,7 @@
 | File | Progress | Comment |
 | ---- | -------- | ------- |
 | `FontDefault.bcfnt` | `100%` | 🗸 |
-| `FontLarge.bcfnt`   |   `0%` | - |
+| `FontLarge.bcfnt`   | `100%` | 🗸 |
 
 ## `Layout` & `NaviMap`
 _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
