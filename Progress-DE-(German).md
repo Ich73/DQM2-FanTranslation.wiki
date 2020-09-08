@@ -26,6 +26,11 @@
 | `msg_traveler.binJ`     | `0/95 (0%)`       | - |
 | `msg_wifi.binJ`         | `0/372 (0%)`      | - |
 
+## `Event`
+| File | Progress | Comment |
+| ---- | -------- | ------- |
+| ... | ... | ... |
+
 ## `Banner`
 | File | Progress | Comment |
 | ---- | -------- | ------- |
