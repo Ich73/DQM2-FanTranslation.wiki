@@ -55,6 +55,7 @@ Now it is time to prepare your workspace.
     * Extract the archive to an empty folder different from the CIA folder (e.g. `DQM2-Translation`)
   * Copy the contents of the following folders from your CIA folder (e.g. `DQM2`) to your translation folder (e.g. `DQM2-Translation`) and rename them as follows
     * `ExtractedBanner` -> `Banner_JA`
+    * `ExtractedRomFS/data/Event` -> `Event_JA`
     * `ExtractedRomFS/data/Font` -> `Font_JA`
     * `ExtractedRomFS/data/Layout` -> `Layout_JA`
     * `ExtractedRomFS/data/Message` -> `Message_JA`
@@ -72,11 +73,12 @@ This gives you the basic structure of your workspace. To apply the latests patch
 Skip this if you just want to install the latest translations.  
   
 The content of the folders is as follows:
-  * `Banner` contains the logo that is shown on the top screen in the 3DS home menu (see [Editing the Banner]())
-  * `Font` contains the `.bcfnt` fonts that are used in game (see [Editing .bcfnt Files]())
-  * `Layout` contains `.arc` archives storing `.bclim` images for icons, pictures, frames, etc. (see [Editing .arc Files]())
-  * `Message` contains `.binJ` files storing texts that can be edited using [BinJ Editor](https://github.com/Ich73/BinJEditor) (see [Editing .binJ Files]())
-  * `NaviMap` contains `.arc` archives storing `.bclim` images for icons, pictures, frames, etc. (see [Editing .arc Files]())
+  * `Banner` contains the logo that is shown on the top screen in the 3DS home menu (see [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner))
+  * `Event` contains `.e` files storing the story and dialog texts (see [Editing .e Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.e-Files))
+  * `Font` contains the `.bcfnt` fonts that are used in game (see [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files))
+  * `Layout` contains `.arc` archives storing `.bclim` images for icons, pictures, frames, etc. (see [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files))
+  * `Message` contains `.binJ` files storing texts that can be edited using [BinJ Editor](https://github.com/Ich73/BinJEditor) (see [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files))
+  * `NaviMap` contains `.arc` archives storing `.bclim` images for icons, pictures, frames, etc. (see [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files))
 
 ## Game Patching
 This is done by using two scripts from the `Translation Toolkit`.  
