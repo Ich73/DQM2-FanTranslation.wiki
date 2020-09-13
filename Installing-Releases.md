@@ -5,7 +5,7 @@ You need:
   * a 3DS with CFW (see [3DS Hacks Guide](https://3ds.hacks.guide/))
     * including [FBI](https://github.com/Steveice10/FBI)
   * a [release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) you want to install
-  * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9)
+  * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
 ## Setup
