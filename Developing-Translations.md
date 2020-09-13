@@ -17,7 +17,7 @@ You need:
     * using Git via this URL `https://github.com/Ich73/DQM2-FanTranslation.git` (required for contributing)
     * _OR_ by downloading a [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip)
   * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit)
-  * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9)
+  * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
 To patch games you need to enable game patching in Luma.
