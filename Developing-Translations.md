@@ -37,6 +37,10 @@ First you need to obtain a `.cia` file of the game. This can be done as follows 
   * Your `.cia` file will be in the `/gm9/out` folder on the SD card
 
 The next step is to extract the `.cia`.
+  * Install Hacking Toolkit by running `SetupUS.exe` from the previously downloaded `Hacking Toolkit V9`
+    * Click `Install`
+    * Click `Next >`
+    * Click `Finish`
   * Copy the `.cia` file from the SD card to your computer inside an empty folder and name it something short (e.g. `DQM2/DQM2.cia`)
   * Copy `HackingToolkit3DS.exe` from the previously downloaded `Hacking Toolkit V9` inside that folder
   * Run `HackingToolkit3DS.exe`
