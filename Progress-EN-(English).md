@@ -1,8 +1,8 @@
 ## `Message`
 | File | Progress | Comment |
 | ---- | -------- | ------- |
-| `msg_actionhelp.binJ`   | `144/288 (50%)`    | some descriptions |
-| `msg_actionname.binJ`   | `271/361 (75%)`    | some action names |
+| `msg_actionhelp.binJ`   | `288/288 (100%)`   | 🗸 |
+| `msg_actionname.binJ`   | `361/361 (100%)`   | 🗸 |
 | `msg_battle.binJ`       | `138/152 (90%)`    | most messages |
 | `msg_common.binJ`       | `19/19 (100%)`     | 🗸 |
 | `msg_countryname.binJ`  | `297/494 (60%)`    | ? |
@@ -10,19 +10,19 @@
 | `msg_cross.binJ`        | `114/230 (49%)`    | ? |
 | `msg_eggname.binJ`      | `62/62 (100%)`     | 🗸 |
 | `msg_event.binJ`        | `28/28 (100%)`     | 🗸 |
-| `msg_field.binJ`        | `152/397 (38%)`    | some messages, some location names |
-| `msg_itemhelp.binJ`     | `130/546 (23%)`    | ? |
-| `msg_itemname.binJ`     | `237/550 (43%)`    | ? |
-| `msg_key.binJ`          | `0/1658 (0%)`      | - |
+| `msg_field.binJ`        | `285/397 (71%)`    | some messages, many location names |
+| `msg_itemhelp.binJ`     | `250/546 (45%)`    | basic items |
+| `msg_itemname.binJ`     | `550/550 (100%)`   | 🗸 |
+| `msg_key.binJ`          | `1639/1658 (0%)`   | almost complete |
 | `msg_library.binJ`      | `286/549 (52%)`    | menu and ? |
-| `msg_menu.binJ`         | `1371/1947 (70%)`  | menu and ? |
+| `msg_menu.binJ`         | `1374/1947 (70%)`  | menu and ? |
 | `msg_monhelp.binJ`      | `0/816 (0%)`       | - |
-| `msg_monstername.binJ`  | `931/1012 (91%)`   | most monster names |
+| `msg_monstername.binJ`  | `1012/1012 (100%)` | 🗸 |
 | `msg_playerjob.binJ`    | `10/10 (100%)`     | 🗸 |
-| `msg_skillname.binJ`    | `291/384 (75%)`    | ? |
+| `msg_skillname.binJ`    | `303/384 (78%)`    | many skills |
 | `msg_suddennet.binJ`    | `18/83 (21%)`      | ? |
 | `msg_taiseiname.binJ`   | `0/38 (0%)`        | - |
-| `msg_tokusei.binJ`      | `215/334 (64%)`    | ? |
+| `msg_tokusei.binJ`      | `334/334 (100%)`   | 🗸 |
 | `msg_traveler.binJ`     | `52/95 (54%)`      | ? |
 | `msg_wifi.binJ`         | `223/372 (59%)`    | ? |
 
