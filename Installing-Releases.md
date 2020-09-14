@@ -9,6 +9,7 @@ You need:
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
 ## Setup
+_Important:_ The previous version of this instruction had a small error. You need to delete your old folder and redo the setup.  
 The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
   
 First you need to obtain a `.cia` file of the game. This can be done as follows when you own a copy of the original japanese game (inspired by [this guide](https://gist.github.com/PixelSergey/73d0a4bc1437dbaa53a1d1ce849fdda1)).
