@@ -11,8 +11,8 @@
 | `msg_eggname.binJ`      | `62/62 (100%)`    | 🗸 |
 | `msg_event.binJ`        | `28/28 (100%)`    | 🗸 |
 | `msg_field.binJ`        | `58/397 (14%)`    | controls, some locations and receive item messages |
-| `msg_itemhelp.binJ`     | `0/546 (0%)`      | - |
-| `msg_itemname.binJ`     | `0/550 (0%)`      | - |
+| `msg_itemhelp.binJ`     | `71/546 (13%)`    | some items |
+| `msg_itemname.binJ`     | `76/550 (13%)`    | some items |
 | `msg_key.binJ`          | `0/1658 (0%)`     | - |
 | `msg_library.binJ`      | `171/549 (31%)`   | menu and stat-boost skills |
 | `msg_menu.binJ`         | `765/1947 (39%)`  | menu and game start |
@@ -22,7 +22,7 @@
 | `msg_skillname.binJ`    | `0/384 (0%)`      | - |
 | `msg_suddennet.binJ`    | `0/83 (0%)`       | - |
 | `msg_taiseiname.binJ`   | `0/38 (0%)`       | - |
-| `msg_tokusei.binJ`      | `0/334 (0%)`      | - |
+| `msg_tokusei.binJ`      | `66/334 (19%)`    | only stat boosts |
 | `msg_traveler.binJ`     | `0/95 (0%)`       | - |
 | `msg_wifi.binJ`         | `0/372 (0%)`      | - |
 
