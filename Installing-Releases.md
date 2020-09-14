@@ -33,6 +33,7 @@ The next step is to extract the `.cia`.
     * When asked to decompress the `code.bin` file, answer `n`
     * Wait until the process is finished
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
+  * Copy `banner.bin` from the folder `ExtractedExeFS` to your main folder and name it `banner-JA.bin` (e.g. `DQM2/banner-JA.bin`)
 
 ## Patching
 First you need to unpack the previously downloaded release file.
@@ -44,11 +45,10 @@ The next step is to apply the patches.
   * Patching the banner
     * Run `xdeltaUI.exe` from the previously downloaded `xdelta UI`
       * Select `Patch`: `banner.xdelta` from the zip archive
-      * Select `Source File`: `banner.bin` inside `ExtractedExeFS`
-      * Select `Output File`: `banner.bin` inside your main folder (e.g. `DQM2/banner.bin`)
+      * Select `Source File`: `banner-JA.bin` inside your main folder (e.g. `DQM2/banner-JA.bin`)
+      * Select `Output File`: `banner.bin` inside the `ExtractedExeFS` folder to override it (e.g. `DQM2/ExtractedExeFS/banner.bin`)
       * Click `Patch`
-    * Copy `banner.bin` from your main folder (e.g. `DQM2/banner.bin`) to the `ExtractedExeFS` folder and override the file
-  * Patching RomFS
+ * Patching RomFS
     * Run `xdeltaUI.exe`
       * Select `Patch`: `RomFS.xdelta` from the zip archive
       * Select `Source File`: `DecryptedRomFS.bin` inside your main folder (e.g. `DQM2/DecryptedRomFS.bin`)
