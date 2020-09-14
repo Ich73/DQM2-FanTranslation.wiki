@@ -1,5 +1,6 @@
 **Setup/Installation**
   * [Installing Releases](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-Releases)
+  * [Installing LayeredFS](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-LayeredFS)
   * [Developing Translations](https://github.com/Ich73/DQM2-FanTranslation/wiki/Developing-Translations)
 
 **Editing**
