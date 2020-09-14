@@ -3,10 +3,11 @@ These instructions show you how to use this repository for contributing to this 
 Navigation:
   1. [Prerequisites](#prerequisites)
   2. [Setup Workspace](#setup-workspace)
-  3. [Editing Files](#editing-files)
-  4. [Game Patching](#game-patching)
-  5. [Contributing](#contributing)
-  6. [Releasing Patches](#releasing-patches)
+  3. [Updating Workspace](#updating-workspace)
+  4. [Editing Files](#editing-files)
+  5. [Game Patching](#game-patching)
+  6. [Contributing](#contributing)
+  7. [Releasing Patches](#releasing-patches)
 
 ## Prerequisites
 You need:
@@ -73,6 +74,21 @@ This gives you the basic structure of your workspace. To apply the latests patch
     * Enter `y` to start the script
     * Wait until the process is finished
 
+## Updating Workspace
+_Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.
+
+Now it is time to update your workspace.
+  * _If_ you got the data from this repository using Git
+    * Pull the latest commits and enter your translation folder (e.g. `DQM2-Translation`)
+  * _If_ you got the data using a zip archive
+    * Extract the new [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip) to your translation folder (e.g. `DQM2-Translation`)
+
+To apply the latests patches do the following.
+  * Run `TranslationToolkit.exe`
+    * Enter `AP` to apply all patches
+    * Enter `y` to start the script
+    * Wait until the process is finished
+
 ## Editing Files
 Skip this if you just want to install the latest translations.  
   
@@ -123,6 +139,8 @@ You can use the `Translation Toolkit` to create all needed patches for your comm
 Now all patches were created and you can commit the changes and create a pull request.
 
 ## Releasing Patches
+_Note:_ This step is only required if you want to create patches like I do for the releases your own.
+
 If you want to release patches your own you can follow these steps.
   * Distribute files
     * Go to your translation folder (e.g. `DQM2-Translation`)
