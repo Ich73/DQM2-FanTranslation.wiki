@@ -35,6 +35,7 @@ The next step is to extract the `.cia`.
     * Wait until the process is finished
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
   * Copy `banner.bin` from the folder `ExtractedExeFS` to your main folder and name it `banner-JA.bin` (e.g. `DQM2/banner-JA.bin`)
+  * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
 ## Patching
 First you need to unpack the previously downloaded release file.
