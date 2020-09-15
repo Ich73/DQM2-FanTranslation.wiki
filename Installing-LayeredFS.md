@@ -67,6 +67,7 @@ This gives you the basic structure of your workspace. To apply the latests patch
     * Wait until the process is finished
 
 ## Updating Workspace
+_Important:_ If you had version 0.2.0 installed, you need to delete the `FontLarge.bcfnt` and `FontLarge.bcfnt.xdelta` files from the folder `Font`.  
 _Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.
 
 Now it is time to update your workspace.
