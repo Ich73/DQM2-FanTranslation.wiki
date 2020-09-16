@@ -9,7 +9,7 @@ You need:
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
 ## Setup
-_Important:_ The previous version of these instructions (release v0.1.0) had a small error. You need to delete your old main folder and redo the setup.  
+**_Important:_ The previous version of these instructions (release v0.1.0) had a small error. You need to delete your old main folder and redo the setup.**  
 _Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
   
 First you need to obtain a `.cia` file of the game. This can be done as follows when you own a copy of the original japanese game (inspired by [this guide](https://gist.github.com/PixelSergey/73d0a4bc1437dbaa53a1d1ce849fdda1)).
@@ -38,6 +38,8 @@ The next step is to extract the `.cia`.
   * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
 ## Patching
+**_Important:_ The previous version of these instructions (release v0.1.0) had a small error. You need to delete your old main folder and redo the setup.**  
+
 First you need to unpack the previously downloaded release file.
   * Copy the downloaded `Patches-<XY>.zip` file to the folder (e.g. `DQM2/Patches-<XY>.zip`)
   * Extract the archive
@@ -74,6 +76,8 @@ Now you need to rebuild a `.cia` file that you can install on your 3DS.
     * Wait until the process is finished
 
 ## Installing
+_Note:_ To avoid losing your save file, I recommend taking a backup of your save using [Checkpoint](https://github.com/FlagBrew/Checkpoint) before installing the game.  
+  
 The last step is to install the `.cia` file on your 3DS.
   * Copy the file `DQM2_Edited.cia` to the folder `/cias` on the SD card of your 3DS
   * Boot the 3DS and start FBI
