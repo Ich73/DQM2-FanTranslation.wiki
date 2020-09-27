@@ -11,6 +11,7 @@
   * [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files)
 
 **Progress**
+  * [Known Bugs](https://github.com/Ich73/DQM2-FanTranslation/wiki/Bugs)
   * `DE` [German](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-DE-(German))
   * `EN` [English](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-EN-(English))
   * `ES` [Spanish](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-ES-(Spanish))
