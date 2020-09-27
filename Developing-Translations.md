@@ -15,8 +15,8 @@ You need:
     * including [Luma](https://github.com/LumaTeam/Luma3DS)
     * including an FTP Server, I recommend [FTPD](https://github.com/mtheall/ftpd)
   * the data from this repository
-    * using Git via this URL `https://github.com/Ich73/DQM2-FanTranslation.git` (required for contributing)
-    * _OR_ by downloading a [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip)
+    * by downloading a [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip)
+    * _OR_ using Git via this URL `https://github.com/Ich73/DQM2-FanTranslation.git`
   * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit)
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
@@ -91,8 +91,6 @@ To apply the latests patches do the following.
     * Wait until the process is finished
 
 ## Editing Files
-Skip this if you just want to install the latest translations.  
-  
 The content of the folders is as follows:
   * `Banner` contains the logo that is shown on the top screen in the 3DS home menu (see [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner))
   * `Event` contains `.e` files storing the story and dialog texts (see [Editing .e Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.e-Files))
@@ -129,15 +127,15 @@ Then you need to send those files to the 3DS using FTP.
 You can now start the game with the patched files.
 
 ## Contributing
-This step requires that you create a fork of this project, push the files there and create a pull request. You'll find lots of resources explaining this.  
+You can either contribute by sending me the modified files directly _OR_ by creating a fork of this project and a doing a pull request after modifying the files.  
   
-You can use the `Translation Toolkit` to create all needed patches for your commit.
+Use the `Translation Toolkit` to create all needed patches for your commit.
   * Run `TranslationToolkit.exe`
     * Enter `CP` to create all patches
     * Enter `y` to start the script
     * Wait until the process finishes
 
-Now all patches were created and you can commit the changes and create a pull request.
+Now all patches were created and you can send them to me _OR_ commit the changes and create a pull request.
 
 ## Releasing Patches
 _Note:_ This step is only required if you want to create patches like I do for the releases your own.
