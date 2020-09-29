@@ -1,48 +1,47 @@
 ## `Message`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| `msg_actionhelp.binJ`   | `3/288 (1%)`      | only for Angriff, Abwehr and Konzentration |
-| `msg_actionname.binJ`   | `8/361 (2%)`      | only Angriff, Abwehr and Konzentration |
-| `msg_battle.binJ`       | `136/152 (89%)`   | a few messages missing |
-| `msg_common.binJ`       | `19/19 (100%)`    | 🗸 |
-| `msg_countryname.binJ`  | `0/494 (0%)`      | - |
-| `msg_createcustom.binJ` | `0/316 (0%)`      | - |
-| `msg_cross.binJ`        | `0/230 (0%)`      | - |
-| `msg_eggname.binJ`      | `62/62 (100%)`    | 🗸 |
-| `msg_event.binJ`        | `28/28 (100%)`    | 🗸 |
-| `msg_field.binJ`        | `257/397 (64%)`   | all locations and some messages |
-| `msg_itemhelp.binJ`     | `71/546 (13%)`    | some items |
-| `msg_itemname.binJ`     | `76/550 (13%)`    | some items |
-| `msg_key.binJ`          | `1443/1658 (87%)` | all titles, most messages and all fixed key names |
-| `msg_library.binJ`      | `275/549 (50%)`   | locations, menus and stat-boost skills |
-| `msg_menu.binJ`         | `832/1947 (42%)`  | basic menus |
-| `msg_monhelp.binJ`      | `0/816 (0%)`      | - |
-| `msg_monstername.binJ`  | `561/1012 (54%)`  | some monsternames |
-| `msg_playerjob.binJ`    | `10/10 (100%)`    | 🗸 |
-| `msg_skillname.binJ`    | `0/384 (0%)`      | - |
-| `msg_suddennet.binJ`    | `0/83 (0%)`       | - |
-| `msg_taiseiname.binJ`   | `0/38 (0%)`       | - |
-| `msg_tokusei.binJ`      | `66/334 (19%)`    | only stat boosts |
-| `msg_traveler.binJ`     | `0/95 (0%)`       | - |
-| `msg_wifi.binJ`         | `0/372 (0%)`      | - |
-| **Total**               | `3847/10741 (35%)`| - |
+| File                    | Progress           | Done   | Comment |
+| ----------------------- | ------------------ | :----: | ------- |
+| `msg_actionhelp.binJ`   | `3/288 (1%)`       |        | only for Angriff, Abwehr and Konzentration |
+| `msg_actionname.binJ`   | `8/361 (2%)`       |        | only Angriff, Abwehr and Konzentration |
+| `msg_battle.binJ`       | `136/152 (89%)`    |        | a few messages missing |
+| `msg_common.binJ`       | `19/19 (100%)`     | 🗸      | |
+| `msg_countryname.binJ`  | `0/494 (0%)`       |        | |
+| `msg_createcustom.binJ` | `0/316 (0%)`       |        | |
+| `msg_cross.binJ`        | `0/230 (0%)`       |        | |
+| `msg_eggname.binJ`      | `62/62 (100%)`     | 🗸      | |
+| `msg_event.binJ`        | `28/28 (100%)`     | 🗸      | |
+| `msg_field.binJ`        | `257/397 (64%)`    |        | all locations and some messages |
+| `msg_itemhelp.binJ`     | `71/546 (13%)`     |        | some items |
+| `msg_itemname.binJ`     | `76/550 (13%)`     |        | some items |
+| `msg_key.binJ`          | `1443/1658 (87%)`  |        | all titles, most messages and all fixed key names |
+| `msg_library.binJ`      | `275/549 (50%)`    |        | locations, menus and stat-boost skills |
+| `msg_menu.binJ`         | `832/1947 (42%)`   |        | basic menus |
+| `msg_monhelp.binJ`      | `0/816 (0%)`       |        | |
+| `msg_monstername.binJ`  | `561/1012 (55%)`   |        | some monsternames |
+| `msg_playerjob.binJ`    | `10/10 (100%)`     | 🗸      | |
+| `msg_skillname.binJ`    | `0/384 (0%)`       |        | |
+| `msg_suddennet.binJ`    | `0/83 (0%)`        |        | |
+| `msg_taiseiname.binJ`   | `0/38 (0%)`        |        | |
+| `msg_tokusei.binJ`      | `66/334 (19%)`     |        | only stat boosts |
+| `msg_traveler.binJ`     | `0/95 (0%)`        |        | |
+| `msg_wifi.binJ`         | `0/372 (0%)`       |        | |
+| **Total**               | `3847/10741 (35%)` | `4/24` | |
 
 ## `Event`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| ... | ... | ... |
+| File | Progress | Done | Comment |
+| ---- | -------- | :--: | ------- |
+| ... | ... | ... | |
 
 ## `Banner`
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `banner.cgfx` | 🗸 | 🗸 |
-| ... | ... | ... |
+| `banner.cgfx` | 🗸 | |
 
 ## `Font`
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `FontDefault.bcfnt` | 🗸 | 🗸 |
-| `FontLarge.bcfnt`   | 🗸 | 🗸 |
+| `FontDefault.bcfnt` | 🗸 | use `M`, `R` and `G` for monster sizes |
+| `FontLarge.bcfnt`   | 🗸 | |
 
 ## `Layout` & `NaviMap`
 _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
