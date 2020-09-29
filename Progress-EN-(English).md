@@ -1,48 +1,47 @@
 ## `Message`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| `msg_actionhelp.binJ`   | `288/288 (100%)`   | 🗸 |
-| `msg_actionname.binJ`   | `361/361 (100%)`   | 🗸 |
-| `msg_battle.binJ`       | `143/152 (90%)`    | most messages |
-| `msg_common.binJ`       | `19/19 (100%)`     | 🗸 |
-| `msg_countryname.binJ`  | `494/494 (100%)`   | 🗸 |
-| `msg_createcustom.binJ` | `0/316 (0%)`       | - |
-| `msg_cross.binJ`        | `114/230 (49%)`    | ? |
-| `msg_eggname.binJ`      | `62/62 (100%)`     | 🗸 |
-| `msg_event.binJ`        | `28/28 (100%)`     | 🗸 |
-| `msg_field.binJ`        | `341/397 (85%)`    | all locations and some messages |
-| `msg_itemhelp.binJ`     | `545/546 (99%)`    | almost complete |
-| `msg_itemname.binJ`     | `550/550 (100%)`   | 🗸 |
-| `msg_key.binJ`          | `1657/1658 (99%)`  | almost complete |
-| `msg_library.binJ`      | `543/549 (98%)`    | almost complete |
-| `msg_menu.binJ`         | `1477/1947 (75%)`  | basic menus |
-| `msg_monhelp.binJ`      | `0/816 (0%)`       | - |
-| `msg_monstername.binJ`  | `1012/1012 (100%)` | 🗸 |
-| `msg_playerjob.binJ`    | `10/10 (100%)`     | 🗸 |
-| `msg_skillname.binJ`    | `381/384 (99%)`    | almost complete |
-| `msg_suddennet.binJ`    | `18/83 (21%)`      | ? |
-| `msg_taiseiname.binJ`   | `38/38 (100%)`     | 🗸 |
-| `msg_tokusei.binJ`      | `334/334 (100%)`   | 🗸 |
-| `msg_traveler.binJ`     | `93/95 (97%)`      | almost complete |
-| `msg_wifi.binJ`         | `245/372 (65%)`    | basic menus |
-| **Total**               | `8753/10741 (81%)` | - |
+| File                    | Progress           | Done   | Comment |
+| ----------------------- | ------------------ | :----: | ------- |
+| `msg_actionhelp.binJ`   | `288/288 (100%)`   | 🗸      | |
+| `msg_actionname.binJ`   | `361/361 (100%)`   | 🗸      | |
+| `msg_battle.binJ`       | `143/152 (94%)`    |        | most messages |
+| `msg_common.binJ`       | `19/19 (100%)`     | 🗸      | |
+| `msg_countryname.binJ`  | `494/494 (100%)`   | 🗸      | |
+| `msg_createcustom.binJ` | `0/316 (0%)`       |        | |
+| `msg_cross.binJ`        | `114/230 (49%)`    |        | |
+| `msg_eggname.binJ`      | `62/62 (100%)`     | 🗸      | |
+| `msg_event.binJ`        | `28/28 (100%)`     | 🗸      | |
+| `msg_field.binJ`        | `341/397 (85%)`    |        | all locations and some messages |
+| `msg_itemhelp.binJ`     | `545/546 (99%)`    |        | almost complete |
+| `msg_itemname.binJ`     | `550/550 (100%)`   | 🗸      | |
+| `msg_key.binJ`          | `1657/1658 (99%)`  |        | almost complete |
+| `msg_library.binJ`      | `543/549 (98%)`    |        | almost complete |
+| `msg_menu.binJ`         | `1477/1947 (75%)`  |        | basic menus |
+| `msg_monhelp.binJ`      | `0/816 (0%)`       |        | |
+| `msg_monstername.binJ`  | `1012/1012 (100%)` | 🗸      | |
+| `msg_playerjob.binJ`    | `10/10 (100%)`     | 🗸      | |
+| `msg_skillname.binJ`    | `381/384 (99%)`    |        | almost complete |
+| `msg_suddennet.binJ`    | `18/83 (21%)`      |        | |
+| `msg_taiseiname.binJ`   | `38/38 (100%)`     | 🗸      | |
+| `msg_tokusei.binJ`      | `334/334 (100%)`   | 🗸      | |
+| `msg_traveler.binJ`     | `93/95 (97%)`      |        | almost complete |
+| `msg_wifi.binJ`         | `245/372 (65%)`    |        | basic menus |
+| **Total**               | `8753/10741 (81%)` | `11/24` | |
 
 ## `Event`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| ... | ... | ... |
+| File | Progress | Done | Comment |
+| ---- | -------- | :--: | ------- |
+| ... | ... | ... | |
 
 ## `Banner`
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `banner.cgfx` | 🗸 | 🗸 |
-| ... | ... | ... |
+| `banner.cgfx` | 🗸 | |
 
 ## `Font`
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `FontDefault.bcfnt` | 🗸 | 🗸 |
-| `FontLarge.bcfnt`   | 🗸 | 🗸 |
+| `FontDefault.bcfnt` | 🗸 | use `P`, `H` and `G` for monster sizes |
+| `FontLarge.bcfnt`   | 🗸 | |
 
 ## `Layout` & `NaviMap`
 _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
