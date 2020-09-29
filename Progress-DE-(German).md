@@ -28,8 +28,8 @@
 | **Total**               | `3847/10741 (35%)`| - |
 
 ## `Event`
-| File | Status | Comment |
-| ---- | ------ | ------- |
+| File | Progress | Comment |
+| ---- | -------- | ------- |
 | ... | ... | ... |
 
 ## `Banner`
