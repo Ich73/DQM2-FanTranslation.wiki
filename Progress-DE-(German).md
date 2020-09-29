@@ -10,14 +10,14 @@
 | `msg_cross.binJ`        | `0/230 (0%)`      | - |
 | `msg_eggname.binJ`      | `62/62 (100%)`    | 🗸 |
 | `msg_event.binJ`        | `28/28 (100%)`    | 🗸 |
-| `msg_field.binJ`        | `58/397 (14%)`    | controls, some locations and receive item messages |
+| `msg_field.binJ`        | `257/397 (64%)`   | all locations and some messages |
 | `msg_itemhelp.binJ`     | `71/546 (13%)`    | some items |
 | `msg_itemname.binJ`     | `76/550 (13%)`    | some items |
-| `msg_key.binJ`          | `0/1658 (0%)`     | - |
-| `msg_library.binJ`      | `171/549 (31%)`   | menu and stat-boost skills |
-| `msg_menu.binJ`         | `765/1947 (39%)`  | menu and game start |
+| `msg_key.binJ`          | `1443/1658 (87%)` | all titles, most messages and all fixed key names |
+| `msg_library.binJ`      | `275/549 (50%)`   | locations, menus and stat-boost skills |
+| `msg_menu.binJ`         | `832/1947 (42%)`  | basic menus |
 | `msg_monhelp.binJ`      | `0/816 (0%)`      | - |
-| `msg_monstername.binJ`  | `552/1012 (54%)`  | some monsternames |
+| `msg_monstername.binJ`  | `561/1012 (54%)`  | some monsternames |
 | `msg_playerjob.binJ`    | `10/10 (100%)`    | 🗸 |
 | `msg_skillname.binJ`    | `0/384 (0%)`      | - |
 | `msg_suddennet.binJ`    | `0/83 (0%)`       | - |
@@ -25,56 +25,38 @@
 | `msg_tokusei.binJ`      | `66/334 (19%)`    | only stat boosts |
 | `msg_traveler.binJ`     | `0/95 (0%)`       | - |
 | `msg_wifi.binJ`         | `0/372 (0%)`      | - |
+| **Total**               | `3847/10741 (35%)`| - |
 
 ## `Event`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
+| File | Status | Comment |
+| ---- | ------ | ------- |
 | ... | ... | ... |
 
 ## `Banner`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| `banner.cgfx` | ~ | done, but can be improved (& `title_up_logo.bclim`) |
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `banner.cgfx` | 🗸 | 🗸 |
 | ... | ... | ... |
 
 ## `Font`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| `FontDefault.bcfnt` | `100%` | 🗸 |
-| `FontLarge.bcfnt`   | `100%` | 🗸 |
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `FontDefault.bcfnt` | 🗸 | 🗸 |
+| `FontLarge.bcfnt`   | 🗸 | 🗸 |
 
 ## `Layout` & `NaviMap`
 _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| `16_gold_G.bclim` | `100%` | 🗸 match design of `EXP.bclim` |
-| `attention_low.bclim` | `100%` | 🗸 |
-| `attention_up.bclim`  | `100%` | 🗸 |
-| `df_lv.bclim`   | `100%` | 🗸 change `Lv` to `St` (Stufe) |
-| `df_rank.bclim` | `100%` | 🗸 change `RANK:` to `Rank:`   |
-| `EXP.bclim` | `100%` | 🗸 change `EXP` to `Erf.` (Erfahrung) |
-| `hp.bclim` | `100%` | 🗸 change `HP` to `LP` (Lebenspunkte) |
-| `pop_miss.bclim` | `100%` | 🗸 change `ミス!` to `Daneben!` |
-| `start_01.blcim` | `100%` | 🗸 |
-| `start_02.blcim` | `100%` | 🗸 |
-| `start_03.blcim` | `100%` | 🗸 |
-| `start_04.blcim` | `100%` | 🗸 |
-| `start_05.blcim` | `100%` | 🗸 |
-| `start_06.blcim` | `100%` | 🗸 |
-| `start_07.blcim` | `100%` | 🗸 |
-| `start_08.blcim` | `100%` | 🗸 |
-| `start_09.blcim` | `100%` | 🗸 |
-| `start_10.blcim` | `100%` | 🗸 |
-| `start_11.blcim` | `100%` | 🗸 |
-| `start_12.blcim` | `100%` | 🗸 |
-| `title_menu_bg.bclim` | `100%` | 🗸 |
-| `title_up_logo.bclim` | ~ | done, but can be improved (& `banner.cgfx`) |
-| `X_button_02.bclim` | `100%` | 🗸 |
-| `X_button_03.bclim` | `100%` | 🗸 |
-| `Y_button.bclim` | `100%` | 🗸 |
-| `Y_button_01.bclim` | `100%` | 🗸 |
-| `Y_button_03.bclim` | `100%` | 🗸 |
-| `Y_button_04.bclim` | `100%` | 🗸 |
-| `Y_button_08.bclim` |   `0%` | what does that say? |
-| `Y_button_09.bclim` | `100%` | 🗸 |
-| ... | ... | |
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `title_menu_bg.bclim`<br>`title_up_logo.bclim` | 🗸 | translate game title |
+| `attention_low.bclim`<br>`attention_up.bclim` | 🗸 | use as about screen |
+| `df_lv.bclim`<br>`df_rank.bclim`<br>`hp.bclim` | 🗸 | change `Lv` to `St` (Stufe)<br>change `RANK:` to `Rank:`<br>change `HP` to `LP` (Lebenspunkte) |
+| `btl_x2.bclim`<br>`btl_x3.bclim` | 🗸 | translate battle speed |
+| `pop_miss.bclim` | 🗸 | change `ミス!` to `Daneben!` |
+| `16_gold_G.bclim`<br>`EXP.bclim` | 🗸 | change `EXP` to `Erf.` (Erfahrung)<br>match design of `EXP.bclim` |
+| `start_01.blcim`<br>`start_02.blcim`<br>`start_03.blcim`<br>`start_04.blcim`<br>`start_05.blcim`<br>`start_06.blcim`<br>`start_07.blcim`<br>`start_08.blcim`<br>`start_09.blcim`<br>`start_10.blcim`<br>`start_11.blcim`<br>`start_12.blcim`<br>`X_button_02.bclim`<br>`X_button_03.bclim`<br>`Y_button.bclim`<br>`Y_button_01.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_09.bclim` | 🗸 | translate text |
+| `Y_button_08.bclim` | - | what does that say? |
+| `qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | 🗸 | translate quest start message<br>_(same as EN)_ |
+| `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | 🗸 | translate quest completed message<br>_(same as EN)_ |
+| `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | 🗸 | translate quest failed message<br>_(same as EN)_ |
+| ... | ... | ... |
