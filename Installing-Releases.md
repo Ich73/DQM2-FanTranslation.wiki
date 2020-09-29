@@ -8,8 +8,7 @@ You need:
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
-## Setup
-**_Important:_ The previous version of these instructions (release v0.1.0) had a small error. You need to delete your old main folder and redo the setup.**  
+## Setup 
 _Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
   
 First you need to obtain a `.cia` file of the game. This can be done as follows when you own a copy of the original japanese game (inspired by [this guide](https://gist.github.com/PixelSergey/73d0a4bc1437dbaa53a1d1ce849fdda1)).
@@ -38,8 +37,6 @@ The next step is to extract the `.cia`.
   * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
 ## Patching
-**_Important:_ The previous version of these instructions (release v0.1.0) had a small error. You need to delete your old main folder and redo the setup.**  
-
 First you need to unpack the previously downloaded release file.
   * Copy the downloaded `Patches-<XY>.zip` file to the folder (e.g. `DQM2/Patches-<XY>.zip`)
   * Extract the archive
