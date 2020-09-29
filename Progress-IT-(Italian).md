@@ -25,6 +25,7 @@
 | `msg_tokusei.binJ`      | `0/334 (0%)`     | - |
 | `msg_traveler.binJ`     | `0/95 (0%)`      | - |
 | `msg_wifi.binJ`         | `0/372 (0%)`     | - |
+| **Total**               | `425/10741 (3%)` | - |
 
 ## `Event`
 | File | Progress | Comment |
@@ -32,19 +33,19 @@
 | ... | ... | ... |
 
 ## `Banner`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| `banner.cgfx` | `0%` | - |
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `banner.cgfx` | - | - |
 | ... | ... | ... |
 
 ## `Font`
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| `FontDefault.bcfnt` | `100%` | 🗸 |
-| `FontLarge.bcfnt`   | `100%` | 🗸 |
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `FontDefault.bcfnt` | - | - |
+| `FontLarge.bcfnt`   | 🗸 | 🗸 |
 
 ## `Layout` & `NaviMap`
 _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
-| File | Progress | Comment |
-| ---- | -------- | ------- |
-| ... | ... | |
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| ... | ... | ... |
