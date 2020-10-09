@@ -121,7 +121,7 @@ The following tables hold detailed information about which texts are stored in w
 #### `msg_itemhelp.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `2 - 640` | description for the items |
 
 #### `msg_itemname.binJ`
 | IDs | Content |
@@ -138,7 +138,29 @@ The following tables hold detailed information about which texts are stored in w
 #### `msg_key.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 18` | menu texts for the key alchemy shop |
+| `19 - 23` | texts for key and level of the key<br>`20` is the end of all combined key names<br>`21` is the level text for all combined key names |
+| `24 - 34` | messages for the key alchemy shop |
+| `35 - 60` | menu texts for the key alchemy shop<br>`52 - 60` are the possible quest types |
+| `61 - 72` | menu texts for the mysterious door |
+| `73 - 97` | key names for fixed keys |
+| `98`<br>`273 - 353`<br>`529 - 609`<br>`928 - 1121`<br>`1210 - 1215`<br>`1235 - 1377`<br>`1535 - 1748` | - |
+| `99 - 272` | title names |
+| `355 - 528` | descriptions for the titles (`99 - 272`) |
+| `611 - 784` | congratulation messages for the titles (`99 - 272`) |
+| `867 - 927` | first part of combined key names showing the monster family |
+| `1123 - 1209` | second part of combined key names showing the quest type |
+| `1216 - 1234` | second part of combined key names |
+| `1378 - 1396` | desciptions for the fixed keys (`73 - 97`) |
+| `1397 - 1411` | dialog messages for all quest types shown at the start of a quest |
+| `1412 - 1415` | ? |
+| `1416 - 1425` | info texts for all quest types visible in the menu |
+| `1427 - 1436` | dialog messages while doing a quest |
+| `1438 - 1441` | ? |
+| `1442 - 1452` | messages shown on quest end |
+| `1453 - 1469` | menu texts at the end of a quest |
+| `1470 - 1492` | menu texts and messages for the mysterious door<br>`1487 - 1492` are the possible actions, verification messages and descriptions for a key world |
+| `1494 - 1534` | third part of combined key names showing the location |
 
 #### `msg_library.binJ`
 | IDs | Content |
