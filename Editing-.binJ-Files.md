@@ -165,12 +165,49 @@ The following tables hold detailed information about which texts are stored in w
 #### `msg_library.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 6`<br>`13 - 30` | common menu texts for the archive |
+| `7 - 12` | menu texts for the main selection |
+| `31 - 57` | menu texts for the monsters category<br>`40 - 48` are special monster groups for breeding recipes  |
+| `58 - 74` | menu texts for the skills category |
+| `75 - 81` | menu texts for the abilities category |
+| `82 - 89` | menu texts for the traits category |
+| `90 - 94` | menu texts for the items category<br>Note that `93` is also used in the monsters category for displaying useable weapon types |
+| `95 - 99` | menu texts for the titles category |
+| `101 - 445` | descriptions for traits (`msg_tokusei.binJ`) |
+| `612 - 829` | location names |
+| `830 - 842` | information texts for the monsters category showing how the traits can be unlocked |
 
 #### `msg_menu.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 54` | common menu texts |
+| `55 - 64` | save game texts and messages |
+| `65 - 86` | monster team texts |
+| ... | ... |
+| `180 - 208` | ? |
+| `209 - 217` | gold bank menu texts |
+| `218 - 297` | player settings accessible in the wifi plaza |
+| `298 - 332` | ? |
+| `333 - 369` | monster farm menu texts and messages |
+| `370 - 419` | starry shrine texts and messages |
+| ... | ... |
+| `707 - 720` | menu actions |
+| `721 - 737` | ? |
+| `738 - 808` | player menu archive summary |
+| `809 - 825` | scout talents and descriptions |
+| `826 - 888` | travel location names |
+| `889 - 907` | travel messages and ? |
+| ... | ... |
+| `1237 - 1267` | change tactics menu texts |
+| ... | ... |
+| `1293 - 1322` | equip weapon menu texts |
+| `1323 - 1355` | blacksmith menu texts |
+| `1356 - 1401` | shop names texts |
+| ... | ... |
+| `1555 - 1583` | skill point allocation menu texts |
+| ... | ... |
+| `1597 - 1607` | battle summary texts |
+| ... | ... |
 
 #### `msg_monhelp.binJ`
 | IDs | Content |
