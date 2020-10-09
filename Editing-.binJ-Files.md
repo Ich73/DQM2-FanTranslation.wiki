@@ -212,44 +212,56 @@ The following tables hold detailed information about which texts are stored in w
 #### `msg_monhelp.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `2 - 901` | descriptions for monsters visible in the archive |
+| `902 - 914` | descriptions for bosses |
 
 #### `msg_monstername.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `2 - 901` | monster names |
+| `902 - 914` | duplicate names of bosses |
+| `915 - 1157` | duplicate monster names |
+| `1158 - 1165` | monster family names |
 
 #### `msg_playerjob.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 10` | player jobs |
 
 #### `msg_skillname.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `2 - 385` | skill names |
 
 #### `msg_suddennet.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| ??? | ??? |
 
 #### `msg_taiseiname.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 8` | resistance modificators visible in the monster status |
+| `10 - 39` | attack types visible in the monster status |
 
 #### `msg_tokusei.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 346` | trait names |
 
 #### `msg_traveler.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1` | name for locked entries in the traveler tips |
+| `2 - 46` | names for entries in the traveler tips |
+| `47` | description for locked entries in the traveler tips |
+| `48 - 92` | descriptions for entries in the traveler tips (`2 - 46`) |
+| `93` | text for every line on bottom screen<br>`[#0B0]` is the number, `[#0B1]` the name of the tip |
+| `94` | title text for bottom screen |
+| `95` | title text for top screen |
 
 #### `msg_wifi.binJ`
 | IDs | Content |
 | --- | ------- |
 | ... | ...     |
+| `332 - ???` | menu texts and messages for online gifts at the left most counter |
