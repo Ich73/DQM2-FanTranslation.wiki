@@ -39,55 +39,84 @@ The following tables hold detailed information about which texts are stored in w
 | IDs | Content |
 | --- | ------- |
 | `1 - 3` | basic three actions |
-| `4 - 8` | ? |
-| `9 - 203` | action names |
+| `4 - 8`<br>`323 - 351`<br>`358 - 361` | ? |
+| `9 - 203`<br>`210 - 312`<br>`352 - 353` | action names |
 | `204 - 209` | monster status messages |
-| `210 - 312` | action names |
-| `313 - 322` | status messages |
-| `323 - 351` | ? |
-| `352 - 353` | action names |
-| `354 - 357` | status messages |
-| `358 - 361` | ? |
+| `313 - 322`<br>`354 - 357` | status messages |
 
 #### `msg_battle.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `3 - 8` | monster battle messages |
+| `10 - 11` | ? |
+| `12 - 44` | battle messages |
+| `45 - 48` | monster stats |
+| `49 - 67` | battle messages |
+| `77 - 97` | menu texts and some messages |
+| `98 - 136` | scouting and some other messages |
+| `138 - 184` | effect changed messages |
+| `185 - 187` | battle messages |
 
 #### `msg_common.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 5` | battle tactic names |
+| `9 - 13` | description for battle tactics |
+| `17 - 24` | dialog answer options |
+| `33` | saving failed message |
 
 #### `msg_countryname.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 47` | japanese city and island names |
+| `48 - 240` | three letter country codes (ISO 3166-1 alpha-3) |
+| `241 - 243` | fictional, unset and unknown loaction names |
+| `244 - 484` | descriptions for changing the hometown to different cities and countries |
+| `485` | ? |
+| `486 - 494` | japanese region names |
 
 #### `msg_createcustom.binJ`
 | IDs | Content |
 | --- | ------- |
+| ??? | used for the special breeding method |
 | ... | ...     |
 
 #### `msg_cross.binJ`
 | IDs | Content |
 | --- | ------- |
+| ??? | ???     |
 | ... | ...     |
 
 #### `msg_eggname.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1`<br>`45` | ? |
+| `2 - 44`<br>`46 - 60` | egg characteristics |
+| `61` | the word egg |
+| `62` | egg is about to hatch message |
 
 #### `msg_event.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1` | unused |
+| `2 - 4` | names of the kings |
+| `5 - 11`<br>`14 - 16`<br>`18 - 20`<br>`22 - 24` | names |
+| `12 - 13`<br>`17`<br>`21`<br>`25` | ? |
+| `26 - 28` | day and night texts |
 
 #### `msg_field.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `1 - 25` | overworld messages and misc |
+| `26` | ? |
+| `27 - 60` | gate names |
+| `61 - 71` | overworld messages |
+| `72 - 75` | ? |
+| `76 - 84` | controls visible when pressing start in the overworld |
+| `85` | ? |
+| `86 - 303` | location names |
+| `304 - 311` | take photo messages |
+| `312 - 397` | overworld messages and dialogs |
 
 #### `msg_itemhelp.binJ`
 | IDs | Content |
@@ -97,7 +126,14 @@ The following tables hold detailed information about which texts are stored in w
 #### `msg_itemname.binJ`
 | IDs | Content |
 | --- | ------- |
-| ... | ...     |
+| `2 - 96` | item names |
+| `113 - 234` | weapon names |
+| `236 - 412` | item names |
+| `413 - 462` | outfit names |
+| `463 - 492` | item, weapon and misc names |
+| `514 - 575` | ? |
+| `576 - 579` | breeding item names |
+| `580 - 640` | ? |
 
 #### `msg_key.binJ`
 | IDs | Content |
