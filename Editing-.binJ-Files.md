@@ -78,7 +78,7 @@ The following tables hold detailed information about which texts are stored in w
 #### `msg_createcustom.binJ`
 | IDs | Content |
 | --- | ------- |
-| ??? | used for the special breeding method |
+| ??? | used  at the beginning of the game to customize a monster |
 | ... | ...     |
 
 #### `msg_cross.binJ`
