@@ -30,12 +30,14 @@ You don't have to export anything manually. This is all done by the [Translation
 The following tables hold detailed information about which texts are stored in which lines.
 
 #### `msg_actionhelp.binJ`
+Contains descriptions for all actions used in the archive and during battle.
 | IDs | Content |
 | --- | ------- |
-| `1 - 3` | descritpions for the basic three actions visibile in battle |
-| `9 - 353` | descriptions for actions visible in the archive and during battle |
+| `1 - 3` | descriptions for the basic three actions |
+| `9 - 353` | descriptions for actions |
 
 #### `msg_actionname.binJ`
+Contains all action names and status messages.
 | IDs | Content |
 | --- | ------- |
 | `1 - 3` | basic three actions |
@@ -45,6 +47,7 @@ The following tables hold detailed information about which texts are stored in w
 | `313 - 322`<br>`354 - 357` | status messages |
 
 #### `msg_battle.binJ`
+Contains battle menu texts and battle messages.
 | IDs | Content |
 | --- | ------- |
 | `3 - 8` | monster battle messages |
@@ -58,6 +61,7 @@ The following tables hold detailed information about which texts are stored in w
 | `185 - 187` | battle messages |
 
 #### `msg_common.binJ`
+Contains battle tactis used in the change tactics menu entry and dialog answer options.
 | IDs | Content |
 | --- | ------- |
 | `1 - 5` | battle tactic names |
@@ -66,6 +70,7 @@ The following tables hold detailed information about which texts are stored in w
 | `33` | saving failed message |
 
 #### `msg_countryname.binJ`
+Contains country names and country codes used at the wifi plaza when changing the hometown.
 | IDs | Content |
 | --- | ------- |
 | `1 - 47` | japanese city and island names |
@@ -76,18 +81,54 @@ The following tables hold detailed information about which texts are stored in w
 | `486 - 494` | japanese region names |
 
 #### `msg_createcustom.binJ`
+Contains menu texts and messages for customizing Montner used at the beginning of the game and when talking to Montner at the monster farm.
 | IDs | Content |
 | --- | ------- |
-| ??? | used  at the beginning of the game to customize a monster |
-| ... | ...     |
+| `1 - 6` | appearance types when choosing "Start from Scratch"<br>_Note:_ the order is different than in game |
+| `7 - 12` | descriptions for appearance types (`1 - 6`) |
+| `13 - 19` | personalities |
+| `20 - 43` | body parts of all appearance types (`1 - 6`), four each |
+| `44 - 213` | names of individual body parts |
+| `214 - 226` | color names |
+| `227 - 228` | male and female texts |
+| `229` | introduction message when starting a new game |
+| `230 - 231` | ? |
+| `232` | message for selecting the appearance |
+| `233 - 237` | title and options for appearance selection |
+| `238 - 239` | descriptions for those options (`234 - 237`) |
+| `240` | message when exiting the customization menu |
+| `241 - 245` | message, title and options for selecting the appearance category when choosing "Choose from Template" |
+| `246 - 264` | message, title, options and messages for selecting the pattern of an appearance category |
+| `265 - 266` | message and title for selecting the appearance type when choosing "Start from Scratch" |
+| `267 - 275` | message, title and options for selecting the pattern of an appearance type |
+| `276 - 277` | message and verification for body part customization |
+| `278 - 280` | title and options for body part customization |
+| `281 - 282` | message and verification for gender selection |
+| `283` | title for gender selection |
+| `284` | message for personality selection |
+| `285` | message at the end of the customization |
+| `286 - 287` | ? |
+| `288` | verification message for personality selection<br>_Note:_ The personality will be printed before this text |
+| `289` | verification messages when pressing B at the gender selection |
+| `290 - 296` | descriptions for personalities (`297 - 303`) |
+| `297 - 303` | personalities |
+| `304` | text put after each body part when changining body parts |
+| `305` | title when changing colors |
+| `306` | title for personality selection |
+| `307 - 313` | messages after choosing a personality |
+| `314` | duplicate of `284` |
+| `315` | ? message printed in red |
+| `316` | duplicate of `240` |
 
 #### `msg_cross.binJ`
+???
 | IDs | Content |
 | --- | ------- |
 | ??? | ???     |
 | ... | ...     |
 
 #### `msg_eggname.binJ`
+Contains all egg characteristics.
 | IDs | Content |
 | --- | ------- |
 | `1`<br>`45` | ? |
@@ -96,6 +137,7 @@ The following tables hold detailed information about which texts are stored in w
 | `62` | egg is about to hatch message |
 
 #### `msg_event.binJ`
+Contains different names.
 | IDs | Content |
 | --- | ------- |
 | `1` | unused |
@@ -105,6 +147,7 @@ The following tables hold detailed information about which texts are stored in w
 | `26 - 28` | day and night texts |
 
 #### `msg_field.binJ`
+Contains location names and dialog messages for the overworld.
 | IDs | Content |
 | --- | ------- |
 | `1 - 25` | overworld messages and misc |
@@ -119,11 +162,13 @@ The following tables hold detailed information about which texts are stored in w
 | `312 - 397` | overworld messages and dialogs |
 
 #### `msg_itemhelp.binJ`
+Contains descriptions for all items used in the archive and in the item sack.
 | IDs | Content |
 | --- | ------- |
 | `2 - 640` | description for the items |
 
 #### `msg_itemname.binJ`
+Contains all item, weapon and outfit names.
 | IDs | Content |
 | --- | ------- |
 | `2 - 96` | item names |
@@ -136,6 +181,7 @@ The following tables hold detailed information about which texts are stored in w
 | `580 - 640` | ? |
 
 #### `msg_key.binJ`
+Contains all key names and descriptions as well as menu texts and messages for the key alchemy shop.
 | IDs | Content |
 | --- | ------- |
 | `1 - 18` | menu texts for the key alchemy shop |
@@ -163,6 +209,7 @@ The following tables hold detailed information about which texts are stored in w
 | `1494 - 1534` | third part of combined key names showing the location |
 
 #### `msg_library.binJ`
+Contains menu texts for the archive and location names.
 | IDs | Content |
 | --- | ------- |
 | `1 - 6`<br>`13 - 30` | common menu texts for the archive |
@@ -178,6 +225,7 @@ The following tables hold detailed information about which texts are stored in w
 | `830 - 842` | information texts for the monsters category showing how the traits can be unlocked |
 
 #### `msg_menu.binJ`
+Contains different menu texts.
 | IDs | Content |
 | --- | ------- |
 | `1 - 54` | common menu texts |
@@ -210,12 +258,14 @@ The following tables hold detailed information about which texts are stored in w
 | ... | ... |
 
 #### `msg_monhelp.binJ`
+Contains descriptions for monsters used in the archive.
 | IDs | Content |
 | --- | ------- |
-| `2 - 901` | descriptions for monsters visible in the archive |
+| `2 - 901` | descriptions for monsters |
 | `902 - 914` | descriptions for bosses |
 
 #### `msg_monstername.binJ`
+Contains all monster names and monster family names.
 | IDs | Content |
 | --- | ------- |
 | `2 - 901` | monster names |
@@ -224,32 +274,38 @@ The following tables hold detailed information about which texts are stored in w
 | `1158 - 1165` | monster family names |
 
 #### `msg_playerjob.binJ`
+Contains all player jobs.
 | IDs | Content |
 | --- | ------- |
 | `1 - 10` | player jobs |
 
 #### `msg_skillname.binJ`
+Contains all skill names.
 | IDs | Content |
 | --- | ------- |
 | `2 - 385` | skill names |
 
 #### `msg_suddennet.binJ`
+???
 | IDs | Content |
 | --- | ------- |
 | ??? | ??? |
 
 #### `msg_taiseiname.binJ`
+Contains all resistance and attack types used for the monster status.
 | IDs | Content |
 | --- | ------- |
-| `1 - 8` | resistance modificators visible in the monster status |
-| `10 - 39` | attack types visible in the monster status |
+| `1 - 8` | resistance modificators|
+| `10 - 39` | attack types |
 
 #### `msg_tokusei.binJ`
+Contains all trait names.
 | IDs | Content |
 | --- | ------- |
 | `1 - 346` | trait names |
 
 #### `msg_traveler.binJ`
+Contains all names and texts for the traveler's tips.
 | IDs | Content |
 | --- | ------- |
 | `1` | name for locked entries in the traveler tips |
@@ -261,6 +317,7 @@ The following tables hold detailed information about which texts are stored in w
 | `95` | title text for top screen |
 
 #### `msg_wifi.binJ`
+Contains menu texts and messages for the wifi plaza.
 | IDs | Content |
 | --- | ------- |
 | ... | ...     |
