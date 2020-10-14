@@ -1,5 +1,11 @@
 The tool for editing `.binJ` files is [BinJ Editor](https://github.com/Ich73/BinJEditor).  
   
+Navigation:
+  1. [Import](#import)
+  2. [Edit](#edit)
+  3. [Export](#export)
+  5. [Details](#details)
+
 ### Import
   * Run `BinJEditor.exe`
   * Select `File > Import...`
