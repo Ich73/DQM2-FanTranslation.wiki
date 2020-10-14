@@ -75,7 +75,8 @@ This gives you the basic structure of your workspace. To apply the latests patch
     * Wait until the process is finished
 
 ## Updating Workspace
-_Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.
+_Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
+**_Important:_ You need at least v2.0.0 of Translation Toolkit.**
 
 Now it is time to update your workspace.
   * _If_ you got the data from this repository using Git
