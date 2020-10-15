@@ -37,7 +37,8 @@ You don't have to export anything manually. This is all done by the [Translation
 
 #### Demo
 
-Those files store cutscene data. Note that some of them only contain code and no text (_empty_), or are used as test (_test_) or dummy (_dummy_) scripts.
+Those files store cutscene data. Note that some of them only contain code and no text (_empty_), or are used as test (_test_) or dummy (_dummy_) scripts.  
+The dialog texts spoken by Cobi or Tara consist of two parts separated by the separator token `[SEP]`, where the first half is the text that Tara says and the second half is the text that Cobi says.
 
 | File         | Description |
 | ------------ | ----------- |
