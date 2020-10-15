@@ -6,7 +6,7 @@ Navigation:
   3. [Export](#export)
   4. [Details](#details)
      1. [Demo](#demo)
-     2. [Event](#event)
+     2. [Field](#field)
 
 ### Import
   * Run `BinJEditor.exe`
@@ -426,7 +426,7 @@ Those files store story texts. Note that some of them only contain code and no t
 | `demo999.e`  | _empty_ |
 | `demo1000.e` |  |
 
-#### Event
+#### Field
 
 Those files store NPC texts for a certain location.
 
