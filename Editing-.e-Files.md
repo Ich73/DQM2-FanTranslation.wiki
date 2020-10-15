@@ -4,7 +4,7 @@ Navigation:
   1. [Import](#import)
   2. [Edit](#edit)
   3. [Export](#export)
-  5. [Details](#details)
+  4. [Details](#details)
      1. [Demo](#demo)
      2. [Event](#event)
 
