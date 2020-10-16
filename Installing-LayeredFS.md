@@ -11,7 +11,7 @@ You need:
   * a 3DS with CFW (see [3DS Hacks Guide](https://3ds.hacks.guide/))
     * including [Luma](https://github.com/LumaTeam/Luma3DS)
     * including an FTP Server, I recommend [FTPD](https://github.com/mtheall/ftpd)
-  * the data from this repository as a [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip)
+  * the translation files from this repository as a [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip)
   * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit)
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
@@ -49,8 +49,8 @@ The next step is to extract the `.cia`.
 
 ### The Translation
 Now it is time to prepare your workspace.
-  * Extract the archive to an empty folder different from the CIA folder (e.g. `DQM2-Translation`)
-  * Copy the contents of the following folders from your CIA folder (e.g. `DQM2`) to your translation folder (e.g. `DQM2-Translation`) and rename them as follows
+  * Extract the archive (e.g. `DQM2-FanTranslation-master.zip`) to an empty folder different from the CIA folder (e.g. `DQM2-Translation`)
+  * Copy the original game files of the following folders from your CIA folder (e.g. `DQM2`) to your translation folder (e.g. `DQM2-Translation`) and rename them as follows
     * `ExtractedBanner` -> `Banner_JA`
     * `ExtractedRomFS/data/Event` -> `Event_JA`
     * `ExtractedRomFS/data/Font` -> `Font_JA`
