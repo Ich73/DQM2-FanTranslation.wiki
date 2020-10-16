@@ -14,7 +14,7 @@ You need:
   * a 3DS with CFW (see [3DS Hacks Guide](https://3ds.hacks.guide/))
     * including [Luma](https://github.com/LumaTeam/Luma3DS)
     * including an FTP Server, I recommend [FTPD](https://github.com/mtheall/ftpd)
-  * the data from this repository
+  * the translation files from this repository
     * by downloading a [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip)
     * _OR_ using Git via this URL `https://github.com/Ich73/DQM2-FanTranslation.git`
   * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit)
@@ -57,8 +57,8 @@ Now it is time to prepare your workspace.
   * _If_ you got the data from this repository using Git
     * Pull the data and enter the directory on your computer (e.g. `DQM2-Translation`)
   * _If_ you got the data using a zip archive
-    * Extract the archive to an empty folder different from the CIA folder (e.g. `DQM2-Translation`)
-  * Copy the contents of the following folders from your CIA folder (e.g. `DQM2`) to your translation folder (e.g. `DQM2-Translation`) and rename them as follows
+    * Extract the archive (e.g. `DQM2-FanTranslation-master.zip`) to an empty folder different from the CIA folder (e.g. `DQM2-Translation`)
+  * Copy the original game files of the following folders from your CIA folder (e.g. `DQM2`) to your translation folder (e.g. `DQM2-Translation`) and rename them as follows
     * `ExtractedBanner` -> `Banner_JA`
     * `ExtractedRomFS/data/Event` -> `Event_JA`
     * `ExtractedRomFS/data/Font` -> `Font_JA`
