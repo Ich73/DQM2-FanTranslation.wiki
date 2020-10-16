@@ -118,7 +118,7 @@ Then you need to send those files to the 3DS using FTP.
       * If you want to force overriding all files enter `S -f` instead
     * Enter the folder from the `D` script (e.g. `_dist_EN`)
     * Enter `00040000000cf500` (the title ID)
-    * Enter the IP of your 3DS for the FTP connection. FTPD displays it on the top screen (e.g. **[192.168.1.1]**:5000).
+    * Enter the IP of your 3DS for the FTP connection. FTPD displays it on the top screen (e.g. [**192.168.1.1**]:5000).
     * Enter the Port for the FTP connection. FTPD displays it on the top screen (e.g. [192.168.1.1]:**5000**).
     * Enter the username for the FTP connection. In FTPD you can configure this in the settings by opening the Menu (Y) and selecting Settings.
     * Enter the password for the FTP connection. This value can be configured the same way as the username can.
