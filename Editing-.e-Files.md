@@ -46,7 +46,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo000.e`  | _test_ |
 | `demo001.e`  | _empty_ |
 | `demo002.e`  | _empty_ |
-| `demo003.e`  | start new adventure, on the ship |
+| `demo003.e`  | start new adventure, on the ship (→ `demo281.e`) |
 | `demo004.e`  | _empty_ |
 | `demo005.e`  | _empty_ |
 | `demo006.e`  | start new adventure, at the Monster Farm |
@@ -324,7 +324,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo278.e`  | _empty_ |
 | `demo279.e`  |  |
 | `demo280.e`  | _empty_ |
-| `demo281.e`  |  |
+| `demo281.e`  | start new adventure, camera pan across the island (→ `demo005.e`) |
 | `demo282.e`  | _empty_ |
 | `demo283.e`  | _empty_ |
 | `demo284.e`  | _empty_ |
