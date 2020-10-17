@@ -324,7 +324,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo278.e`  | _empty_ |
 | `demo279.e`  |  |
 | `demo280.e`  | _empty_ |
-| `demo281.e`  | start new adventure, camera pan across the island (→ `demo005.e`) |
+| `demo281.e`  | start new adventure, camera pan across the island (→ `demo006.e`) |
 | `demo282.e`  | _empty_ |
 | `demo283.e`  | _empty_ |
 | `demo284.e`  | _empty_ |
