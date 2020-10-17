@@ -215,7 +215,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo169.e`  | _empty_ |
 | `demo170.e`  | _empty_ |
 | `demo171.e`  | _empty_ |
-| `demo172.e`  |  |
+| `demo172.e`  | _empty_ |
 | `demo173.e`  |  |
 | `demo174.e`  |  |
 | `demo175.e`  |  |
@@ -361,7 +361,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo323.e`  |  |
 | `demo324.e`  |  |
 | `demo325.e`  |  |
-| `demo326.e`  | _empty_ |
+| `demo326.e`  |  |
 | `demo327.e`  |  |
 | `demo328.e`  |  |
 | `demo329.e`  |  |
@@ -371,7 +371,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo333.e`  |  |
 | `demo334.e`  |  |
 | `demo335.e`  |  |
-| `demo336.e`  | _empty_ |
+| `demo336.e`  |  |
 | `demo337.e`  |  |
 | `demo338.e`  |  |
 | `demo339.e`  |  |
@@ -381,7 +381,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo343.e`  |  |
 | `demo344.e`  |  |
 | `demo345.e`  |  |
-| `demo346.e`  | _empty_ |
+| `demo346.e`  |  |
 | `demo347.e`  |  |
 | `demo348.e`  |  |
 | `demo349.e`  |  |
