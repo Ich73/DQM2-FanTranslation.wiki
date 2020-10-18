@@ -1,9 +1,11 @@
+**&#x1F534; _Important:_ You need at least v2.0.0 of Translation Toolkit. &#x1F534;**
+
 These instructions show you how to use this repository for contributing to this fan translation.  
 
 Navigation:
   1. [Prerequisites](#prerequisites)
   2. [Setup Workspace](#setup-workspace)
-  3. [Updating Workspace](#updating-workspace)
+  3. [Update Workspace](#update-workspace)
   4. [Editing Files](#editing-files)
   5. [Game Patching](#game-patching)
   6. [Contributing](#contributing)
@@ -14,10 +16,7 @@ You need:
   * a 3DS with CFW (see [3DS Hacks Guide](https://3ds.hacks.guide/))
     * including [Luma](https://github.com/LumaTeam/Luma3DS)
     * including an FTP Server, I recommend [FTPD](https://github.com/mtheall/ftpd)
-  * the translation files from this repository
-    * by downloading a [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip)
-    * _OR_ using Git via this URL `https://github.com/Ich73/DQM2-FanTranslation.git`
-  * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit)
+  * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit/releases/latest)
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
@@ -50,43 +49,30 @@ The next step is to extract the `.cia`.
     * When asked to decompress the `code.bin` file, answer `n`
     * Wait until the process is finished
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
-  * Copy the file `ExtractedExeFS/banner.bin` to the root of your translation folder (e.g. `DQM2-Translation`) and rename it to `banner-JA.bin`
+  * Copy `banner.bin` from the folder `ExtractedExeFS` to your main folder and name it `banner-JA.bin` (e.g. `DQM2/banner-JA.bin`)
+  * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
 ### The Translation
 Now it is time to prepare your workspace.
-  * _If_ you got the data from this repository using Git
-    * Pull the data and enter the directory on your computer (e.g. `DQM2-Translation`)
-  * _If_ you got the data using a zip archive
-    * Extract the archive (e.g. `DQM2-FanTranslation-master.zip`) to an empty folder different from the CIA folder (e.g. `DQM2-Translation`)
-  * Copy the original game files of the following folders from your CIA folder (e.g. `DQM2`) to your translation folder (e.g. `DQM2-Translation`) and rename them as follows
-    * `ExtractedBanner` -> `Banner_JA`
-    * `ExtractedRomFS/data/Event` -> `Event_JA`
-    * `ExtractedRomFS/data/Font` -> `Font_JA`
-    * `ExtractedRomFS/data/Layout` -> `Layout_JA`
-    * `ExtractedRomFS/data/Message` -> `Message_JA`
-    * `ExtractedRomFS/data/NaviMap` -> `NaviMap_JA`
+  * Create a new empty translation folder (e.g. `DQM2-Translation`)
   * Copy `xdelta.exe` from the previously downloaded `xdelta UI` to your translation folder (e.g. `DQM2-Translation/xdelta.exe`)
   * Copy `TranslationToolkit.exe` from the previously downloaded `Translation Toolkit` to your translation folder (e.g. `DQM2-Translation/TranslationToolkit.exe`)
 
-This gives you the basic structure of your workspace. To apply the latests patches from this repository to the orginal files copied in the previous step do the following.
+To copy the required files from the CIA folder and download and apply all patches do the following.
   * Run `TranslationToolkit.exe`
-    * Enter `AP` to apply all patches
+    * Enter `SW` to setup the workspace
+    * Enter the download url for this repository (`https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip`)
+    * Enter the full path to your CIA folder (e.g. `C:\Users\Cobi\DQM2`)
     * Enter `y` to start the script
     * Wait until the process is finished
 
-## Updating Workspace
+## Update Workspace
 _Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
-**_Important:_ You need at least v2.0.0 of Translation Toolkit.**
 
-Now it is time to update your workspace.
-  * _If_ you got the data from this repository using Git
-    * Pull the latest commits and enter your translation folder (e.g. `DQM2-Translation`)
-  * _If_ you got the data using a zip archive
-    * Extract the new [zip archive](https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip) to your translation folder (e.g. `DQM2-Translation`)
-
-To apply the latests patches do the following.
+To download and apply all patches do the following.
   * Run `TranslationToolkit.exe`
-    * Enter `AP` to apply all patches
+    * Enter `UW` to update the workspace
+    * Enter the download url for this repository (`https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip`)
     * Enter `y` to start the script
     * Wait until the process is finished
 
@@ -128,7 +114,7 @@ Then you need to send those files to the 3DS using FTP.
 You can now start the game with the patched files.
 
 ## Contributing
-You can either contribute by sending me the modified files directly _OR_ by creating a fork of this project and a doing a pull request after modifying the files.  
+You can either contribute by sending me the patches for modified files directly _OR_ by creating a fork of this project and a doing a pull request after modifying the files.  
   
 Use the `Translation Toolkit` to create all needed patches for your commit.
   * Run `TranslationToolkit.exe`
