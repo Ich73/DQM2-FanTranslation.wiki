@@ -1,4 +1,5 @@
-**&#x1F534; _Important:_ You need at least v2.0.0 of Translation Toolkit. &#x1F534;**
+**&#x1F534; _Important:_ You need at least v2.1.0 of Translation Toolkit. &#x1F534;**  
+**&#x1F535; _New:_ If you want to play v1.1 of the game, you need to do [Setup Workspace](#setup-workspace) again. &#x1F535;**
 
 These instructions show you how to install the latest changes on your 3DS using Luma's LayeredFS Patching.
 
@@ -24,6 +25,7 @@ To patch games you need to enable game patching in Luma.
 
 ## Setup Workspace
 ### The CIA
+#### Dumping
 First you need to obtain a `.cia` file of the game. This can be done as follows when you own a copy of the original japanese game (inspired by [this guide](https://gist.github.com/PixelSergey/73d0a4bc1437dbaa53a1d1ce849fdda1)).
   * Insert the game into your 3DS
   * Boot the 3DS while holding `START` to launch Godmode9
@@ -33,6 +35,19 @@ First you need to obtain a `.cia` file of the game. This can be done as follows 
   * Press `START` to save and reboot
   * Your `.cia` file will be in the `/gm9/out` folder on the SD card
 
+If you want to play v1.1 of the game, you need a `.cia` file of the update. When you have already installed the update you can do the following.
+  * Boot the 3DS while holding `START` to launch Godmode9
+  * Navigate to `[1:] SYSNAND CTRNAND` (or `[A:] SYSNAND SD`) and press `R+A`
+  * Select `Search for titles`
+  * Press `A` to continue
+  * Press `A` on the file with the ID `0004000E000CF500`
+  * Select `TMD file options...`
+  * Select `Build CIA (standard)`
+  * Press `A` to continue
+  * Press `START` to reboot
+  * Your `.cia` file will be in the `/gm9/out` folder on the SD card
+
+#### Extracting
 The next step is to extract the `.cia`.
   * Install Hacking Toolkit by running `SetupUS.exe` from the previously downloaded `Hacking Toolkit V9`
     * Click `Install`
@@ -47,6 +62,16 @@ The next step is to extract the `.cia`.
     * Wait until the process is finished
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
 
+If you have a `.cia` file of the update as well you need to extract it as well.
+  * Copy the `.cia` file from the SD card to your computer inside a different empty folder and name it something short (e.g. `DQM2-v1.1/DQM2.cia`)
+  * Copy `HackingToolkit3DS.exe` from the previously downloaded `Hacking Toolkit V9` inside that folder
+  * Run `HackingToolkit3DS.exe`
+    * Enter `CE` to extract the `.cia` file
+    * Enter the name or your `.cia` file (e.g. `DQM2-v1.1`)
+    * When asked to decompress the `code.bin` file, answer `n`
+    * Wait until the process is finished
+    * This will create the folders `ExtractedExeFS` and `ExtractedRomFS` among other things
+
 ### The Translation
 Now it is time to prepare your workspace.
   * Create a new empty translation folder (e.g. `DQM2-Translation`)
@@ -56,8 +81,15 @@ Now it is time to prepare your workspace.
 To copy the required files from the CIA folder and download and apply all patches do the following.
   * Run `TranslationToolkit.exe`
     * Enter `SW` to setup the workspace
-    * Enter the download url for this repository (`https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip`)
+    * Enter the download URL for this repository (`https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip`)
     * Enter the full path to your CIA folder (e.g. `C:\Users\Cobi\DQM2`)
+    * _If_ you extracted the v1.1 udpdate in the previous step
+       * Enter `y`
+       * Enter the version `v1.1`
+       * Enter the full path to your update CIA folder (e.g. `C:\Users\Cobi\DQM2-v1.1`)
+       * Enter `n`
+    * _Otherwise_
+       * Enter `n`
     * Enter `y` to start the script
     * Wait until the process is finished
 
@@ -77,8 +109,9 @@ This is done by using two scripts from the `Translation Toolkit`.
 Now you need to distribute the correct files.
   * Run `TranslationToolkit.exe`
     * Enter `D` to distribute
-    * Enter the language you want to patch (e.g. `EN`)
-    * Enter the destination folder (e.g. `_dist_EN`)
+    * Enter the language you want to patch (e.g. `EN` _or_ `DE,EN`)
+    * Enter the version of the game you want to play (`v1.0` _or_ `v1.1`)
+    * Enter the destination folder (e.g. `_dist_v1.0_EN` _or_ `_dist_v1.1_DE_EN`)
     * Enter `y` to start the script
     * Wait until the process is finished
 
@@ -88,7 +121,7 @@ Then you need to send those files to the 3DS using FTP.
   * Run `TranslationToolkit.exe`
     * Enter `S` to send
       * If you want to force overriding all files enter `S -f` instead
-    * Enter the folder from the `D` script (e.g. `_dist_EN`)
+    * Enter the folder from the `D` script (e.g. `_dist_v1.0_EN`)
     * Enter `00040000000cf500` (the title ID)
     * Enter the IP of your 3DS for the FTP connection. FTPD displays it on the top screen (e.g. [**192.168.1.1**]:5000).
     * Enter the Port for the FTP connection. FTPD displays it on the top screen (e.g. [192.168.1.1]:**5000**).
