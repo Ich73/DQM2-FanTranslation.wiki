@@ -1,4 +1,4 @@
-**&#x1F534; _Important:_ You need at least v2.0.0 of Translation Toolkit. &#x1F534;**
+**&#x1F534; _Important:_ You need at least v2.1.0 of Translation Toolkit. &#x1F534;**
 
 These instructions show you how to use this repository for contributing to this fan translation.  
 
@@ -79,6 +79,7 @@ To download and apply all patches do the following.
 ## Editing Files
 The content of the folders is as follows:
   * `Banner` contains the logo that is shown on the top screen in the 3DS home menu (see [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner))
+  * `Code` contains the code of the game (see [Editing the Code](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Code))
   * `Event` contains `.e` files storing the story and dialog texts (see [Editing .e Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.e-Files))
   * `Font` contains the `.bcfnt` fonts that are used in game (see [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files))
   * `Layout` contains `.arc` archives storing `.bclim` images for icons, pictures, frames, etc. (see [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files))
