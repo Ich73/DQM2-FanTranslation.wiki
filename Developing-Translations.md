@@ -1,4 +1,4 @@
-**&#x1F534; _Important:_ You need at least v2.1.0 of Translation Toolkit. &#x1F534;**  
+**&#x1F534; _Important:_ You need at least v2.2.0 of Translation Toolkit. &#x1F534;**  
 **&#x1F535; _New:_ If you want to play v1.1 of the game, you need to do [Setup Workspace](#setup-workspace) again. &#x1F535;**
 
 These instructions show you how to use this repository for contributing to this fan translation.  
@@ -64,7 +64,6 @@ The next step is to extract the `.cia`.
     * When asked to decompress the `code.bin` file, answer `n`
     * Wait until the process is finished
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
-  * Copy `banner.bin` from the folder `ExtractedExeFS` to your main folder and name it `banner-JA.bin` (e.g. `DQM2/banner-JA.bin`)
   * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
 If you have a `.cia` file of the update as well you need to extract it as well.
@@ -162,31 +161,23 @@ Now all patches were created and you can send them to me _OR_ commit the changes
 ## Releasing Patches
 _Note:_ This step is only required if you want to create patches like I do for the releases.
 
-If you want to release patches your own you can follow these steps.
-  * Distribute files
-    * Go to your translation folder (e.g. `DQM2-Translation`)
-    * Run `TranslationToolkit.exe`
-      * Enter `D` to distribute
-      * Enter the language you want to distribute (e.g. `EN` _or_ `DE,EN`)
-      * Enter the destination folder (e.g. `_dist_EN` _or_ `_dist_DE_EN`)
-      * Enter `y` to start the script
-      * Wait until the process is finished
-    * Copy all contents from the output folder (e.g. `_dist_EN`) to your CIA folder (e.g. `DQM2`) and override them
-  * Create banner patch
-    * Go to your CIA folder (e.g. `DQM2`)
-    * Run `HackingToolkit3DS.exe`
-      * Enter `B` to edit the banner
-      * Enter `2` to rebuild the banner
-    * Open the terminal
-      * Run `xdelta -f -s banner-JA.bin banner.bin banner.xdelta`
-  * Create RomFS patch
-    * Go to your CIA folder (e.g. `DQM2`)
-    * Run `HackingToolkit3DS.exe`
-      * Enter `RFSB` to open the RomFS Builder
-      * Select the `ExtractedRomFS` folder
-      * Click `Go`
-      * Select the `CustomRomFS.bin` file inside your main folder (e.g. `DQM2/CustomRomFS.bin`)
-    * Open the terminal
-      * Run `xdelta -f -s DecryptedRomFS.bin CustomRomFS.bin RomFS.xdelta`
-  * Archive patches
-    * Bundle `banner.xdelta` and `RomFS.xdelta` into `Patches-<LANG>.zip`
+### Prepare CIA Folder
+This step has to be done once for every language and version you want do create patches for.
+  * Create a new CIA folder (e.g. `DQM2-<VERSION>-<LANG>` _or_ `DQM2-v1.0-EN`)
+  * _If_ you created the folder for v1.0
+    * Copy the contents from the original CIA folder to it (e.g. `DQM2` → `DQM2-v1.0-<LANG>`)
+  * _If_ you created the folder for v1.1
+    * Copy the contents from the update CIA folder to it (e.g. `DQM2-v1.1` → `DQM2-v1.1-<LANG>`)
+
+### Create Patches
+Repeat this step for every language and version you want to create patches for.
+  * Go to your translation folder (e.g. `DQM2-Translation`)
+  * Run `TranslationToolkit.exe`
+    * Enter `RP` to release patches
+    * Enter the desired language (e.g. `EN` _or_ `DE,EN`)
+    * Enter the desired version (`v1.0` _or_ `v1.1`)
+    * Enter the full path to your patch CIA folder (e.g. `C:\Users\Cobi\DQM2-<VERSION>-<LANG>`)
+    * Press Enter to use the default patches file (`_release\Patches-<VERSION>-<LANG>.zip`)
+    * Enter `y` to start the script
+    * Wait until the process is finished
+  * The patches are saved to `_release\Patches-<VERSION>-<LANG>.zip`
