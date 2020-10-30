@@ -67,7 +67,7 @@ The next step is to extract the `.cia`.
   * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
 If you have a `.cia` file of the update as well you need to extract it as well.
-  * Copy the `.cia` file from the SD card to your computer inside a different empty folder and name it something short (e.g. `DQM2-v1.1/DQM2.cia`)
+  * Copy the `.cia` file from the SD card to your computer inside a different empty folder and name it something short (e.g. `DQM2-v1.1/DQM2-v1.1.cia`)
   * Copy `HackingToolkit3DS.exe` from the previously downloaded `Hacking Toolkit V9` inside that folder
   * Run `HackingToolkit3DS.exe`
     * Enter `CE` to extract the `.cia` file
@@ -75,7 +75,7 @@ If you have a `.cia` file of the update as well you need to extract it as well.
     * When asked to decompress the `code.bin` file, answer `n`
     * Wait until the process is finished
     * This will create the folders `ExtractedExeFS` and `ExtractedRomFS` among other things
-  * Delete the `.cia` file (e.g. `DQM2-v1.1/DQM2.cia`) or move it somewhere else to avoid problems later on
+  * Delete the `.cia` file (e.g. `DQM2-v1.1/DQM2-v1.1.cia`) or move it somewhere else to avoid problems later on
 
 ### The Translation
 Now it is time to prepare your workspace.
