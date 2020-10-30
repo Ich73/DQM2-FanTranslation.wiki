@@ -63,7 +63,7 @@ The next step is to extract the `.cia`.
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
 
 If you have a `.cia` file of the update as well you need to extract it as well.
-  * Copy the `.cia` file from the SD card to your computer inside a different empty folder and name it something short (e.g. `DQM2-v1.1/DQM2.cia`)
+  * Copy the `.cia` file from the SD card to your computer inside a different empty folder and name it something short (e.g. `DQM2-v1.1/DQM2-v1.1.cia`)
   * Copy `HackingToolkit3DS.exe` from the previously downloaded `Hacking Toolkit V9` inside that folder
   * Run `HackingToolkit3DS.exe`
     * Enter `CE` to extract the `.cia` file
