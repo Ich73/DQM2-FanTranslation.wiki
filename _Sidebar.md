@@ -5,6 +5,7 @@
 
 **Editing**
   * [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner)
+  * [Editing the Code](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Code)
   * [Editing .e Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.e-Files)
   * [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files)
   * [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files)
