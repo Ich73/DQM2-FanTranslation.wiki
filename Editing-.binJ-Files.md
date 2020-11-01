@@ -245,6 +245,7 @@ Contains different menu texts.
 | `333 - 369` | monster farm menu texts and messages |
 | `370 - 419` | starry shrine texts and messages |
 | ... | ... |
+| `670 - 706` | battle rules menu |
 | `707 - 720` | menu actions |
 | `721 - 737` | ? |
 | `738 - 808` | player menu archive summary |
@@ -257,6 +258,8 @@ Contains different menu texts.
 | `1293 - 1322` | equip weapon menu texts |
 | `1323 - 1355` | blacksmith menu texts |
 | `1356 - 1401` | shop names texts |
+| ... | ... |
+| `1408 - 1437` | farm battle menu texts and messages |
 | ... | ... |
 | `1555 - 1583` | skill point allocation menu texts |
 | ... | ... |
