@@ -69,7 +69,7 @@ _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich7
 _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `title_menu_bg.bclim`<br>`title_up_logo.bclim`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_key.bclim` | 🗸 | translate game title and logo |
+| `title_menu_bg.bclim`<br>`title_up_logo.bclim`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | 🗸 | translate game title and logo |
 | `attention_low.bclim`<br>`attention_up.bclim` | 🗸 | use as about screen |
 | `df_lv.bclim`<br>`df_rank.bclim`<br>`hp.bclim` | 🗸 | change `Lv` to `St` (Stufe)<br>change `RANK:` to `Rank:`<br>change `HP` to `LP` (Lebenspunkte) |
 | `btl_x2.bclim`<br>`btl_x3.bclim` | 🗸 | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
