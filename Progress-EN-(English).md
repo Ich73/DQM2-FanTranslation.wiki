@@ -79,7 +79,7 @@ _Note:_ Only `.bclim` files are listed, not `.arc` files. For more information r
 | `sd_pad_l.bclim`<br>`sd_pad_r.bclim` | 🗸 | translate 3d rotate texts<br>`右回転` and `左回転` as `_` and `Rotate` |
 | `df_ap_point.bclim` | 🗸 | translate judge battle points<br>`ジャッジポイント` as `Judge Points` |
 | `qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | 🗸 | translate quest start message<br>`クエストスタート` as `GO!!!!!!!!!!!!` |
-| `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | 🗸 | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!`|
+| `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | 🗸 | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!` |
 | `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | 🗸 | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE` |
 | `df_blank.bclim` | 🗸 | translate quest lottery fail<br>`ざんねん!!` as `Oh, No…` |
 | `df_treasure.bclim`<br>`df_get_efct.bclim` | 🗸 | translate quest lottery win<br>`おたからGET!!` as `Main Prize!!` |
