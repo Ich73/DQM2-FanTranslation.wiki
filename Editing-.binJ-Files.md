@@ -245,7 +245,8 @@ Contains different menu texts.
 | `333 - 369` | monster farm menu texts and messages |
 | `370 - 419` | starry shrine texts and messages |
 | ... | ... |
-| `670 - 706` | battle rules menu |
+| `629 - 668` | wi-fi battle menu texts and messages |
+| `669 - 706` | battle rules menu |
 | `707 - 720` | menu actions |
 | `721 - 737` | ? |
 | `738 - 808` | player menu archive summary |
