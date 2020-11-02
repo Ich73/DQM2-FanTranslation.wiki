@@ -106,7 +106,23 @@ To accomplish this [a)](#a-tab-texts) changes the texts of the tabs on top, [b)]
 <tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th rowspan=2>Edited Bytes</th><th rowspan=2>Comment</tr>
 <tr><th>v1.0</th><th>v1.1</th></tr>
 </thead><tbody>
-<tr><td><code>0x176628</code></td><td><code>0x177618</code></td><td><code>00 40 A0 E3 0C 13 90 E5</code><br><code>08 23 90 E5 04 33 90 E5</code><br><code>10 03 90 E5 28 10 8D E5</code><br><code>24 20 8D E5 2C 00 8D E5</code><br><code>20 30 8D E5 50 00 95 E5</code><br><code>0D 10 A0 E1 04 00 90 E5</code><br><code>02 00 50 E3 02 00 A0 C3</code></td><td><code>C1 4F 80 E2 0F 00 94 E8</code><br><code>20 40 8D E2 0F 00 84 E8</code><br><code>00 40 A0 E3 50 00 95 E5</code><br><code>0D 10 A0 E1 04 00 90 E5</code><br><code>03 00 50 E3 02 00 A0 B3</code><br><code>00 00 A0 03 04 00 50 E3</code><br><code>02 00 A0 C3 01 00 A0 03</code></td><td>display Dakuten/Handakuten and Upper/Lower<br>on new Hiragana and Katakana tabs</td></tr>
+<tr><td><code>0x176628</code></td><td><code>0x177618</code></td><td><pre>
+00 40 A0 E3  0C 13 90 E5
+08 23 90 E5  04 33 90 E5
+10 03 90 E5  28 10 8D E5
+24 20 8D E5  2C 00 8D E5
+20 30 8D E5  50 00 95 E5
+0D 10 A0 E1  04 00 90 E5
+02 00 50 E3  02 00 A0 C3
+</pre></td><td><pre>
+C1 4F 80 E2 0F 00 94 E8
+20 40 8D E2 0F 00 84 E8
+00 40 A0 E3 50 00 95 E5
+0D 10 A0 E1 04 00 90 E5
+03 00 50 E3 02 00 A0 B3
+00 00 A0 03 04 00 50 E3
+02 00 A0 C3 01 00 A0 03
+</pre></td><td>display Dakuten/Handakuten and Upper/Lower on new Hiragana and Katakana tabs</td></tr>
 <tr><td><code>0x177CBC</code></td><td><code>0x178CAC</code></td><td><code>00 00 50 E3</code></td><td><code>03 00 50 E3</code></td><td>move Dakuten/Handakuten function to new Hiragana tab</td></tr>
 <tr><td><code>0x177CC4</code></td><td><code>0x178CB4</code></td><td><code>01 00 50 E3</code></td><td><code>04 00 50 E3</code></td><td>move Dakuten/Handakuten function to new Katakana tab</td></tr>
 <tr><td><code>0x177D00</code></td><td><code>0x178CF0</code></td><td><code>00 00 50 E3</code></td><td><code>03 00 50 E3</code></td><td>move Upper/Lower function to new Hiragana tab</td></tr>
