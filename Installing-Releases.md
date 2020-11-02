@@ -83,6 +83,7 @@ The next step is to apply the patches.
       * Select `Output File`: `banner.bin` inside the `ExtractedExeFS` folder to override it (e.g. `DQM2/ExtractedExeFS/banner.bin`)
       * Click `Patch`
   * Patching the code
+    * _If_ the zip file does not contain a `code.xdelta` file, skip this step
     * Run `xdeltaUI.exe`
       * Select `Patch`: `code.xdelta` from the zip archive
       * Select `Source File`: `code-JA.bin` inside your main folder (e.g. `DQM2/code-JA.bin`)
