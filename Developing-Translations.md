@@ -6,11 +6,17 @@ These instructions show you how to use this repository for contributing to this 
 Navigation:
   1. [Prerequisites](#prerequisites)
   2. [Setup Workspace](#setup-workspace)
+     1. [The CIA](#the-cia)
+     2. [The Translation](#the-translation)
   3. [Update Workspace](#update-workspace)
   4. [Editing Files](#editing-files)
   5. [Game Patching](#game-patching)
+     1. [Distribute](#distribute)
+     2. [Send](#send)
   6. [Contributing](#contributing)
   7. [Releasing Patches](#releasing-patches)
+     1. [Prepare CIA Folder](#prepare-cia-folder)
+     2. [Create Patches](#create-patches)
 
 ## Prerequisites
 You need:
@@ -121,7 +127,8 @@ The content of the folders is as follows:
 ## Game Patching
 This is done by using two scripts from the `Translation Toolkit`.  
 
-Now you need to distribute the correct files.
+### Distribute
+First you need to distribute the correct files.
   * Run `TranslationToolkit.exe`
     * Enter `D` to distribute
     * Enter the language you want to patch (e.g. `EN` _or_ `DE,EN`)
@@ -130,6 +137,7 @@ Now you need to distribute the correct files.
     * Enter `y` to start the script
     * Wait until the process is finished
 
+### Send
 Then you need to send those files to the 3DS using FTP.
   * Boot the 3DS
     * Start your FTP application
