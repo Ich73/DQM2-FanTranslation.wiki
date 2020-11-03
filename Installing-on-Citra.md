@@ -1,12 +1,14 @@
-These instructions show you how to install the latest changes on Citra using LayeredFS Patching.
+These instructions show you how to install the latest changes on Citra using LayeredFS Patching.  
+Alternatively you can follow the [Installing Releases](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-Releases) instructions and install the patched CIA on Citra.
 
 Navigation:
   1. [Prerequisites](#prerequisites)
   2. [Setup Workspace](#setup-workspace)
      1. [The CIA](#the-cia)
      2. [The Translation](#the-translation)
-  3. [Update Workspace](#update-workspace)
-  4. [Game Patching](#game-patching)
+  3. [Install the Game](#install-the-game)
+  4. [Update Workspace](#update-workspace)
+  5. [Game Patching](#game-patching)
      1. [Distribute](#distribute)
      2. [Send](#send)
 
@@ -26,7 +28,7 @@ First you need to obtain a `.cia` file of the game. This can be done as follows 
   * Boot the 3DS while holding `START` to launch Godmode9
   * Navigate to `[C:] GAMECART`
   * Press `A` on the `00040000000cf500.trim.3ds` file in the drive
-  * Select `Copy to /gm9/out`
+  * Select `NCSD image options...`, then select `Build CIA from file`
   * Press `START` to save and reboot
   * Your `.cia` file will be in the `/gm9/out` folder on the SD card
 
@@ -87,6 +89,12 @@ To copy the required files from the CIA folder and download and apply all patche
        * Enter `n`
     * Enter `y` to start the script
     * Wait until the process is finished
+
+## Install the Game
+To install the game on Citra you need to do the following.
+  * Copy the `.cia` file from the SD card to your computer
+  * Run `Citra`
+    * Choose `File > Install CIA...` and select your `.cia` file
 
 ## Update Workspace
 _Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
