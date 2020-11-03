@@ -20,7 +20,7 @@ First you need to obtain a `.cia` file of the game. This can be done as follows 
   * Boot the 3DS while holding `START` to launch Godmode9
   * Navigate to `[C:] GAMECART`
   * Press `A` on the `00040000000cf500.trim.3ds` file in the drive
-  * Select `Copy to /gm9/out`
+  * Select `NCSD image options...`, then select `Build CIA from file`
   * Press `START` to save and reboot
   * Your `.cia` file will be in the `/gm9/out` folder on the SD card
 
