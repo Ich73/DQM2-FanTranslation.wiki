@@ -4,8 +4,9 @@ Navigation:
      1. [`Demo`](#demo)
      2. [`Field`](#field)
   3. [`Banner`](#banner)
-  4. [`Font`](#font)
-  5. [`Layout` & `NaviMap`](#layout--navimap)
+  4. [`Code`](#code)
+  5. [`Font`](#font)
+  6. [`Layout` & `NaviMap`](#layout--navimap)
 
 ## `Message`
 _Note:_ For more information on individual files read [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files#details).
@@ -57,6 +58,15 @@ _Note:_ For more information read [Editing the Banner](https://github.com/Ich73/
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `banner.cgfx` | 🗸 | |
+
+## `Code`
+_Note:_ For more information on individual modifications read [Editing the Code](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Code#modifications).
+| Modification | Status | Comment |
+| ------------ | :----: | ------- |
+| Dialogue Buffer | 🗸 | |
+| Item Sack Buffer | 🗸 | |
+| Main Character Names | 🗸 | |
+| Text Input Screens Order | 🗸 | |
 
 ## `Font`
 _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
