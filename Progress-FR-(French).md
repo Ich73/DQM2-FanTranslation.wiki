@@ -6,7 +6,8 @@ Navigation:
   3. [`Banner`](#banner)
   4. [`Code`](#code)
   5. [`Font`](#font)
-  6. [`Layout` & `NaviMap`](#layout--navimap)
+  6. [`Layout`](#layout)
+  7. [`NaviMap`](#navimap)
 
 ## `Message`
 _Note:_ For more information on individual files read [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files#details).
@@ -76,8 +77,14 @@ _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich7
 | `FontDefault.bcfnt` | - | |
 | `FontLarge.bcfnt`   | 🗸 | |
 
-## `Layout` & `NaviMap`
-_Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+## `Layout`
+_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| ... | ... | ... |
+
+## `NaviMap`
+_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | ... | ... | ... |
