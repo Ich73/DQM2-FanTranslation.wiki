@@ -6,7 +6,8 @@ Navigation:
   3. [`Banner`](#banner)
   4. [`Code`](#code)
   5. [`Font`](#font)
-  6. [`Layout` & `NaviMap`](#layout--navimap)
+  6. [`Layout`](#layout)
+  7. [`NaviMap`](#navimap)
 
 ## `Message`
 _Note:_ For more information on individual files read [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files#details).
@@ -76,23 +77,37 @@ _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich7
 | `FontDefault.bcfnt` | 🗸 | use `P`, `H` and `G` for monster sizes |
 | `FontLarge.bcfnt`   | 🗸 | |
 
-## `Layout` & `NaviMap`
-_Note:_ Only `.bclim` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+## `Layout`
+_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `title_menu_bg.bclim`<br>`title_up_logo.bclim`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | 🗸 | translate game title and logo |
+| `title_menu_bg.bclim`<br>`title_up_logo.bclim` | 🗸 | translate game title and logo |
+| `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | 🗸 | translate game title and logo for new adventure cutscene |
 | `attention_low.bclim`<br>`attention_up.bclim` | 🗸 | use as about screen |
 | `df_lv.bclim`<br>`df_rank.bclim` | 🗸 | match design of `df_rank.bclim`<br>change `RANK:` to `Rank:` |
 | `btl_x2.bclim`<br>`btl_x3.bclim` | 🗸 | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
 | `pop_miss.bclim` | 🗸 | translate attack miss `ミス!` to `Miss!` |
 | `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_p_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim` | 🗸 | translate team `パーテイ` as `Team`<br>translate standby team `スタンバイ` as `Standby`<br>translate opposing team `相手パーテイ` as `VS Team`<br>translate opposing standby team `相手スタンバイ` as `VS Standby`<br>translate monster farm `預かり所` as `Farm` |
-| `start_01.bclim`<br>`start_02.bclim`<br>`start_03.bclim`<br>`start_04.bclim`<br>`start_05.bclim`<br>`start_06.bclim`<br>`start_07.bclim`<br>`start_08.bclim`<br>`start_09.bclim`<br>`start_10.bclim`<br>`start_11.bclim`<br>`start_12.bclim`<br>`X_button_02.bclim`<br>`X_button_03.bclim`<br>`Y_button.bclim`<br>`Y_button_01.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_08.bclim`<br>`Y_button_09.bclim` | 🗸 | translate texts |
+| `start_01.bclim`<br>`start_02.bclim`<br>`start_03.bclim`<br>`start_04.bclim`<br>`start_05.bclim`<br>`start_06.bclim`<br>`start_07.bclim`<br>`start_08.bclim`<br>`start_09.bclim`<br>`start_10.bclim`<br>`start_11.bclim`<br>`start_12.bclim`<br>`X_button_02.bclim`<br>`X_button_03.bclim`<br>`Y_button.bclim`<br>`Y_button_01.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_08.bclim` | 🗸 | translate texts |
 | `sd_pad_l.bclim`<br>`sd_pad_r.bclim` | 🗸 | translate 3d rotate texts<br>`右回転` and `左回転` as `_` and `Rotate` |
 | `df_ap_point.bclim` | 🗸 | translate judge battle points<br>`ジャッジポイント` as `Judge Points` |
-| `qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | 🗸 | translate quest start message<br>`クエストスタート` as `GO!!!!!!!!!!!!` |
+| `quest_start.bclyt`<br>`quest_start_start.bclan`<br>`qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | 🗸 | translate quest start message<br>`クエストスタート` as `START!` |
 | `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | 🗸 | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!` |
 | `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | 🗸 | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE` |
 | `df_blank.bclim` | 🗸 | translate quest lottery fail<br>`ざんねん!!` as `Oh, No…` |
 | `df_treasure.bclim`<br>`df_get_efct.bclim` | 🗸 | translate quest lottery win<br>`おたからGET!!` as `Main Prize!!` |
 | `tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim` | | |
+| ... | ... | ... |
+
+## `NaviMap`
+_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `Y_button_09.bclim` | 🗸 | translate text |
+| `nm_place_out.bclim` | 🗸 | translate leave location `外出する` as `Leave` |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | 🗸 | translate locations for Oasis Key |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | 🗸 | translate locations for Pirate Key |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim`<br>`nm_place_04.bclim`<br>`nm_place_05.bclim` | 🗸 | translate locations for Ice Key |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | 🗸 | translate locations for Sky Key |
+| `M_01.bclyt`<br>`M_04.bclyt`<br>`M_06.bclyt`<br>`M_11.bclyt`<br>`M_25.bclyt`<br>`M_26.bclyt` | 🗸 | translate locations for Great Log |
 | ... | ... | ... |
