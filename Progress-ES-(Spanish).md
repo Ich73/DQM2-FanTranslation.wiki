@@ -64,29 +64,29 @@ _Note:_ For more information read [Editing the Banner](https://github.com/Ich73/
 _Note:_ For more information on individual modifications read [Editing the Code](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Code#modifications).
 | Modification | Status | Comment |
 | ------------ | :----: | ------- |
-| Dialogue Buffer | 🗸 | |
-| Item Sack Buffer | 🗸 | |
-| Main Character Names | 🗸 | |
-| Text Input Screens Order | 🗸 | |
-| Monster Nickname Length | 🗸 | |
+| Dialogue Buffer | ✓ | |
+| Item Sack Buffer | ✓ | |
+| Main Character Names | ✓ | |
+| Text Input Screens Order | ✓ | |
+| Monster Nickname Length | ✓ | |
 
 ## `Font`
 _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `FontDefault.bcfnt` | - | |
-| `FontLarge.bcfnt`   | 🗸 | |
+| `FontLarge.bcfnt`   | ✓ | |
 
 ## `Layout`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `title_menu_bg.bclim`<br>`title_up_logo.bclim` | 🗸 | translate game title and logo |
-| `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | 🗸 | translate game title and logo for new adventure cutscene |
-| `btl_x2.bclim`<br>`btl_x3.bclim` | 🗸 | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
-| `quest_start.bclyt`<br>`quest_start_start.bclan`<br>`qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | 🗸 | translate quest start message<br>`クエストスタート` as `START!`<br>_(text in EN)_ |
-| `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | 🗸 | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!`<br>_(text in EN)_ |
-| `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | 🗸 | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE`<br>_(text in EN)_ |
+| `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
+| `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
+| `btl_x2.bclim`<br>`btl_x3.bclim` | ✓ | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
+| `quest_start.bclyt`<br>`quest_start_start.bclan`<br>`qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | ✓ | translate quest start message<br>`クエストスタート` as `START!`<br>_(text in EN)_ |
+| `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | ✓ | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!`<br>_(text in EN)_ |
+| `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | ✓ | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE`<br>_(text in EN)_ |
 | ... | ... | ... |
 
 ## `NaviMap`
