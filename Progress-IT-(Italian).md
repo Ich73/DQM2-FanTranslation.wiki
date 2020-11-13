@@ -64,18 +64,18 @@ _Note:_ For more information read [Editing the Banner](https://github.com/Ich73/
 _Note:_ For more information on individual modifications read [Editing the Code](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Code#modifications).
 | Modification | Status | Comment |
 | ------------ | :----: | ------- |
-| Dialogue Buffer | 🗸 | |
-| Item Sack Buffer | 🗸 | |
-| Main Character Names | 🗸 | |
-| Text Input Screens Order | 🗸 | |
-| Monster Nickname Length | 🗸 | |
+| Dialogue Buffer | ✓ | |
+| Item Sack Buffer | ✓ | |
+| Main Character Names | ✓ | |
+| Text Input Screens Order | ✓ | |
+| Monster Nickname Length | ✓ | |
 
 ## `Font`
 _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `FontDefault.bcfnt` | - | |
-| `FontLarge.bcfnt`   | 🗸 | |
+| `FontLarge.bcfnt`   | ✓ | |
 
 ## `Layout`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
