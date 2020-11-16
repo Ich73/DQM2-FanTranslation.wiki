@@ -35,8 +35,8 @@ To patch games you need to enable game patching in Luma.
 ## Setup Workspace
 ### The CIA
 #### Dumping
-First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game).  
-If you have the official v1.1 update installed you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update).
+First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia).  
+If you have the official v1.1 update installed you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update-cia).
 
 #### Extracting
 The next step is to extract the `.cia`.
@@ -120,6 +120,7 @@ First you need to distribute the correct files.
     * Wait until the process is finished
 
 ### Send
+#### 3DS
 Then you need to send those files to the 3DS using FTP.
   * Boot the 3DS
     * Start your FTP application
@@ -132,6 +133,16 @@ Then you need to send those files to the 3DS using FTP.
     * Enter the Port for the FTP connection. FTPD displays it on the top screen (e.g. [192.168.1.1]:**5000**).
     * Enter the username for the FTP connection. In FTPD you can configure this in the settings by opening the Menu (Y) and selecting Settings.
     * Enter the password for the FTP connection. This value can be configured the same way as the username can.
+    * Enter `y` to start the script
+    * Wait until the process is finished
+
+#### Citra
+Then you need to send those files to Citra.
+  * Run `TranslationToolkit.exe`
+    * Enter `SC` to send to Citra
+      * If you want to force overriding all files enter `SC -f` instead
+    * Enter the folder from the `D` script (e.g. `_dist_v1.0_EN`)
+    * Enter `00040000000cf500` (the title ID)
     * Enter `y` to start the script
     * Wait until the process is finished
 
