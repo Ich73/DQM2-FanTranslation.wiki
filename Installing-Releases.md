@@ -1,7 +1,9 @@
 **&#x1F534; _New:_ Completely new instructions for faster Installation and support for the official v1.1 update. &#x1F534;**  
   
-These instructions show you how to install a [release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) on your 3DS with CFW.  
-For the old version of these instructions read [Installing Releases (Manual)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-Releases-(Manual)).
+These instructions show you how to install a [Release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) on your 3DS with CFW.  
+  
+For the old version of these instructions read [Installing Releases (Manual)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-Releases-(Manual)).  
+If you want to install a Release on Citra read [Installing on Citra (Release)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra-(Release)).
 
 ## Prerequisites
 You need:
@@ -16,8 +18,8 @@ You need:
 _Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
 
 ### Dumping
-First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game).  
-If you have the official v1.1 update installed you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update).
+First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia).  
+If you have the official v1.1 update installed you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update-cia).
 
 ### Workspace
 Create a new folder and place the following in it:
