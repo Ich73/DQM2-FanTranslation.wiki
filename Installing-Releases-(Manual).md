@@ -9,19 +9,13 @@ You need:
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
 ## Setup 
-_Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
-_Note:_ The step `Original v1.0` is mandatory. The step `Update v1.1` is optional.
+_Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.
 
-### Original v1.0
-First you need to obtain a `.cia` file of the game. This can be done as follows when you own a copy of the original japanese game (inspired by [this guide](https://gist.github.com/PixelSergey/73d0a4bc1437dbaa53a1d1ce849fdda1)).
-  * Insert the game into your 3DS
-  * Boot the 3DS while holding `START` to launch Godmode9
-  * Navigate to `[C:] GAMECART`
-  * Press `A` on the `00040000000cf500.trim.3ds` file in the drive
-  * Select `NCSD image options...`, then select `Build CIA from file`
-  * Press `START` to save and reboot
-  * Your `.cia` file will be in the `/gm9/out` folder on the SD card
+### Dumping
+First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia).  
+If you have the official v1.1 update installed you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update-cia).
 
+### Extracting
 The next step is to extract the `.cia`.
   * Install Hacking Toolkit by running `SetupUS.exe` from the previously downloaded `Hacking Toolkit V9`
     * Click `Install`
@@ -39,20 +33,7 @@ The next step is to extract the `.cia`.
   * Copy `code.bin` from the folder `ExtractedExeFS` to your main folder and name it `code-JA.bin` (e.g. `DQM2/banner-JA.bin`)
   * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
-### Update v1.1
-If you want to play v1.1 of the game, you need a `.cia` file of the update. When you have already installed the update you can do the following.
-  * Boot the 3DS while holding `START` to launch Godmode9
-  * Navigate to `[1:] SYSNAND CTRNAND` (or `[A:] SYSNAND SD`) and press `R+A`
-  * Select `Search for titles`
-  * Press `A` to continue
-  * Press `A` on the file with the ID `0004000E000CF500`
-  * Select `TMD file options...`
-  * Select `Build CIA (standard)`
-  * Press `A` to continue
-  * Press `START` to reboot
-  * Your `.cia` file will be in the `/gm9/out` folder on the SD card
-
-Now you need to extract the update CIA as well.
+If you have a `.cia` file of the update as well you need to extract it as well.
   * Copy the `.cia` file from the SD card to your computer inside a different empty folder and name it something short (e.g. `DQM2-v1.1/DQM2-v1.1.cia`)
   * Copy `HackingToolkit3DS.exe` from the previously downloaded `Hacking Toolkit V9` inside that folder
   * Run `HackingToolkit3DS.exe`
