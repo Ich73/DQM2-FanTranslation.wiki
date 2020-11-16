@@ -1,7 +1,9 @@
 **&#x1F534; _Important:_ You need at least v2.1.0 of Translation Toolkit. &#x1F534;**  
 **&#x1F535; _New:_ If you want to play v1.1 of the game, you need to do [Setup Workspace](#setup-workspace) again. &#x1F535;**
 
-These instructions show you how to install the latest changes on your 3DS using Luma's LayeredFS Patching.
+These instructions show you how to install the latest changes on your 3DS using Luma's LayeredFS Patching.  
+  
+If you want to install a LayeredFS Patch on Citra read [Installing on Citra (LayeredFS)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra-(LayeredFS)).
 
 Navigation:
   1. [Prerequisites](#prerequisites)
