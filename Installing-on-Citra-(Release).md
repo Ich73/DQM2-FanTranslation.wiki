@@ -41,4 +41,4 @@ The last step is to install the patched file(s) on Citra.
   * _For CIA:_ Choose `File > Install CIA...` and select the `.cia` file of the patched game
   * _For 3DS:_ Choose `File > Load File...` and select the `.3ds` file of the patched game
 
-Now you have the translated game installed on your 3DS.
+Now you have the translated game installed on Citra.
