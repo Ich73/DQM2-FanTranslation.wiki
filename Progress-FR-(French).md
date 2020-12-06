@@ -29,7 +29,7 @@ _Note:_ For more information on individual files read [Editing .binJ Files](http
 | `msg_library.binJ`      | `0/549 (0%)`     |        | |
 | `msg_menu.binJ`         | `0/1947 (0%)`    |        | |
 | `msg_monhelp.binJ`      | `0/816 (0%)`     |        | |
-| `msg_monstername.binJ`  | `544/1012 (53%)` |        | some monsternames |
+| `msg_monstername.binJ`  | `687/1012 (67%)` |        | some monsternames |
 | `msg_playerjob.binJ`    | `0/10 (0%)`      |        | |
 | `msg_skillname.binJ`    | `0/384 (0%)`     |        | |
 | `msg_suddennet.binJ`    | `0/83 (0%)`      |        | |
@@ -37,7 +37,7 @@ _Note:_ For more information on individual files read [Editing .binJ Files](http
 | `msg_tokusei.binJ`      | `0/334 (0%)`     |        | |
 | `msg_traveler.binJ`     | `0/95 (0%)`      |        | |
 | `msg_wifi.binJ`         | `0/372 (0%)`     |        | |
-| **Total**               | `544/10741 (5%)` | `0/24` | |
+| **Total**               | `687/10741 (6%)` | `0/24` | |
 
 ## `Event`
 ### `Demo`
