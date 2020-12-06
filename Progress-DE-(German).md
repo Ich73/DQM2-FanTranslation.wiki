@@ -29,7 +29,7 @@ _Note:_ For more information on individual files read [Editing .binJ Files](http
 | `msg_library.binJ`      | `275/549 (50%)`    |        | locations, menus and stat-boost skills |
 | `msg_menu.binJ`         | `945/1947 (48%)`   |        | basic menus |
 | `msg_monhelp.binJ`      | `0/816 (0%)`       |        | |
-| `msg_monstername.binJ`  | `561/1012 (55%)`   |        | some monsternames |
+| `msg_monstername.binJ`  | `566/1012 (55%)`   |        | some monsternames |
 | `msg_playerjob.binJ`    | `10/10 (100%)`     | ✓      | |
 | `msg_skillname.binJ`    | `0/384 (0%)`       |        | |
 | `msg_suddennet.binJ`    | `0/83 (0%)`        |        | |
@@ -37,7 +37,7 @@ _Note:_ For more information on individual files read [Editing .binJ Files](http
 | `msg_tokusei.binJ`      | `66/334 (19%)`     |        | only stat boosts |
 | `msg_traveler.binJ`     | `0/95 (0%)`        |        | |
 | `msg_wifi.binJ`         | `0/372 (0%)`       |        | |
-| **Total**               | `3967/10741 (36%)` | `4/24` | |
+| **Total**               | `3968/10741 (36%)` | `4/24` | |
 
 ## `Event`
 ### `Demo`
@@ -83,6 +83,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
 | `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
+| `ir_29_00.bclim`<br>`ir_29_01.bclim`<br>`rk_29_00.bclim`<br>`rk_29_01.bclim` | ✓ | translate game title and logo for staffroll |
 | `attention_low.bclim`<br>`attention_up.bclim` | ✓ | use as about screen |
 | `df_lv.bclim`<br>`df_rank.bclim`<br>`hp.bclim` | ✓ | change `Lv` to `St` (Stufe)<br>change `RANK:` to `Rank:`<br>change `HP` to `LP` (Lebenspunkte) |
 | `btl_x2.bclim`<br>`btl_x3.bclim` | ✓ | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
