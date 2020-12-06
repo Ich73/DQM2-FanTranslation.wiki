@@ -29,7 +29,7 @@ _Note:_ For more information on individual files read [Editing .binJ Files](http
 | `msg_library.binJ`      | `0/549 (0%)`     |        | |
 | `msg_menu.binJ`         | `0/1947 (0%)`    |        | |
 | `msg_monhelp.binJ`      | `0/816 (0%)`     |        | |
-| `msg_monstername.binJ`  | `570/1012 (56%)` |        | some monsternames |
+| `msg_monstername.binJ`  | `571/1012 (56%)` |        | some monsternames |
 | `msg_playerjob.binJ`    | `0/10 (0%)`      |        | |
 | `msg_skillname.binJ`    | `0/384 (0%)`     |        | |
 | `msg_suddennet.binJ`    | `0/83 (0%)`      |        | |
@@ -37,7 +37,7 @@ _Note:_ For more information on individual files read [Editing .binJ Files](http
 | `msg_tokusei.binJ`      | `0/334 (0%)`     |        | |
 | `msg_traveler.binJ`     | `0/95 (0%)`      |        | |
 | `msg_wifi.binJ`         | `0/372 (0%)`     |        | |
-| **Total**               | `570/10741 (5%)` | `0/24` | |
+| **Total**               | `571/10741 (5%)` | `0/24` | |
 
 ## `Event`
 ### `Demo`
@@ -83,6 +83,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
 | `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
+| `ir_29_00.bclim`<br>`ir_29_01.bclim`<br>`rk_29_00.bclim`<br>`rk_29_01.bclim` | ✓ | translate game title and logo for staffroll |
 | `btl_x2.bclim`<br>`btl_x3.bclim` | ✓ | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
 | `quest_start.bclyt`<br>`quest_start_start.bclan`<br>`qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | ✓ | translate quest start message<br>`クエストスタート` as `START!`<br>_(text in EN)_ |
 | `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | ✓ | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!`<br>_(text in EN)_ |
