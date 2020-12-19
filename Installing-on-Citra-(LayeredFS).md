@@ -18,7 +18,6 @@ You need:
   * the 3DS emulator [Citra](https://citra-emu.org/)
   * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit/releases/latest)
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
-  * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
 ## Setup Workspace
 ### The CIA
@@ -54,7 +53,6 @@ If you have a `.cia` file of the update as well you need to extract it as well.
 ### The Translation
 Now it is time to prepare your workspace.
   * Create a new empty translation folder (e.g. `DQM2-Translation`)
-  * Copy `xdelta.exe` from the previously downloaded `xdelta UI` to your translation folder (e.g. `DQM2-Translation/xdelta.exe`)
   * Copy `TranslationToolkit.exe` from the previously downloaded `Translation Toolkit` to your translation folder (e.g. `DQM2-Translation/TranslationToolkit.exe`)
 
 To copy the required files from the CIA folder and download and apply all patches do the following.
