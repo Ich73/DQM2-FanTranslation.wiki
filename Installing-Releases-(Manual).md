@@ -7,9 +7,17 @@ You need:
   * a [release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) you want to install
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
   * [xdelta UI](http://www.romhacking.net/utilities/598/)
+  * [xdelta v3.1.0](https://github.com/jmacd/xdelta-gpl/releases/tag/v3.1.0)
 
 ## Setup 
 _Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.
+
+### xdelta
+In order to use xdelta UI with this translation, you need to update the version of xdelta used for xdelta UI.
+  * Copy the downloaded `xdelta3-3.1.0-<os>.exe.zip` archive to your xdelta UI folder
+  * Extract the archive
+  * Delete the old `xdelta.exe` file
+  * Rename the extracted `xdelta3-3.1.0-<os>.exe` to `xdelta.exe`
 
 ### Dumping
 First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia).  
