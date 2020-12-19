@@ -1,4 +1,4 @@
-**&#x1F534; _Important:_ You need at least v2.1.0 of Translation Toolkit. &#x1F534;**  
+**&#x1F536; _Important:_ You need at least v2.4.0 of Translation Toolkit. &#x1F536;**  
 **&#x1F535; _New:_ If you want to play v1.1 of the game, you need to do [Setup Workspace](#setup-workspace) again. &#x1F535;**
 
 These instructions show you how to install the latest changes on your 3DS using Luma's LayeredFS Patching.  
@@ -21,7 +21,6 @@ You need:
     * including an FTP Server, I recommend [FTPD](https://github.com/mtheall/ftpd)
   * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit/releases/latest)
   * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
-  * [xdelta UI](http://www.romhacking.net/utilities/598/)
 
 To patch games you need to enable game patching in Luma.
   * Boot the 3DS while holding `SELECT` to launch Luma3DS configuration
@@ -62,7 +61,6 @@ If you have a `.cia` file of the update as well you need to extract it as well.
 ### The Translation
 Now it is time to prepare your workspace.
   * Create a new empty translation folder (e.g. `DQM2-Translation`)
-  * Copy `xdelta.exe` from the previously downloaded `xdelta UI` to your translation folder (e.g. `DQM2-Translation/xdelta.exe`)
   * Copy `TranslationToolkit.exe` from the previously downloaded `Translation Toolkit` to your translation folder (e.g. `DQM2-Translation/TranslationToolkit.exe`)
 
 To copy the required files from the CIA folder and download and apply all patches do the following.
