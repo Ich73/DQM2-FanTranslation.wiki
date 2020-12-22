@@ -89,7 +89,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `btl_x2.bclim`<br>`btl_x3.bclim` | ✓ | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
 | `bonusx2.bclim`<br>`bonusx4.bclim` | ✓ | translate battle reward bonus `ボーナス` as `Bonus` |
 | `pop_miss.bclim` | ✓ | translate attack miss `ミス!` to `Miss!` |
-| `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_p_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim` | ✓ | translate team `パーテイ` as `Team`<br>translate standby team `スタンバイ` as `Standby`<br>translate opposing team `相手パーテイ` as `VS Team`<br>translate opposing standby team `相手スタンバイ` as `VS Standby`<br>translate monster farm `預かり所` as `Farm` |
+| `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_p_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim`<br>`tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim` | ✓ | translate team `パーテイ` as `Team`<br>translate standby team `スタンバイ` as `Standby`<br>translate opposing team `相手パーテイ` as `VS Team`<br>translate opposing standby team `相手スタンバイ` as `VS Standby`<br>translate monster farm `預かり所` as `Farm`<br>translate `登録パーティ` as `Reg. Team`<br>translate `交換` as `Swap`<br>translate `メンバー` as `Member`<br>translate `自分` as `Own`<br>translate `相手` as `VS` |
 | `start_01.bclim`<br>`start_02.bclim`<br>`start_03.bclim`<br>`start_04.bclim`<br>`start_05.bclim`<br>`start_06.bclim`<br>`start_07.bclim`<br>`start_08.bclim`<br>`start_09.bclim`<br>`start_10.bclim`<br>`start_11.bclim`<br>`start_12.bclim`<br>`X_button_02.bclim`<br>`X_button_03.bclim`<br>`Y_button.bclim`<br>`Y_button_01.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_08.bclim` | ✓ | translate texts |
 | `sd_pad_l.bclim`<br>`sd_pad_r.bclim` | ✓ | translate 3d rotate texts<br>`右回転` and `左回転` as `_` and `Rotate` |
 | `df_ap_point.bclim` | ✓ | translate judge battle points<br>`ジャッジポイント` as `Judge Points` |
@@ -98,7 +98,6 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | ✓ | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE` |
 | `df_blank.bclim` | ✓ | translate quest lottery fail<br>`ざんねん!!` as `Oh, No…` |
 | `df_treasure.bclim`<br>`df_get_efct.bclim` | ✓ | translate quest lottery win<br>`おたからGET!!` as `Main Prize!!` |
-| `tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim` | | |
 | ... | ... | ... |
 
 ## `NaviMap`
