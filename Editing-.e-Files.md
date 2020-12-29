@@ -635,7 +635,7 @@ Those files store dialog texts for a certain location.
 | `MAA33.e`   | Medal Grandpa [Westend, West] |
 | `MAA34.e`   | Private House [Westend, North-East] |
 | `MAA35.e`   | Private House [Westend, South-East] |
-| `MAA36.e`   | Posuta's House [Westend, North] |
+| `MAA36.e`   | Poster's House [Westend, North] |
 | `MAA37.e`   | Private House [Eastend, West] |
 | `MAA38.e`   | Private House [Eastend, East] |
 | `MAA39.e`   | Home [Monster Farm] |
