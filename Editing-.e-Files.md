@@ -630,7 +630,7 @@ Those files store dialog texts for a certain location.
 | `MAA28.e`   | Prince's Room [Castle 1F, East] |
 | `MAA29.e`   | Treasure Chamber [Terrace 3F, West] |
 | `MAA30.e`   | Treasure Chamber [Terrace 3F, East] |
-| `MAA31.e`   | Library [Castle Entrance, West|
+| `MAA31.e`   | Library [Castle Entrance, West] |
 | `MAA32.e`   | Monster Arena [Castle Entrance, 2x East] |
 | `MAA33.e`   | Medal Grandpa [Westend, West] |
 | `MAA34.e`   | Private House [Westend, North-East] |
