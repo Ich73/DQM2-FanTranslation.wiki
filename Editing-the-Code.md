@@ -13,6 +13,7 @@ Navigation:
      3. [Main Character Names](#main-character-names)
      4. [Text Input Screens Order](#text-input-screens-order)
      5. [Monster Nickname Length](#monster-nickname-length)
+     6. [Key Name Buffer](#key-name-buffer)
 
 ### Disassembly
 To disassemble the `code.bin` file with IDA do the following.
@@ -152,4 +153,35 @@ The following modification change the amount of entered characters to zero. So y
 <tr><th>v1.0</th><th>v1.1</th></tr>
 </thead><tbody>
 <tr><td><code>0x177A24</code></td><td><code>0x178A14</code></td><td><code>02 00 56 E3</code></td><td><code>00 00 56 E3</code></td></tr>
+</tbody></table>
+
+#### Key Name Buffer
+When entering a key world of a custom made key the game crashes if the combined key name is longer than 32 characters.  
+The following modifications solve that problem by increasing the buffer size.
+<table><thead>
+<tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th rowspan=2>Edited Bytes</th></tr>
+<tr><th>v1.0</th><th>v1.1</th></tr>
+</thead><tbody>
+<tr><td><code>0x2EE80</code></td><td><code>0x2F430</code></td><td><code>01 B0 A0 E1</code></td><td><code>01 B0 81 E0</code></td></tr>
+<tr><td><code>0x172900</code></td><td><code>0x1738F0</code></td><td><pre>
+00 80 8D E5  04 80 8D E5
+08 80 8D E5  0C 80 8D E5
+10 80 8D E5  14 80 8D E5
+18 80 8D E5  1C 80 8D E5
+20 80 8D E5  24 80 8D E5
+28 80 8D E5  2C 80 8D E5
+30 80 8D E5  34 80 8D E5
+38 80 8D E5  3C 80 8D E5
+</pre></td><td><pre>
+CE CE 4D E2  0C 30 A0 E1
+00 20 A0 E3  00 80 8C E5
+04 C0 8C E2  02 20 82 E2
+40 00 52 E3  FA FF FF 1A
+00 C0 A0 E3  00 20 A0 E3
+00 F0 20 E3  00 F0 20 E3
+00 F0 20 E3  00 F0 20 E3
+00 F0 20 E3  00 F0 20 E3
+</pre></td></tr>
+<tr><td><code>0x172970</code></td><td><code>0x173960</code></td><td><code>0D 30 A0 E1</code></td><td><code>00 F0 20 E3</code></td></tr>
+<tr><td><code>0x172A28</code></td><td><code>0x173A18</code></td><td><code>0D 10 A0 E1</code></td><td><code>CE 1E 4D E2</code></td></tr>
 </tbody></table>
