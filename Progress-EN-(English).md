@@ -70,6 +70,7 @@ _Note:_ For more information on individual modifications read [Editing the Code]
 | Text Input Screens Order | ✓ | |
 | Monster Nickname Length | ✓ | |
 | Key Name Buffer | ✓ | |
+| Hardcoded Texts | ✓ | |
 
 ## `Font`
 _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
