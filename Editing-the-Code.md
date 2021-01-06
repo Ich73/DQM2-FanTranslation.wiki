@@ -14,6 +14,7 @@ Navigation:
      4. [Text Input Screens Order](#text-input-screens-order)
      5. [Monster Nickname Length](#monster-nickname-length)
      6. [Key Name Buffer](#key-name-buffer)
+     7. [Hardcoded Texts](#hardcoded-texts)
 
 ### Disassembly
 To disassemble the `code.bin` file with IDA do the following.
@@ -45,6 +46,7 @@ To fix this the following modifications change the buffer address by 0x8000 byte
 <tr><td><code>0x100E0</code></td><td><code>0x10770</code></td><td><code>00 10 A0 E1 08 10 85 E5 42</code></td><td><code>02 09 80 E2 02 6B A0 E3 41</code></td></tr>
 </tbody></table>
 
+
 #### Item Sack Buffer
 With the original code the have value for items in the item sack changed if the itemname was 15 to 20 characters long.  
 If the name was longer than 21 characters the name itself was displayed incorrectly as well.  
@@ -57,6 +59,7 @@ To fix this the following modifications change the buffer address so it doesn't 
 <tr><td><code>0x498A9C</code></td><td><code>0x49A210</code></td><td><code>08 00 8D E2</code></td><td><code>12 0C 4D E2</code></td></tr>
 <tr><td><code>0x498AA8</code></td><td><code>0x49A21C</code></td><td><code>08 10 8D E2</code></td><td><code>12 1C 4D E2</code></td></tr>
 </tbody></table>
+
 
 #### Main Character Names
 The names for イル (Iru → Tara) and ルカ (Ruka/Luca → Cobi) are defined inside the code.  
@@ -75,13 +78,14 @@ The names are encoded with the same table used for `.binJ` and `.e` files (see [
 
 ##### b) Dialogue Name
 <table><thead>
-<tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th rowspan=2>Edited Bytes</th></tr>
-<tr><th>v1.0</th><th>v1.1</th></tr>
+<tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th colspan=2>Edited Bytes</th></tr>
+<tr><th>v1.0</th><th>v1.1</th><th>v1.0</th><th>v1.1</th></tr>
 </thead><tbody>
-<tr><td><code>0x20B80C</code></td><td><code>0x20C7D8</code></td><td><code>04 10 8D E2</code></td><td><code>04 10 9D E5</code></td></tr>
-<tr><td><code>0x20B814</code></td><td><code>0x20C7E0</code></td><td><code>0D 10 A0 E1</code></td><td><code>00 10 1D E5</code></td></tr>
-<tr><td><code>0x20B860</code></td><td><code>0x20C82C</code></td><td><code>A8 D7 E3 1B D7 B0 E3 1B</code></td><td><code>FC D0 66 00 18 D1 66 00</code></td></tr>
+<tr><td><code>0x20B80C</code></td><td><code>0x20C7D8</code></td><td><code>04 10 8D E2</code></td><td colspan=2><code>04 10 9D E5</code></td></tr>
+<tr><td><code>0x20B814</code></td><td><code>0x20C7E0</code></td><td><code>0D 10 A0 E1</code></td><td colspan=2><code>00 10 1D E5</code></td></tr>
+<tr><td><code>0x20B860</code></td><td><code>0x20C82C</code></td><td><code>A8 D7 E3 1B D7 B0 E3 1B</code></td><td><code>FC D0 66 00 18 D1 66 00</code></td><td><code>CC E0 66 00 E8 E0 66 00</code></td></tr>
 </tbody></table>
+
 
 #### Text Input Screens Order
 When entering the name for the player or a monster the order of the character sets favors the japanese characters.  
@@ -155,6 +159,7 @@ The following modification change the amount of entered characters to zero. So y
 <tr><td><code>0x177A24</code></td><td><code>0x178A14</code></td><td><code>02 00 56 E3</code></td><td><code>00 00 56 E3</code></td></tr>
 </tbody></table>
 
+
 #### Key Name Buffer
 When entering a key world of a custom made key the game crashes if the combined key name is longer than 32 characters.  
 The following modifications solve that problem by increasing the buffer size.
@@ -184,4 +189,71 @@ CE CE 4D E2  0C 30 A0 E1
 </pre></td></tr>
 <tr><td><code>0x172970</code></td><td><code>0x173960</code></td><td><code>0D 30 A0 E1</code></td><td><code>00 F0 20 E3</code></td></tr>
 <tr><td><code>0x172A28</code></td><td><code>0x173A18</code></td><td><code>0D 10 A0 E1</code></td><td><code>CE 1E 4D E2</code></td></tr>
+</tbody></table>
+
+
+#### Hardcoded Texts
+Some texts displayed in game are not stored in romfs files but are directly stored inside the code.  
+The modifications in [a)](#a-text-addresses) change the addresses used to read the texts while the modifications in [b)](#b-translations) store the translated texts to be used.
+
+##### a) Text Addresses
+<table><thead>
+<tr><th colspan=2>Address</th><th colspan=2>Original Bytes</th><th colspan=2>Edited Bytes</th><th rowspan=2>Comment</th></tr>
+<tr><th>v1.0</th><th>v1.1</th><th>v1.0</th><th>v1.1</th><th>v1.0</th><th>v1.1</th></tr>
+</thead><tbody>
+<tr><td><code>0x2A7CD8</code></td><td><code>0x2A8CB8</code></td><td colspan=2><code>B5 2F 8F E2</code></td><td colspan=2><code>D4 22 9F E5</code></td><td><sup>1.</sup></td></tr>
+<tr><td><code>0x5EA000</code></td><td><code>0x2A8F94</code></td><td colspan=2><pre>
+B9 30 AD 30  EB 30 8F 30
+8A 30 75 30  8A 30 00 00
+</pre></td><td><pre>
+00 A0 6E 00  00 00 00 00
+00 00 00 00  00 00 00 00
+</pre></td><td><pre>
+20 B0 6E 00  00 00 00 00
+00 00 00 00  00 00 00 00
+</pre></td><td><sup>2.</sup></td></tr>
+<tr><td><code>0x2882B8</code></td><td><code>0x289298</code></td><td rowspan=4><code>A8 65 66 00</code></td><td rowspan=4><code>48 75 66 00</code></td><td rowspan=4><code>50 A0 6E 00</code></td><td rowspan=4><code>70 B0 6E 00</code></td><td rowspan=4><sup>3.</sup></td></tr>
+<tr><td><code>0x288944</code></td><td><code>0x289924</code></tr>
+<tr><td><code>0x288FE4</code></td><td><code>0x289FC4</code></tr>
+<tr><td><code>0x2892FC</code></td><td><code>0x28A2DC</code></tr>
+</tbody></table>
+
+Comments:
+1. read address stored at japanese "Allocate Skill Points" text instead of reading text directly
+2. replace japanese "Allocate Skill Points" text with translation address
+3. change "Remaining" address
+
+##### b) Translations
+<table><thead>
+<tr><th colspan=2>Address</th><th colspan=2><code>EN</code> English</th><th colspan=2><code>DE</code> German</th></tr>
+<tr><th>v1.0</th><th>v1.1</th><th>Edited Bytes</th><th>Text</th><th>Edited Bytes</th><th>Text</th></tr>
+</thead><tbody>
+<tr><td><code>0x5EA000</code></td><td><code>0x5EB020</code></td>
+  <td><pre>
+41 00 6C 00  6C 00 6F 00
+63 00 61 00  74 00 65 00
+20 00 53 00  6B 00 69 00
+6C 00 6C 00  20 00 50 00
+6F 00 69 00  6E 00 74 00
+73 00 00 00
+</pre></td><td><code>Allocate Skill Points</code></td>
+  <td><pre>
+54 00 61 00  6C 00 65 00
+6E 00 74 00  7A 00 75 00
+77 00 65 00  69 00 73 00
+75 00 6E 00  67 00 00 00
+</pre></td><td><code>Talentzuweisung</code></td>
+</tr>
+<tr><td><code>0x5EA050</code></td><td><code>0x5EB070</code></td>
+  <td><pre>
+52 00 65 00  6D 00 61 00
+69 00 6E 00  69 00 6E 00
+67 00 3A 00  20 00 25 00
+64 00 00 00
+</pre></td><td><code>Remaining: %d</code></td>
+  <td><pre>
+4E 00 6F 00  63 00 68 00
+20 00 25 00  64 00 00 00
+</pre></td><td><code>Noch %d</code></td>
+</tr>
 </tbody></table>
