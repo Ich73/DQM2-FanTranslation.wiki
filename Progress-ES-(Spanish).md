@@ -95,4 +95,5 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
+| `common.bclyt` | ✓ | change location name box width |
 | ... | ... | ... |
