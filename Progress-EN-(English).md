@@ -106,6 +106,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
+| `common.bclyt` | ✓ | change location name box width |
 | `Y_button_09.bclim` | ✓ | translate text |
 | `nm_place_out.bclim` | ✓ | translate leave location `外出する` as `Leave` |
 | `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | ✓ | translate locations for Oasis Key |
