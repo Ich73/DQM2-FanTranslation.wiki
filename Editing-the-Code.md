@@ -14,7 +14,7 @@ Navigation:
      4. [Text Input Screens Order](#text-input-screens-order)
      5. [Monster Nickname Length](#monster-nickname-length)
      6. [Key Name Buffer](#key-name-buffer)
-     7. [Location Name Size](#location-name-size)
+     7. [Location Name Box Width](#location-name-box-width)
      8. [Hardcoded Texts](#hardcoded-texts)
 
 ### Disassembly
@@ -193,7 +193,7 @@ CE CE 4D E2  0C 30 A0 E1
 </tbody></table>
 
 
-#### Location Name Size
+#### Location Name Box Width
 The width of the box displaying the location name on the bottom screen is calculated depending on the length of the name. But because it is designed to work with much wider japanese characters, the box is too wide for non-japanese names.  
 To fix this the following modification changes the calculation for the box width.
 <table><thead>
