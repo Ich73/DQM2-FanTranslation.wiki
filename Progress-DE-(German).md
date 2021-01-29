@@ -70,6 +70,7 @@ _Note:_ For more information on individual modifications read [Editing the Code]
 | Text Input Screens Order | ✓ | |
 | Monster Nickname Length | ✓ | |
 | Key Name Buffer | ✓ | |
+| Location Name Box Width | ✓ | |
 | Hardcoded Texts | ✓ | |
 
 ## `Font`
@@ -107,7 +108,6 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `common.bclyt` | ✓ | change location name box width |
 | `hp.bclim` | ✓ | change `HP` to `LP` (Lebenspunkte) |
 | `Y_button_09.bclim` | ✓ | translate text |
 | `nm_place_out.bclim` | ✓ | translate leave location `外出する` as `Verlassen` |
