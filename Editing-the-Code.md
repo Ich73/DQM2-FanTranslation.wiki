@@ -14,7 +14,8 @@ Navigation:
      4. [Text Input Screens Order](#text-input-screens-order)
      5. [Monster Nickname Length](#monster-nickname-length)
      6. [Key Name Buffer](#key-name-buffer)
-     7. [Hardcoded Texts](#hardcoded-texts)
+     7. [Location Name Size](#location-name-size)
+     8. [Hardcoded Texts](#hardcoded-texts)
 
 ### Disassembly
 To disassemble the `code.bin` file with IDA do the following.
@@ -189,6 +190,23 @@ CE CE 4D E2  0C 30 A0 E1
 </pre></td></tr>
 <tr><td><code>0x172970</code></td><td><code>0x173960</code></td><td><code>0D 30 A0 E1</code></td><td><code>00 F0 20 E3</code></td></tr>
 <tr><td><code>0x172A28</code></td><td><code>0x173A18</code></td><td><code>0D 10 A0 E1</code></td><td><code>CE 1E 4D E2</code></td></tr>
+</tbody></table>
+
+
+#### Location Name Size
+The width of the box displaying the location name on the bottom screen is calculated depending on the length of the name. But because it is designed to work with much wider japanese characters, the box is too wide for non-japanese names.  
+To fix this the following modification changes the calculation for the box width.
+<table><thead>
+<tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th rowspan=2>Edited Bytes</th></tr>
+<tr><th>v1.0</th><th>v1.1</th></tr>
+</thead><tbody>
+<tr><td><code>0x14A390</code></td><td><code>0x14B250</code></td><td><pre>
+02 10 86 E2  91 00 00 E0
+01 00 10 E3  01 00 80 12
+</pre></td><td><pre>
+07 10 A0 E3  91 06 00 E0
+40 00 50 E3  40 00 A0 D3
+</pre></td></tr>
 </tbody></table>
 
 
