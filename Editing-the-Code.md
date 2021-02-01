@@ -200,12 +200,16 @@ To fix this the following modification changes the calculation for the box width
 <tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th rowspan=2>Edited Bytes</th></tr>
 <tr><th>v1.0</th><th>v1.1</th></tr>
 </thead><tbody>
-<tr><td><code>0x14A390</code></td><td><code>0x14B250</code></td><td><pre>
-02 10 86 E2  91 00 00 E0
-01 00 10 E3  01 00 80 12
+<tr><td><code>0x14A384</code></td><td><code>0x14B244</code></td><td><pre>
+00 10 90 E5  08 10 91 E5
+31 FF 2F E1  02 10 86 E2
+91 00 00 E0  01 00 10 E3
+01 00 80 12
 </pre></td><td><pre>
-07 10 A0 E3  91 06 00 E0
-40 00 50 E3  40 00 A0 D3
+06 10 A0 E3  91 06 00 E0
+10 00 80 E2  3E 00 50 E3
+3E 00 A0 D3  01 60 00 E2
+06 00 80 E0
 </pre></td></tr>
 </tbody></table>
 
