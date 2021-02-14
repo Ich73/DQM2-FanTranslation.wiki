@@ -44,7 +44,7 @@ The last step is to install the patched `.cia` file(s) on your 3DS.
   * Copy the `.cia` files(s) to the folder `/cias` on the SD card of your 3DS
   * Boot the 3DS and start FBI
   * Navigate to `SD > cias`
-  * Select the patched `.cia` file of the original game press `A`
+  * Select the patched `.cia` file of the original game and press `A`
     * Select `Install and delete CIA` and press `A` to confirm
     * Wait until the installation is finished
   * _Optional:_ Select the patched `.cia` file of the official update and press `A`
