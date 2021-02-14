@@ -147,7 +147,7 @@ Then you need to send those files to Citra.
 You can now start the game with the patched files.
 
 ## Contributing
-You can either contribute by sending me the patches for modified files directly _OR_ by creating a fork of this project and a doing a pull request after modifying the files.  
+The best way to contribute is by sending me the patches for modified files directly so I can look over them and upload them to the repository afterwards.  
   
 Use the `Translation Toolkit` to create all needed patches for your commit.
   * Run `TranslationToolkit.exe`
