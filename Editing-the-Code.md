@@ -168,7 +168,8 @@ The following modifications solve that problem by increasing the buffer size.
 <tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th rowspan=2>Edited Bytes</th></tr>
 <tr><th>v1.0</th><th>v1.1</th></tr>
 </thead><tbody>
-<tr><td><code>0x2EE80</code></td><td><code>0x2F430</code></td><td><code>01 B0 A0 E1</code></td><td><code>01 B0 81 E0</code></td></tr>
+<tr><td><code>0x2EE80</code></td><td><code>0x2F430</code></td><td><code>01 B0 A0 E1</code></td><td><code>81 B0 A0 E1</code></td></tr>
+<tr><td><code>0x2EF80</code></td><td><code>0x2F530</code></td><td><code>0B 10 A0 E1 B8 9F C5 E1</code></td><td><code>03 10 C9 E3 B8 1F C5 E1</code></td></tr>
 <tr><td><code>0x172900</code></td><td><code>0x1738F0</code></td><td><pre>
 00 80 8D E5  04 80 8D E5
 08 80 8D E5  0C 80 8D E5
