@@ -14,8 +14,8 @@
 
 **Progress**
   * [Known Bugs](https://github.com/Ich73/DQM2-FanTranslation/wiki/Bugs)
-  * &#x1F1E9;&#x1F1EA; `DE` [German](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-DE-(German))
-  * &#x1F1EC;&#x1F1E7; `EN` [English](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-EN-(English))
-  * &#x1F1EA;&#x1F1F8; `ES` [Spanish](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-ES-(Spanish))
-  * &#x1F1EB;&#x1F1F7; `FR` [French](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-FR-(French))
-  * &#x1F1EE;&#x1F1F9; `IT` [Italian](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-IT-(Italian))
+  * :de: `DE` [German](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-DE-(German))
+  * :gb: `EN` [English](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-EN-(English))
+  * :es: `ES` [Spanish](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-ES-(Spanish))
+  * :fr: `FR` [French](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-FR-(French))
+  * :it: `IT` [Italian](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-IT-(Italian))
