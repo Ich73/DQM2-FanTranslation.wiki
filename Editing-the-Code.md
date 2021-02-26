@@ -189,7 +189,11 @@ CE CE 4D E2  0C 30 A0 E1
 00 F0 20 E3  00 F0 20 E3
 00 F0 20 E3  00 F0 20 E3
 </pre></td></tr>
-<tr><td><code>0x172970</code></td><td><code>0x173960</code></td><td><code>0D 30 A0 E1</code></td><td><code>00 F0 20 E3</code></td></tr>
+<tr><td><code>0x172960</code></td><td><code>0x173950</code></td><td><code>00 00 50 E3</code></td><td><code>00 F0 20 E3</code></td></tr>
+<tr><td><code>0x172968</code></td><td><code>0x173958</code></td><td><code>1C 00 00 0A</code></td><td><code>1C 00 00 EA</code></td></tr>
+<tr><td><code>0x1729E8</code></td><td><code>0x1739D8</code></td><td><code>00 00 50 E3</code></td><td><code>00 F0 20 E3</code></td></tr>
+<tr><td><code>0x1729F0</code></td><td><code>0x1739E0</code></td><td><code>07 00 00 0A</code></td><td><code>07 00 00 EA</code></td></tr>
+<tr><td><code>0x172A18</code></td><td><code>0x173A08</code></td><td><code>0D 10 A0 E1</code></td><td><code>CE 1E 4D E2</code></td></tr>
 <tr><td><code>0x172A28</code></td><td><code>0x173A18</code></td><td><code>0D 10 A0 E1</code></td><td><code>CE 1E 4D E2</code></td></tr>
 </tbody></table>
 
