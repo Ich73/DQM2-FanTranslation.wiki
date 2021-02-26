@@ -39,6 +39,7 @@ The next step is to extract the `.cia`.
     * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
   * Copy `banner.bin` from the folder `ExtractedExeFS` to your main folder and name it `banner-JA.bin` (e.g. `DQM2/banner-JA.bin`)
   * Copy `code.bin` from the folder `ExtractedExeFS` to your main folder and name it `code-JA.bin` (e.g. `DQM2/banner-JA.bin`)
+  * Copy `icon.bin` from the folder `ExtractedExeFS` to your main folder and name it `icon-JA.bin` (e.g. `DQM2/icon-JA.bin`)
   * Delete the `.cia` file (e.g. `DQM2/DQM2.cia`) or move it somewhere else to avoid problems later on
 
 If you have a `.cia` file of the update as well you need to extract it as well.
@@ -51,6 +52,7 @@ If you have a `.cia` file of the update as well you need to extract it as well.
     * Wait until the process is finished
     * This will create the folders `ExtractedExeFS` and `ExtractedRomFS` among other things
   * Copy `code.bin` from the folder `ExtractedExeFS` to your main folder and name it `code-JA.bin` (e.g. `DQM2-v1.1/banner-JA.bin`)
+  * Copy `icon.bin` from the folder `ExtractedExeFS` to your main folder and name it `icon-JA.bin` (e.g. `DQM2-v1.1/icon-JA.bin`)
   * Delete the `.cia` file (e.g. `DQM2-v1.1/DQM2-v1.1.cia`) or move it somewhere else to avoid problems later on
 
 ## Patching
@@ -75,6 +77,13 @@ The next step is to apply the patches.
       * Select `Patch`: `code.xdelta` from the zip archive
       * Select `Source File`: `code-JA.bin` inside your main folder (e.g. `DQM2/code-JA.bin`)
       * Select `Output File`: `code.bin` inside the `ExtractedExeFS` folder to override it (e.g. `DQM2/ExtractedExeFS/code.bin`)
+      * Click `Patch`
+  * Patching the icon
+    * _If_ the zip file does not contain a `icon.xdelta` file, skip this step
+    * Run `xdeltaUI.exe`
+      * Select `Patch`: `icon.xdelta` from the zip archive
+      * Select `Source File`: `icon-JA.bin` inside your main folder (e.g. `DQM2/icon-JA.bin`)
+      * Select `Output File`: `icon.bin` inside the `ExtractedExeFS` folder to override it (e.g. `DQM2/ExtractedExeFS/icon.bin`)
       * Click `Patch`
   * Patching RomFS
     * Run `xdeltaUI.exe`
@@ -103,6 +112,12 @@ The next step is to apply the patches.
       * Select `Patch`: `code.xdelta` from the zip archive
       * Select `Source File`: `code-JA.bin` inside your update folder (e.g. `DQM2-v1.1/code-JA.bin`)
       * Select `Output File`: `code.bin` inside the `ExtractedExeFS` folder to override it (e.g. `DQM2-v1.1/ExtractedExeFS/code.bin`)
+      * Click `Patch`
+  * Patching the icon
+    * Run `xdeltaUI.exe`
+      * Select `Patch`: `icon.xdelta` from the zip archive
+      * Select `Source File`: `icon-JA.bin` inside your update folder (e.g. `DQM2-v1.1/icon-JA.bin`)
+      * Select `Output File`: `icon.bin` inside the `ExtractedExeFS` folder to override it (e.g. `DQM2-v1.1/ExtractedExeFS/icon.bin`)
       * Click `Patch`
   * Patching RomFS
     * Run `xdeltaUI.exe`
