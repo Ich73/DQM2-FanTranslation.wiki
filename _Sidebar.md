@@ -12,6 +12,11 @@
   * [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files)
   * [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files)
 
+**Details**
+  * [Code Modifications](https://github.com/Ich73/DQM2-FanTranslation/wiki/Code-Modifications)
+  * [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files)
+  * [Message Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Message-Files)
+
 **Progress**
   * [Known Bugs](https://github.com/Ich73/DQM2-FanTranslation/wiki/Bugs)
   * :de: `DE` [German](https://github.com/Ich73/DQM2-FanTranslation/wiki/Progress-DE-(German))
