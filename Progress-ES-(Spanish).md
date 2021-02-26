@@ -4,13 +4,13 @@ Navigation:
      1. [`Demo`](#demo)
      2. [`Field`](#field)
   3. [`Banner`](#banner)
-  4. [`Code`](#code)
+  4. [`ExeFS`](#exefs)
   5. [`Font`](#font)
   6. [`Layout`](#layout)
   7. [`NaviMap`](#navimap)
 
 ## `Message`
-_Note:_ For more information on individual files read [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files#details).
+_Note:_ For more information on individual files read [Message Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Message-Files).
 | File                    | Progress         | Done   | Comment |
 | ----------------------- | ---------------- | :----: | ------- |
 | `msg_actionhelp.binJ`   | `0/288 (0%)`     |        | |
@@ -41,14 +41,14 @@ _Note:_ For more information on individual files read [Editing .binJ Files](http
 
 ## `Event`
 ### `Demo`
-_Note:_ Files that do not contain text are not listed. For more information on individual files read [Editing .e Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.e-Files#demo).
+_Note:_ Files that do not contain text are not listed. For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#demo).
 | File              | Progress    | Done   | Comment |
 | ----------------- | ----------- | :----: | ------- |
 | ... | ... | ... | |
 | **Total**         | `0/2958 (0%)` | `0/289` | |
 
 ### `Field`
-_Note:_ For more information on individual files read [Editing .e Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.e-Files#field).
+_Note:_ For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#field).
 | File              | Progress     | Done   | Comment |
 | ----------------- | ------------ | :----: | ------- |
 | ... | ... | ... | |
@@ -60,11 +60,16 @@ _Note:_ For more information read [Editing the Banner](https://github.com/Ich73/
 | ---- | :----: | ------- |
 | `banner.cgfx` | - | |
 
-## `Code`
-_Note:_ For more information on individual modifications read [Editing the Code](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Code#modifications).
+## `ExeFS`
+_Note:_ For more information on individual modifications read [Code Modifications](https://github.com/Ich73/DQM2-FanTranslation/wiki/Code-Modifications).
 | Modification | Status | Comment |
 | ------------ | :----: | ------- |
 | ... | ... | ... |
+
+
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `icon.bin` | ✓ | translate game title |
 
 ## `Font`
 _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
