@@ -1,6 +1,6 @@
 This page lists and describes all files in the `Event` folder.
 
-_Important Note:_ The dialog texts spoken by Cobi or Tara consist of two parts separated by the separator token `[SEP]`, where the first half is the text that Tara says and the second half is the text that Cobi says. It is important to keep both texts and the special symbols `[#F6][#08]` and `[#F5][#08]`.
+_Important Note:_ The dialog texts spoken by Cobi or Tara consist of two parts separated by the separator token `[SEP]`, where the first half is the text that Tara says and the second half is the text that Cobi says. It is important to keep both texts and the special symbols `[BOY][MSG8]` and `[GIRL][MSG8]`.
 
 Navigation:
   1. [Demo](#demo)
