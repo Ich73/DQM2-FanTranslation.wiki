@@ -22,10 +22,3 @@ The tool for editing `.binJ` files is [BinJ Editor](https://github.com/Ich73/Bin
 
 ### Export
 You don't have to export anything manually. This is all done by the [Translation Toolkit](https://github.com/Ich73/TranslationToolkit) as described in [Developing Translations](https://github.com/Ich73/DQM2-FanTranslation/wiki/Developing-Translations).
-
------
-
-### Details
-
-The following tables hold detailed information about which texts are stored in which lines.
-
