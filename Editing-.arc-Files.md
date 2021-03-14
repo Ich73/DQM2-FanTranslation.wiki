@@ -4,7 +4,7 @@ Navigation:
   1. [Prerequisites](#prerequisites)
   2. [Extract Archives](#extract-archives)
   3. [Edit `.bclim` Images](#edit-bclim-images)
-  4. [Edit `.bclyt` Layouts](#edit-bcylt-layouts)
+  4. [Edit `.bclyt` Layouts](#edit-bclyt-layouts)
   5. [Edit `.bclan` Animations](#edit-bclan-animations)
   6. [Archive Files](#archive-files)
 
