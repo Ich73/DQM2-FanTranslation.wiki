@@ -1,5 +1,3 @@
-**&#x1F534; _New:_ Completely new instructions for faster Installation and support for the official v1.1 update. &#x1F534;**  
-  
 These instructions show you how to install a [Release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) on your 3DS with CFW.  
 For the old version of these instructions read [Installing Releases (Manual)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-Releases-(Manual)).  
 If you want to install a Release on Citra read [Installing on Citra (Release)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra-(Release)).
