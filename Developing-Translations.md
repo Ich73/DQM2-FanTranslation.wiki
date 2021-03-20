@@ -1,6 +1,3 @@
-**&#x1F536; _Important:_ You need at least v2.4.0 of Translation Toolkit. &#x1F536;**  
-**&#x1F535; _New:_ If you want to play v1.1 of the game, you need to do [Setup Workspace](#setup-workspace) again. &#x1F535;**
-
 These instructions show you how to use this repository for contributing to this fan translation.  
 
 Navigation:
