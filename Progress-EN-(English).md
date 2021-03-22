@@ -99,6 +99,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `pop_miss.bclim` | ✓ | translate attack miss `ミス!` to `Miss!` |
 | `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_p_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim`<br>`tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim` | ✓ | translate team `パーテイ` as `Team`<br>translate standby team `スタンバイ` as `Standby`<br>translate opposing team `相手パーテイ` as `VS Team`<br>translate opposing standby team `相手スタンバイ` as `VS Standby`<br>translate monster farm `預かり所` as `Farm`<br>translate `登録パーティ` as `Reg. Team`<br>translate `交換` as `Swap`<br>translate `メンバー` as `Member`<br>translate `自分` as `Own`<br>translate `相手` as `VS` |
 | `start_01.bclim`<br>`start_02.bclim`<br>`start_03.bclim`<br>`start_04.bclim`<br>`start_05.bclim`<br>`start_06.bclim`<br>`start_07.bclim`<br>`start_08.bclim`<br>`start_09.bclim`<br>`start_10.bclim`<br>`start_11.bclim`<br>`start_12.bclim`<br>`X_button_02.bclim`<br>`X_button_03.bclim`<br>`Y_button.bclim`<br>`Y_button_01.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_08.bclim` | ✓ | translate texts |
+| `bt_A.bclim` | ✓ | translate `ボタンで決定` as `Decision` |
 | `sd_pad_l.bclim`<br>`sd_pad_r.bclim` | ✓ | translate 3d rotate texts<br>`右回転` and `左回転` as `_` and `Rotate` |
 | `df_ap_point.bclim` | ✓ | translate judge battle points<br>`ジャッジポイント` as `Judge Points` |
 | `quest_start.bclyt`<br>`quest_start_start.bclan`<br>`qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | ✓ | translate quest start message<br>`クエストスタート` as `START!` |
@@ -106,7 +107,13 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | ✓ | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE` |
 | `df_blank.bclim` | ✓ | translate quest lottery fail<br>`ざんねん!!` as `Oh, No…` |
 | `df_treasure.bclim`<br>`df_get_efct.bclim` | ✓ | translate quest lottery win<br>`おたからGET!!` as `Main Prize!!` |
-| ... | ... | ... |
+| `jdg_df_02.bclim`<br>`jdg_df_03.bclim`<br>`jdg_df_04.bclim`<br>`jdg_df_05.bclim` | ✓ | translate battle draw<br>`ひきわけ` as `DRAW` |
+| `jdg_df_06.bclim` | ✓ | translate battle win<br>`勝頁あり!` as `!! We have a Victor !!` |
+| `limited_ranking.bclim`<br>`class_ranking.bclim` | ✓ | translate `ルール限定  チャレンジヤーズGP` as `Restricted Rule  Challengers GP`<br>translate `めざせ最強!  マスターズGP` as `Aim for the top  Masters GP` |
+| `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `You're the WINNER!!`<br>translate `上位入賞しました!!` as `Took 1st Place!!`<br>translate `上位日指して頑張って!!` as `Work hard to be 1st!!` |
+| `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
+| `ic_beginner.bclim` | ✓ | translate `初心者` as `Beginner` |
+| `ic_no1.bclim` | ✓ | translate `1位` as `1st` |
 
 ## `NaviMap`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
