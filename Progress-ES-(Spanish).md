@@ -89,6 +89,8 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `quest_start.bclyt`<br>`quest_start_start.bclan`<br>`qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | ✓ | translate quest start message<br>`クエストスタート` as `START!`<br>_(text in EN)_ |
 | `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | ✓ | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!`<br>_(text in EN)_ |
 | `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | ✓ | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE`<br>_(text in EN)_ |
+| `jdg_df_02.bclim`<br>`jdg_df_03.bclim`<br>`jdg_df_04.bclim`<br>`jdg_df_05.bclim` | ✓ | translate battle draw<br>`ひきわけ` as `DRAW`<br>_(text in EN)_ |
+| `limited_ranking.bclim`<br>`class_ranking.bclim` | ✓ | translate `ルール限定  チャレンジヤーズGP` as `Restricted Rule  Challengers GP`<br>translate `めざせ最強!  マスターズGP` as `Aim for the top  Masters GP`<br>_(text in EN)_ |
 | ... | ... | ... |
 
 ## `NaviMap`
