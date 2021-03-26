@@ -6,8 +6,9 @@ Navigation:
   3. [`Banner`](#banner)
   4. [`ExeFS`](#exefs)
   5. [`Font`](#font)
-  6. [`Layout`](#layout)
-  7. [`NaviMap`](#navimap)
+  6. [`Menu`](#menu)
+  7. [`Layout`](#layout)
+  8. [`NaviMap`](#navimap)
 
 ## `Message`
 _Note:_ For more information on individual files read [Message Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Message-Files).
@@ -77,6 +78,11 @@ _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich7
 | ---- | :----: | ------- |
 | `FontDefault.bcfnt` | - | |
 | `FontLarge.bcfnt`   | ✓ | |
+
+## `Menu`
+| File | Status | Comment |
+| ---- | :----: | ------- |
+| `staffName.nut` | | |
 
 ## `Layout`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
