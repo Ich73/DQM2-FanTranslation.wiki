@@ -19,16 +19,16 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo004.e` | _empty_ |
 | `demo005.e` | _empty_ |
 | `demo006.e` | start new adventure, at the Monster Farm |
-| `demo007.e` | first steps, before entering Coastside |
+| `demo007.e` | first steps, before entering Coastline |
 | `demo008.e` | _dummy_ |
 | `demo009.e` | _dummy_ |
-| `demo010.e` | first steps, enter Strange Cave |
-| `demo011.e` | first steps, climb ladder in Strange Cave |
+| `demo010.e` | first steps, enter Secluded Cavern |
+| `demo011.e` | first steps, climb ladder in Secluded Cavern |
 | `demo012.e` | first steps, obtain Montner |
 | `demo013.e` | first steps, return to Monster Farm (→ `demo268.e`) |
-| `demo014.e` | first steps, conversation with Mom (→ `demo261.e`) |
+| `demo014.e` | first steps, conversation with Mama (→ `demo261.e`) |
 | `demo015.e` | _empty_ |
-| `demo016.e` | visit market, leave Eastend and meet Prince and Rottney |
+| `demo016.e` | visit market, leave Eastern Road and meet Prince and Rottney |
 | `demo017.e` |  |
 | `demo018.e` | _dummy_ |
 | `demo019.e` |  |
@@ -273,7 +273,7 @@ Those files store cutscene data. Note that some of them only contain code and no
 | `demo258.e` | _empty_ |
 | `demo259.e` | _empty_ |
 | `demo260.e` | _empty_ |
-| `demo261.e` | visit market, meet Prince Kameha and Rottney (→ `demo016.e`) |
+| `demo261.e` | visit market, meet Prince and Rottney (→ `demo016.e`) |
 | `demo262.e` |  |
 | `demo263.e` |  |
 | `demo264.e` |  |
@@ -403,216 +403,187 @@ Those files store dialog texts for a certain location.
 
 | File        | Location [Details] |
 | ----------- | ------------------ |
-| `DEFAULT.e` | |
-| ~~~~~~~~    | ~~~ Oasis Key ~~~ |
-| `ADA01.e`   | Canal [Kalka Leader's Hut] |
-| `ADB01.e`   | Pyramid 1F |
-| `ADB02.e`   | Pryamid 2F |
-| `ADB03.e`   | Pyramid 3F |
+| ~~~~~~~~    | ~~~ Desert Key ~~~ |
+| `ADA01.e`   | Underground Aqueduct [Kalka - Elder's House] |
+| `ADB01.e`   | Pyramid - 1F |
+| `ADB02.e`   | Pyramid - 2F |
+| `ADB03.e`   | Pyramid - 3F |
 | `ADC01.e`   | East Cave |
-| `ADD01.e`   | |
-| `ADD02.e`   | |
-| `ADD03.e`   | |
-| `ATA01.e`   | Kalka |
-| `ATA02.e`   | Private House [Kalka, South-East] |
-| `ATA03.e`   | Kalka Inn [Kalka, West] |
-| `ATA04.e`   | Kalka Shop [Kalka, East] |
-| `ATA05.e`   | Leader's Hut [Kalka, South-West] |
-| `ATB01.e`   | Asiya |
-| `ATB02.e`   | Throne Room [???] |
-| `ATB03.e`   | Treasury [???] |
-| `ATB04.e`   | Dungeon [???] |
-| `ATB05.e`   | Private House [Asiya, West] |
-| `ATB06.e`   | Private House [Asiya, East] |
-| `ATB07.e`   | Asiya Bank [Asiya, Center] |
-| `ATB08.e`   | Asiya Inn [Asiya, Center] |
-| `ATB09.e`   | Asiya Castle [???] |
-| `ATC02.e`   | Oasis Camp Inn [Oasis Camp] |
-| `AWA01.e`   | Oasis [Main Map] |
-| ~~~~~~~~    | ~~~ Pirate Key ~~~ |
-| `BDA01.e`   | Mermaid Kingdom |
+| `ATA01.e`   | Kalka Village |
+| `ATA02.e`   | Kalka - Residency [Kalka Village, South-East] |
+| `ATA03.e`   | Kalka - Inn [Kalka Village, West] |
+| `ATA04.e`   | Kalka - Item Shop [Kalka Village, East] |
+| `ATA05.e`   | Kalka - Elder's House [Kalka Village, South-West] |
+| `ATB01.e`   | Asiya Town |
+| `ATB02.e`   | Asiya Palace - Throne [???] |
+| `ATB03.e`   | Asiya Palace - Treasure Room [???] |
+| `ATB04.e`   | Asiya Palace - Dungeon [???] |
+| `ATB05.e`   | Asiya Town - Residency [Asiya Town, West] |
+| `ATB06.e`   | Asiya Town - Residency [Asiya Town, East] |
+| `ATB07.e`   | Asiya Town - Bank [Asiya Town, Center] |
+| `ATB08.e`   | Asiya Town - Inn [Asiya Town, Center] |
+| `ATB09.e`   | Asiya Palace [???] |
+| `ATC02.e`   | Oasis Camp - Inn [Oasis Camp] |
+| `AWA01.e`   | Desert World [Main Map] |
+| ~~~~~~~~    | ~~~ Water Key ~~~ |
+| `BDA01.e`   | Mermaid Queendom |
 | `BDB01.e`   | West Cape Cave |
-| `BDC01.e`   | |
-| `BDC02.e`   | |
-| `BDC03.e`   | |
-| `BDC04.e`   | |
-| `BDC05.e`   | |
-| `BDC06.e`   | |
-| `BDD01.e`   | |
-| `BDD02.e`   | |
-| `BDD03.e`   | |
-| `BDD04.e`   | |
-| `BDE01.e`   | Volcano Cave 1F |
-| `BDE02.e`   | Volcano Cave B1 |
-| `BDE03.e`   | Volcano Cave B2 |
-| `BDF01.e`   | Sea God Temple 1F |
-| `BDF02.e`   | Sea God Temple B1 |
-| `BDF03.e`   | Sea God Temple B2 |
-| `BDG01.e`   | Blue Cavern |
-| `BTA01.e`   | Yold |
-| `BTA02.e`   | Yold Inn [Yold, South-West] |
-| `BTA03.e`   | Yold Shop [Yold, South-East] |
-| `BTA04.e`   | Private House [Yold, North-West] |
-| `BTA05.e`   | Private House [Yold, North-East] |
-| `BTB01.e`   | Polona |
-| `BTB02.e`   | Polona Inn [Polona, Center] |
-| `BTB03.e`   | Polona Weapon/Bank [Polona, South-East] |
-| `BTB04.e`   | Polona Shop [Polona, Center] |
-| `BTB05.e`   | Private House [Polona, South-West] |
-| `BTB06.e`   | Private House [Polona, South] |
+| `BDE01.e`   | Volcano Cave - 1F |
+| `BDE02.e`   | Volcano Cave - B1 |
+| `BDE03.e`   | Volcano Cave - B2 |
+| `BDF01.e`   | Temple of the Sea God - 1F |
+| `BDF02.e`   | Temple of the Sea God - B1 |
+| `BDF03.e`   | Temple of the Sea God - B2 |
+| `BDG01.e`   | Blue Grotto |
+| `BTA01.e`   | Yold Village |
+| `BTA02.e`   | Yold Village - Inn [Yold Village, South-West] |
+| `BTA03.e`   | Yold Village - Item Shop [Yold Village, South-East] |
+| `BTA04.e`   | Yold Village - Residency [Yold Village, North-West] |
+| `BTA05.e`   | Yold Village - Residency [Yold Village, North-East] |
+| `BTB01.e`   | Polona Village |
+| `BTB02.e`   | Polona - Inn [Polona Village, Center] |
+| `BTB03.e`   | Polona - Weapons/Bank [Polona Village, South-East] |
+| `BTB04.e`   | Polona - Item Shop [Polona Village, Center] |
+| `BTB05.e`   | Polona - Residency [Polona Village, South-West] |
+| `BTB06.e`   | Polona - Residency [Polona Village, South] |
 | `BTC01.e`   | Port Ritz |
-| `BTC02.e`   | Port Ritz Inn [Port Ritz, North-East] |
-| `BTC03.e`   | Port Ritz Bar [Port Ritz, South-West] |
-| `BTC04.e`   | Port Ritz Weapon/Shop [Port Ritz, North-West] |
-| `BTC05.e`   | Private House [Port Ritz, South] |
-| `BTC06.e`   | Port Ritz Shop [Port Ritz, South-East] |
-| `BWA01.e`   | Pirate World [Main Map] |
-| ~~~~~~~~    | ~~~ Ice Key ~~~ |
-| `CDA01.e`   | Spirit Lake |
-| `CDB01.e`   | Border Mines |
-| `CDB02.e`   | Border Mines 1F |
-| `CDB03.e`   | Border Mines B1 |
-| `CDB04.e`   | Border Mines B2 |
-| `CDB05.e`   | Border Mines 2F |
-| `CDC01.e`   | Southern Forest |
-| `CDD01.e`   | Ice Tower 1F |
-| `CDD02.e`   | Ice Tower 2F |
-| `CDD03.e`   | Ice Tower 3F |
-| `CDD04.e`   | Ice Tower 4F |
-| `CDD05.e`   | Ice Tower 5F |
-| `CDE01.e`   | |
-| `CDE02.e`   | |
-| `CDF01.e`   | Northern Mountains [West Entry] |
-| `CDF02.e`   | Northern Mountains [East Entry] |
-| `CDG01.e`   | |
-| `CDH01.e`   | |
-| `CDH02.e`   | |
-| `CDH03.e`   | |
+| `BTC02.e`   | Port Ritz - Inn [Port Ritz, North-East] |
+| `BTC03.e`   | Port Ritz - Tavern [Port Ritz, South-West] |
+| `BTC04.e`   | Port Ritz - Weapons/Bank [Port Ritz, North-West] |
+| `BTC05.e`   | Port Ritz - Residency [Port Ritz, South] |
+| `BTC06.e`   | Port Ritz - Item Shop [Port Ritz, South-East] |
+| `BWA01.e`   | Water World [Main Map] |
+| ~~~~~~~~    | ~~~ Snow Key ~~~ |
+| `CDA01.e`   | Spirit Spring |
+| `CDB01.e`   | Goldmine Border - Outside |
+| `CDB02.e`   | Goldmine Border - 1F |
+| `CDB03.e`   | Goldmine Border - B1 |
+| `CDB04.e`   | Goldmine Border - B2 |
+| `CDB05.e`   | Goldmine Border - 2F |
+| `CDC01.e`   | Forest of the Lost |
+| `CDD01.e`   | D'Argent's Tower - 1F |
+| `CDD02.e`   | D'Argent's Tower - 2F |
+| `CDD03.e`   | D'Argent's Tower - 3F |
+| `CDD04.e`   | D'Argent's Tower - 4F |
+| `CDD05.e`   | D'Argent's Tower - 5F |
+| `CDF01.e`   | Northern Mountain Cave [West Entry] |
+| `CDF02.e`   | Northern Mountain Cave [East Entry] |
 | `CTA01.e`   | Norden |
-| `CTA02.e`   | Norden Inn [Norden, Center-East] |
-| `CTA03.e`   | Norden Shop [Norden, South] |
-| `CTA04.e`   | Norden Weapon/Bank [Norden, North-East] |
-| `CTA05.e`   | Norden Throne Room [???] |
-| `CTA06.e`   | Norden Basement [???] |
-| `CTA07.e`   | Private House [Norden, Center-West] |
-| `CTA08.e`   | Private House [Norden, North-West] |
-| `CTA09.e`   | Norden Palace [???] |
+| `CTA02.e`   | Norden - Inn [Norden, Center-East] |
+| `CTA03.e`   | Norden - Item Shop [Norden, South] |
+| `CTA04.e`   | Norden - Weapons/Bank [Norden, North-East] |
+| `CTA05.e`   | Norden Castle - Throne [???] |
+| `CTA06.e`   | Norden Castle - Dungeon [???] |
+| `CTA07.e`   | Norden - Residency [Norden, Center-West] |
+| `CTA08.e`   | Norden - Residency [Norden, North-West] |
+| `CTA09.e`   | Norden Castle [???] |
 | `CTB01.e`   | Nofor |
-| `CTB02.e`   | Nofor Inn [Nofor, North] |
-| `CTB03.e`   | Nofor Shop [Nofor, North-East] |
-| `CTB04.e`   | Nofor Botanist [Nofor, West] |
-| `CTB05.e`   | Private House [Nofor, East] |
+| `CTB02.e`   | Nofor - Inn [Nofor, North] |
+| `CTB03.e`   | Nofor - Item Shop [Nofor, North-East] |
+| `CTB04.e`   | Nofor - Botanists House [Nofor, West] |
+| `CTB05.e`   | Nofor - Residency [Nofor, East] |
 | `CTC01.e`   | Westania |
-| `CTC02.e`   | Throne Room [???] |
-| `CTC03.e`   | Princess Room [???] |
+| `CTC02.e`   | Norden Castle - Throne [???] |
+| `CTC03.e`   | Westania Castle - Princess' Room [???] |
 | `CTC04.e`   | Westania Castle [???] |
-| `CTD01.e`   | Weston |
-| `CTD02.e`   | Weston Inn/Shop [Weston, North-West] |
-| `CTD03.e`   | Weston Weapon/Bank [Weston, Center] |
-| `CTD04.e`   | Private House [Weston, North] |
-| `CTE01.e`   | Eastria |
-| `CTE02.e`   | Eastria Inn [Eastria, West] |
-| `CTE03.e`   | Eastria Weapon/Shop [Eastria, East] |
-| `CTE04.e`   | Eastria Bank [Eastria, North] |
-| `CTE05.e`   | Eastria Tutor [Eastria, North-East] |
-| `CTE06.e`   | Throne Room [Eastria Castle, North] |
-| `CTE07.e`   | Eastria Castle [Eastria, North] |
-| `CWA01.e`   | Ice World [Main Map] |
-| ~~~~~~~~    | ~~~ Sky Key ~~~ |
-| `DDA04.e`   | Sage Tower 4F |
-| `DDB03.e`   | Small Cave B2 |
-| `DDC01.e`   | Wind Tower 1F |
-| `DDD02.e`   | Cemetery Ct. |
-| `DDD04.e`   | Cemetery B2 |
-| `DDD05.e`   | Cemetery 2F |
-| `DDE01.e`   | Monster Castle 1F |
-| `DDE02.e`   | Monster Castle 2F |
-| `DDE03.e`   | Monster Castle 3F |
-| `DDE04.e`   | Monster Castle 4F |
-| `DDE05.e`   | Throne Room [???] |
-| `DTA01.e`   | Fhunt |
-| `DTA02.e`   | Fhunt Inn [Fhunt, East-North] |
-| `DTA03.e`   | Fhunt Shop [Fhunt, East-North] |
-| `DTA04.e`   | Leader's Hut [Fhunt, East-South] |
-| `DTB01.e`   | Pei |
-| `DTB02.e`   | Pei Shop [Pei, North-East] |
-| `DTB03.e`   | Pei Bank [Pei, South-East] |
-| `DTB04.e`   | Pei Inn [Pei, Center] |
-| `DTB05.e`   | Pei House [Pei, North-West] |
-| `DTC01.e`   | Hitano |
-| `DTC02.e`   | Hitano Weapon/Shop [Hitano, North-West] |
-| `DTC03.e`   | Hitano Inn/Bar [Hitano, Center-West] |
-| `DTC04.e`   | Hitano Bank [Hitano, Center-East] |
-| `DTC05.e`   | Leader's Mansion [Hitano, North] |
-| `DTC06.e`   | Private House [Hitano, North-West] |
-| `DWA01.e`   | Sky World [Main Map] |
+| `CTD01.e`   | Weston City |
+| `CTD02.e`   | Weston - Inn & Item Shop [Weston City, North-West] |
+| `CTD03.e`   | Weston - Weapons/Bank [Weston City, Center] |
+| `CTD04.e`   | Weston - Residency [Weston City, North] |
+| `CTE01.e`   | Eastoria |
+| `CTE02.e`   | Eastoria - Inn [Eastoria, West] |
+| `CTE03.e`   | Eastoria - Weapon/Item Shop [Eastoria, East] |
+| `CTE04.e`   | Eastoria - Bank [Eastoria, North] |
+| `CTE05.e`   | Eastoria - Scholar's House [Eastoria, North-East] |
+| `CTE06.e`   | Eastoria Castle - Throne [Eastoria Castle, North] |
+| `CTE07.e`   | Eastoria Castle [Eastoria, North] |
+| `CWA01.e`   | Snow World [Main Map] |
+| ~~~~~~~~    | ~~~ Celestial Key ~~~ |
+| `DDA04.e`   | Sage's Tower - 4F |
+| `DDB03.e`   | Small Cave - B2 |
+| `DDC01.e`   | Wind Tower - 1F |
+| `DDD02.e`   | Castle of the Dead - Graveyard |
+| `DDD04.e`   | Castle of the Dead - B2 |
+| `DDD05.e`   | Castle of the Dead - 2F |
+| `DDE01.e`   | Demonlord's Castle - 1F |
+| `DDE02.e`   | Demonlord's Castle - 2F |
+| `DDE03.e`   | Demonlord's Castle - 3F |
+| `DDE04.e`   | Demonlord's Castle - 4F |
+| `DDE05.e`   | Demonlord's Castle - Throne [???] |
+| `DTA01.e`   | Fhunt Village |
+| `DTA02.e`   | Fhunt - Inn [Fhunt Village, East-North] |
+| `DTA03.e`   | Fhunt- Item Shop [Fhunt Village, East-North] |
+| `DTA04.e`   | Fhunt - Chief's House [Fhunt Village, East-South] |
+| `DTB01.e`   | Pei Town |
+| `DTB02.e`   | Pei - Item Shop [Pei Town, North-East] |
+| `DTB03.e`   | Pei - Bank [Pei Town, South-East] |
+| `DTB04.e`   | Pei - Inn [Pei Town, Center] |
+| `DTB05.e`   | Pei - Residency [Pei Town, North-West] |
+| `DTC01.e`   | Hitano Village |
+| `DTC02.e`   | Hitano - Weapon & Item Shop [Hitano Village, North-West] |
+| `DTC03.e`   | Hitano - Inn & Tavern [Hitano Village, Center-West] |
+| `DTC04.e`   | Hitano - Bank [Hitano Village, Center-East] |
+| `DTC05.e`   | Hitano - Mayor's House [Hitano Village, North] |
+| `DTC06.e`   | Hitano - Residency [Hitano Village, North-West] |
+| `DWA01.e`   | Celestial World [Main Map] |
 | ~~~~~~~~    | ~~~ Limbo Key ~~~ |
-| `EDA01.e`   | Darck's Palace Entrance |
-| `EDA03.e`   | Darck's Palace |
-| `EDA09.e`   | Darck's Throne Room [???] |
-| `EDA10.e`   | Darck's Throne Room [???] |
-| ~~~~~~~~    | ~~~ Yadorigi Key ~~~ |
-| `FDC01.e`   | |
-| `FDE01.e`   | |
-| `FDF01.e`   | |
-| `FDG01.e`   | |
-| `FTA01.e`   | Yadorigi Village |
-| `FTA02.e`   | Elders House [Yadorigi Village, East] |
-| `FTA03.e`   | Yadorigi Weapon/Shop [Yadorigi Village, South-East] |
-| `FTA04.e`   | Yadorigi Inn/Bank [Yadorigi Village, South-West] |
-| `FTA05.e`   | Private House [Yadorigi Village, North] |
-| `FWA01.e`   | Yadorigi Tower [Main Map] |
-| `FWA02.e`   | Path 2F |
-| `FWA03.e`   | Path 3F |
-| `FWA04.e`   | Path 4F |
-| `FWA05.e`   | Path 5F |
-| `FWA06.e`   | Upper Staircase |
-| `FWA07.e`   | Top Floor |
+| `EDA01.e`   | Darck's Castle - Outside |
+| `EDA03.e`   | Darck's Castle |
+| `EDA09.e`   | Darck's Castle - Throne [???] |
+| `EDA10.e`   | Darck's Castle - Throne [???] |
+| ~~~~~~~~    | ~~~ Mistle Key ~~~ |
+| `FTA01.e`   | Mistle Village |
+| `FTA02.e`   | Mistle -　Elder's House [Mistle Village, East] |
+| `FTA03.e`   | Mistle - Weapon & Item Shop [Mistle Village, South-East] |
+| `FTA04.e`   | Mistle -　Inn & Gold Bank [Mistle Village, South-West] |
+| `FTA05.e`   | Mistle - Residency [Mistle Village, North] |
+| `FWA01.e`   | Mistle Minaret [Main Map] |
+| `FWA02.e`   | Mistle Minaret - Stairway to 2F |
+| `FWA03.e`   | Mistle Minaret - Stairway to 3F |
+| `FWA04.e`   | Mistle Minaret - Stairway to 4F |
+| `FWA05.e`   | Mistle Minaret - Stairway to 5F |
+| `FWA06.e`   | Mistle Minaret - Stairway to Top |
+| `FWA07.e`   | Mistle Minaret - Top |
 | ~~~~~~~     | ~~~ ??? ~~~ |
-| `GDA01.e`   | |
 | ~~~~~~~~    | ~~~ Other Keys ~~~ |
-| `KAA01.e`   | Metal Area [Metal Area Key] |
-| `KAA02.e`   | |
-| `KAA03.e`   | |
-| `KAA04.e`   | |
-| `KAA05.e`   | Meguriai Tower [F-SS Rank Key] |
+| `KAA01.e`   | Pedal to the Metal [Metal Menagerie Key] |
+| `KAA05.e`   | Kismet Tower [F-SS Rank Key] |
 | ~~~~~~~~    | ~~~ Great Log ~~~ |
-| `MAA01.e`   | Castle Entrance |
-| `MAA02.e`   | Terrace 2F [Castle] |
-| `MAA03.e`   | Terrace 3F [Castle] |
-| `MAA04.e`   | Market |
-| `MAA05.e`   | Westend [Market] |
-| `MAA06.e`   | Eastend [Market] |
-| `MAA07.e`   | Lookout [Above Terrace 3F] |
-| `MAA08.e`   | Monster Farm (Home) |
-| `MAA09.e`   | Monster Land (Sm) [Monster Farm, West] |
-| `MAA10.e`   | Monster Land (Lrg) [Monster Farm, South-East] |
-| `MAA11.e`   | Monster Arena [Castle Entrance, East] |
-| `MAA12.e`   | Coastside [Monster Farm, North-East] |
-| `MAA13.e`   | Strange Cave [Coastside] |
-| `MAA21.e`   | Castle Main Floor |
-| `MAA23.e`   | Starry Shrine [Castle Main Floor] |
-| `MAA24.e`   | Great Logs Navel [Castle Main Floor] |
-| `MAA25.e`   | Castle 1F |
-| `MAA26.e`   | Throne Room [Castle 1F, North] |
-| `MAA27.e`   | Kings Room [Castle 1F, West] |
-| `MAA28.e`   | Prince's Room [Castle 1F, East] |
-| `MAA29.e`   | Treasure Chamber [Terrace 3F, West] |
-| `MAA30.e`   | Treasure Chamber [Terrace 3F, East] |
-| `MAA31.e`   | Library [Castle Entrance, West] |
-| `MAA32.e`   | Monster Arena [Castle Entrance, 2x East] |
-| `MAA33.e`   | Medal Grandpa [Westend, West] |
-| `MAA34.e`   | Private House [Westend, North-East] |
-| `MAA35.e`   | Private House [Westend, South-East] |
-| `MAA36.e`   | Poster's House [Westend, North] |
-| `MAA37.e`   | Private House [Eastend, West] |
-| `MAA38.e`   | Private House [Eastend, East] |
+| `MAA01.e`   | Great Log Castle - Entrance |
+| `MAA02.e`   | Great Log Castle - 2F Terrace [Great Log Castle] |
+| `MAA03.e`   | Great Log Castle - 3F Terrace [Great Log Castle] |
+| `MAA04.e`   | Great Log - Market |
+| `MAA05.e`   | Western Road [Great Log - Market] |
+| `MAA06.e`   | Eastern Road [Great Log - Market] |
+| `MAA07.e`   | Great Log Castle - Rooftop [Above Great Log Castle - 3F Terrace] |
+| `MAA08.e`   | Monster Farm |
+| `MAA09.e`   | Monster Pasture - Small [Monster Farm, West] |
+| `MAA10.e`   | Monster Pasture - Large [Monster Farm, South-East] |
+| `MAA11.e`   | Monster Arena [Great Log Castle - Entrance, East] |
+| `MAA12.e`   | Coastline [Monster Farm, North-East] |
+| `MAA13.e`   | Secluded Cavern [Coastline] |
+| `MAA21.e`   | Great Log Castle - 1F |
+| `MAA23.e`   | Meteorite Shrine [Great Log Castle - 1F] |
+| `MAA24.e`   | Great Log Castle - Mysterious Door [Great Log Castle - 1F] |
+| `MAA25.e`   | Great Log Castle - 2F |
+| `MAA26.e`   | Great Log Castle - Throne [Great Log Castle - 2F, North] |
+| `MAA27.e`   | Great Log Castle - King's Chambers [Great Log Castle - 2F, West] |
+| `MAA28.e`   | Great Log Castle - Prince's Chambers [Great Log Castle - 2F, East] |
+| `MAA29.e`   | Great Log Castle - Treasure Room [Great Log Castle - 3F Terrace, West] |
+| `MAA30.e`   | Great Log Castle - Treasure Room [Great Log Castle - 3F Terrace, East] |
+| `MAA31.e`   | Library [Great Log Castle - Entrance, West] |
+| `MAA32.e`   | Monster Arena [Great Log Castle - Entrance, 2x East] |
+| `MAA33.e`   | Grandpa Medal's House [Western Road, West] |
+| `MAA34.e`   | Western Road - Residency [Western Road, North-East] |
+| `MAA35.e`   | Western Road - Residency [Western Road, South-East] |
+| `MAA36.e`   | Post Office [Western Road, North] |
+| `MAA37.e`   | Eastern Road - Residency [Eastern Road, West] |
+| `MAA38.e`   | Eastern Road - Residency [Eastern Road, East] |
 | `MAA39.e`   | Home [Monster Farm] |
-| `MAA41.e`   | Bar [Monster Arena, West] |
-| `MAA42.e`   | Waiting Room [Monster Arena, East] |
-| `MAA43.e`   | Stage [Monster Arena, North] |
+| `MAA41.e`   | Monster Arena - Tavern [Monster Arena, West] |
+| `MAA42.e`   | Monster Arena - Waiting Room [Monster Arena, East] |
+| `MAA43.e`   | Monster Arena - Stage [Monster Arena, North] |
 | ~~~~~~~~    | ~~~ Miscellaneous ~~~ |
-| `OAA01.e`   | Mysterious Door [Key World Beginning] |
-| `OAB01.e`   | Ultimate Key Shrine [Yadorigi Tower] |
-| `QAA01.e`   | Wi-Fi Lobby |
-| `TES06.e`   | |
+| `OAA01.e`   | Mysterious Gate [Key World Beginning] |
+| `OAB01.e`   | Gate to the Ultimate Key [Mistle Minaret] |
+| `QAA01.e`   | Wi-Fi Lobby - Square |
