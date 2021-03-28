@@ -129,9 +129,9 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `hp.bclim` | ✓ | change `HP` to `LP` (Lebenspunkte) |
 | `Y_button_09.bclim` | ✓ | translate text |
 | `nm_place_out.bclim` | ✓ | translate leave location `外出する` as `Verlassen` |
-| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | ✓ | translate locations for Oasis Key |
-| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | ✓ | translate locations for Pirate Key |
-| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim`<br>`nm_place_04.bclim`<br>`nm_place_05.bclim` | ✓ | translate locations for Ice Key |
-| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | ✓ | translate locations for Sky Key |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | ✓ | translate locations for Desert Key |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | ✓ | translate locations for Water Key |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim`<br>`nm_place_04.bclim`<br>`nm_place_05.bclim` | ✓ | translate locations for Snow Key |
+| `nm_place_00.bclim`<br>`nm_place_01.bclim`<br>`nm_place_02.bclim`<br>`nm_place_03.bclim` | ✓ | translate locations for Celestial Key |
 | `M_01.bclyt`<br>`M_04.bclyt`<br>`M_06.bclyt`<br>`M_11.bclyt`<br>`M_25.bclyt`<br>`M_26.bclyt` | ✓ | translate locations for Great Log |
 | ... | ... | ... |
