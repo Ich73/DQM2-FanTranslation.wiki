@@ -46,7 +46,7 @@ _Note:_ Files that do not contain text are not listed. For more information on i
 | File              | Progress    | Done   | Comment |
 | ----------------- | ----------- | :----: | ------- |
 | ... | ... | ... | |
-| **Total**         | `0/2958 (0%)` | `0/289` | |
+| **Total**         | `0/2905 (0%)` | `0/236` | |
 
 ### `Field`
 _Note:_ For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#field).
@@ -76,7 +76,7 @@ _Note:_ For more information on individual modifications read [Code Modification
 _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `FontDefault.bcfnt` | - | |
+| `FontDefault.bcfnt` | | |
 | `FontLarge.bcfnt`   | ✓ | |
 
 ## `Menu`
@@ -89,14 +89,14 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
-| `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
+| `op_title.bclyt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
 | `ir_29_00.bclim`<br>`ir_29_01.bclim`<br>`rk_29_00.bclim`<br>`rk_29_01.bclim` | ✓ | translate game title and logo for staffroll |
+| `attention_low.bclim`<br>`attention_up.bclim` | ✓ | use as about screen |
 | `btl_x2.bclim`<br>`btl_x3.bclim` | ✓ | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
 | `quest_start.bclyt`<br>`quest_start_start.bclan`<br>`qst_00.bclim`<br>`qst_00_02.bclim`<br>`qst_01.bclim`<br>`qst_01_02.bclim`<br>`qst_02.bclim`<br>`qst_02_02.bclim`<br>`qst_03.bclim`<br>`qst_03_02.bclim`<br>`qst_04.bclim`<br>`qst_04_02.bclim`<br>`qst_05.bclim`<br>`qst_05_02.bclim` | ✓ | translate quest start message<br>`クエストスタート` as `START!`<br>_(text in EN)_ |
 | `df_qest_00_00.bclim`<br>`df_qest_00_01.bclim`<br>`df_qest_00_02.bclim`<br>`df_qest_00_03.bclim`<br>`mission_00_03.bclim`<br>`mission_00_04.bclim`<br>`mission_00_07.bclim`<br>`mission_00_08.bclim` | ✓ | translate quest completed message<br>`クエスト 成功` as `YOU… WIN!`<br>_(text in EN)_ |
 | `df_qest_01_00.bclim`<br>`df_qest_01_01.bclim`<br>`df_qest_01_02.bclim`<br>`df_qest_01_03.bclim`<br>`mission_01_05.bclim`<br>`mission_01_06.bclim` | ✓ | translate quest failed message<br>`クエスト 失敗` as `YOU… LOSE`<br>_(text in EN)_ |
 | `jdg_df_02.bclim`<br>`jdg_df_03.bclim`<br>`jdg_df_04.bclim`<br>`jdg_df_05.bclim` | ✓ | translate battle draw<br>`ひきわけ` as `DRAW`<br>_(text in EN)_ |
-| `limited_ranking.bclim`<br>`class_ranking.bclim` | ✓ | translate `ルール限定  チャレンジヤーズGP` as `Restricted Rule  Challengers GP`<br>translate `めざせ最強!  マスターズGP` as `Aim for the top  Masters GP`<br>_(text in EN)_ |
 | ... | ... | ... |
 
 ## `NaviMap`
