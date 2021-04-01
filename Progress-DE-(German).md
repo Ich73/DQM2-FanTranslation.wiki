@@ -14,31 +14,31 @@ Navigation:
 _Note:_ For more information on individual files read [Message Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Message-Files).
 | File                    | Progress           | Done   | Comment |
 | ----------------------- | ------------------ | :----: | ------- |
-| `msg_actionhelp.binJ`   | `3/288 (1%)`       |        | only for Angriff, Abwehr and Konzentration |
-| `msg_actionname.binJ`   | `8/361 (2%)`       |        | only Angriff, Abwehr and Konzentration |
-| `msg_battle.binJ`       | `137/152 (90%)`    |        | a few messages missing |
+| `msg_actionhelp.binJ`   | `288/288 (100%)`   | ✓      | |
+| `msg_actionname.binJ`   | `361/361 (100%)`   | ✓      | |
+| `msg_battle.binJ`       | `152/152 (100%)`   | ✓      | |
 | `msg_common.binJ`       | `19/19 (100%)`     | ✓      | |
-| `msg_countryname.binJ`  | `0/494 (0%)`       |        | |
-| `msg_createcustom.binJ` | `0/316 (0%)`       |        | |
-| `msg_cross.binJ`        | `0/230 (0%)`       |        | |
+| `msg_countryname.binJ`  | `494/494 (100%)`   | ✓      | |
+| `msg_createcustom.binJ` | `316/316 (100%)`   | ✓      | |
+| `msg_cross.binJ`        | `230/230 (100%)`   | ✓      | |
 | `msg_eggname.binJ`      | `62/62 (100%)`     | ✓      | |
 | `msg_event.binJ`        | `28/28 (100%)`     | ✓      | |
-| `msg_field.binJ`        | `257/397 (64%)`    |        | all locations and some messages |
-| `msg_itemhelp.binJ`     | `72/546 (13%)`     |        | some items |
-| `msg_itemname.binJ`     | `77/550 (14%)`     |        | some items |
-| `msg_key.binJ`          | `1443/1658 (87%)`  |        | all titles, most messages and all fixed key names |
-| `msg_library.binJ`      | `275/549 (50%)`    |        | locations, menus and stat-boost skills |
-| `msg_menu.binJ`         | `945/1947 (48%)`   |        | basic menus |
+| `msg_field.binJ`        | `304/397 (76%)`    |        | |
+| `msg_itemhelp.binJ`     | `546/546 (100%)`   | ✓      | |
+| `msg_itemname.binJ`     | `550/550 (100%)`   | ✓      | |
+| `msg_key.binJ`          | `1658/1658 (100%)` | ✓      | |
+| `msg_library.binJ`      | `549/549 (100%)`   | ✓      | |
+| `msg_menu.binJ`         | `1947/1947 (100%)` | ✓      | |
 | `msg_monhelp.binJ`      | `0/816 (0%)`       |        | |
-| `msg_monstername.binJ`  | `566/1012 (55%)`   |        | some monsternames |
+| `msg_monstername.binJ`  | `1012/1012 (100%)` | ✓      | |
 | `msg_playerjob.binJ`    | `10/10 (100%)`     | ✓      | |
-| `msg_skillname.binJ`    | `0/384 (0%)`       |        | |
-| `msg_suddennet.binJ`    | `0/83 (0%)`        |        | |
-| `msg_taiseiname.binJ`   | `0/38 (0%)`        |        | |
-| `msg_tokusei.binJ`      | `66/334 (19%)`     |        | only stat boosts |
+| `msg_skillname.binJ`    | `384/384 (100%)`   | ✓      | |
+| `msg_suddennet.binJ`    | `83/83 (100%)`     | ✓      | |
+| `msg_taiseiname.binJ`   | `38/38 (100%)`     | ✓      | |
+| `msg_tokusei.binJ`      | `334/334 (100%)`   | ✓      | |
 | `msg_traveler.binJ`     | `0/95 (0%)`        |        | |
-| `msg_wifi.binJ`         | `0/372 (0%)`       |        | |
-| **Total**               | `3968/10741 (36%)` | `4/24` | |
+| `msg_wifi.binJ`         | `372/372 (100%)`   | ✓      | |
+| **Total**               | `9737/10741 (90%)` | `21/24` | |
 
 ## `Event`
 ### `Demo`
@@ -46,7 +46,7 @@ _Note:_ Files that do not contain text are not listed. For more information on i
 | File              | Progress    | Done   | Comment |
 | ----------------- | ----------- | :----: | ------- |
 | ... | ... | ... | |
-| **Total**         | `0/2958 (0%)` | `0/289` | |
+| **Total**         | `0/2905 (0%)` | `0/236` | |
 
 ### `Field`
 _Note:_ For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#field).
