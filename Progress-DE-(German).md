@@ -98,7 +98,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
 | `ir_29_00.bclim`<br>`ir_29_01.bclim`<br>`rk_29_00.bclim`<br>`rk_29_01.bclim` | ✓ | translate game title and logo for staffroll |
 | `attention_low.bclim`<br>`attention_up.bclim` | ✓ | use as about screen |
-| `df_lv.bclim`<br>`df_rank.bclim`<br>`hp.bclim` | ✓ | change `Lv` to `St` (Stufe)<br>change `RANK:` to `Rank:`<br>change `HP` to `LP` (Lebenspunkte) |
+| `df_lv.bclim`<br>`df_rank.bclim`<br>`hp.bclim`<br>`df_hp.bclim` | ✓ | change `Lv` to `St` (Stufe)<br>change `RANK:` to `Rank:`<br>change `HP` to `LP` (Lebenspunkte)<br>change `HP` to `LP` (Lebenspunkte) |
 | `btl_x2.bclim`<br>`btl_x3.bclim` | ✓ | translate battle speed `2倍速` as `2x`<br>translate battle speed `3倍速` as `3x` |
 | `bonusx2.bclim`<br>`bonusx4.bclim` | ✓ | translate battle reward bonus `ボーナス` as `Bonus` |
 | `pop_miss.bclim` | ✓ | translate attack miss `ミス!` as `Daneben!` |
@@ -124,6 +124,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `win.bclim` | ✓ | translate `WIN` as `SIEG` |
 | `professional.bclim` | ✓ | translate `⭐PROFESSIONAL⭐` as `⭐PROFI⭐` |
 | `df_professional.bclim` | ✓ | translate `PROFESSIONAL` as `PROFI` |
+| `df_damage.bclim` | ✓ | translate `DAMAGE` as `SCHADEN` |
 | ... | ... | ... |
 
 ## `NaviMap`
