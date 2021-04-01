@@ -120,6 +120,10 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
 | `ic_beginner.bclim` | ✓ | translate `初心者` as `Anfänger` |
 | `ic_no1.bclim` | ✓ | translate `1位` as `1.` |
+| `guest.bclim` | ✓ | translate `Guest` as `Gast` |
+| `win.bclim` | ✓ | translate `WIN` as `SIEG` |
+| `professional.bclim` | ✓ | translate `⭐PROFESSIONAL⭐` as `⭐PROFI⭐` |
+| `df_professional.bclim` | ✓ | translate `PROFESSIONAL` as `PROFI` |
 | ... | ... | ... |
 
 ## `NaviMap`
