@@ -16,29 +16,29 @@ _Note:_ For more information on individual files read [Message Files](https://gi
 | ----------------------- | ------------------ | :----: | ------- |
 | `msg_actionhelp.binJ`   | `288/288 (100%)`   | ✓      | |
 | `msg_actionname.binJ`   | `361/361 (100%)`   | ✓      | |
-| `msg_battle.binJ`       | `143/152 (94%)`    |        | most messages |
+| `msg_battle.binJ`       | `152/152 (100%)`   | ✓      | |
 | `msg_common.binJ`       | `19/19 (100%)`     | ✓      | |
 | `msg_countryname.binJ`  | `494/494 (100%)`   | ✓      | |
 | `msg_createcustom.binJ` | `316/316 (100%)`   | ✓      | |
-| `msg_cross.binJ`        | `114/230 (49%)`    |        | |
+| `msg_cross.binJ`        | `230/230 (100%)`   | ✓      | |
 | `msg_eggname.binJ`      | `62/62 (100%)`     | ✓      | |
 | `msg_event.binJ`        | `28/28 (100%)`     | ✓      | |
-| `msg_field.binJ`        | `341/397 (85%)`    |        | all locations and some messages |
-| `msg_itemhelp.binJ`     | `545/546 (99%)`    |        | almost complete |
+| `msg_field.binJ`        | `397/397 (100%)`   | ✓      | |
+| `msg_itemhelp.binJ`     | `546/546 (100%)`   | ✓      | |
 | `msg_itemname.binJ`     | `550/550 (100%)`   | ✓      | |
-| `msg_key.binJ`          | `1657/1658 (99%)`  |        | almost complete |
-| `msg_library.binJ`      | `543/549 (98%)`    |        | almost complete |
-| `msg_menu.binJ`         | `1493/1947 (76%)`  |        | basic menus |
-| `msg_monhelp.binJ`      | `0/816 (0%)`       |        | |
+| `msg_key.binJ`          | `1658/1658 (100%)` | ✓      | |
+| `msg_library.binJ`      | `549/549 (100%)`   | ✓      | |
+| `msg_menu.binJ`         | `1947/1947 (100%)` | ✓      | |
+| `msg_monhelp.binJ`      | `816/816 (100%)`   | ✓      | |
 | `msg_monstername.binJ`  | `1012/1012 (100%)` | ✓      | |
 | `msg_playerjob.binJ`    | `10/10 (100%)`     | ✓      | |
-| `msg_skillname.binJ`    | `381/384 (99%)`    |        | almost complete |
-| `msg_suddennet.binJ`    | `18/83 (21%)`      |        | |
+| `msg_skillname.binJ`    | `384/384 (100%)`   | ✓      | |
+| `msg_suddennet.binJ`    | `83/83 (100%)`     | ✓      | |
 | `msg_taiseiname.binJ`   | `38/38 (100%)`     | ✓      | |
 | `msg_tokusei.binJ`      | `334/334 (100%)`   | ✓      | |
-| `msg_traveler.binJ`     | `93/95 (97%)`      |        | almost complete |
-| `msg_wifi.binJ`         | `245/372 (65%)`    |        | basic menus |
-| **Total**               | `9085/10741 (84%)` | `12/24` | |
+| `msg_traveler.binJ`     | `95/95 (100%)`     | ✓      | |
+| `msg_wifi.binJ`         | `372/372 (100%)`   | ✓      | |
+| **Total**               | `10741/10741 (100%)` | `24/24` | |
 
 ## `Event`
 ### `Demo`
@@ -46,14 +46,14 @@ _Note:_ Files that do not contain text are not listed. For more information on i
 | File              | Progress    | Done   | Comment |
 | ----------------- | ----------- | :----: | ------- |
 | ... | ... | ... | |
-| **Total**         | `564/2958 (19%)` | `0/289` | only names |
+| **Total**         | `2905/2905 (100%)` | `236/236` | |
 
 ### `Field`
 _Note:_ For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#field).
 | File              | Progress     | Done   | Comment |
 | ----------------- | ------------ | :----: | ------- |
 | ... | ... | ... | |
-| **Total**         | `282/10750 (2%)` | `0/203` | only names |
+| **Total**         | `10750/10750 (100%)` | `203/203` | |
 
 ## `Banner`
 _Note:_ For more information read [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner).
@@ -73,7 +73,6 @@ _Note:_ For more information on individual modifications read [Code Modification
 | Key Name Buffer | ✓ | |
 | Location Name Box Width | ✓ | |
 | Hardcoded Texts | ✓ | |
-
 
 | File | Status | Comment |
 | ---- | :----: | ------- |
@@ -96,7 +95,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
-| `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
+| `op_title.bclyt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
 | `ir_29_00.bclim`<br>`ir_29_01.bclim`<br>`rk_29_00.bclim`<br>`rk_29_01.bclim` | ✓ | translate game title and logo for staffroll |
 | `attention_low.bclim`<br>`attention_up.bclim` | ✓ | use as about screen |
 | `df_lv.bclim`<br>`df_rank.bclim` | ✓ | match design of `df_rank.bclim`<br>change `RANK:` to `Rank:` |
