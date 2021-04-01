@@ -409,6 +409,9 @@ Those files store dialog texts for a certain location.
 | `ADB02.e`   | Pyramid - 2F |
 | `ADB03.e`   | Pyramid - 3F |
 | `ADC01.e`   | East Cave |
+| `ADD01.e`   | |
+| `ADD02.e`   | |
+| `ADD03.e`   | |
 | `ATA01.e`   | Kalka Village |
 | `ATA02.e`   | Kalka - Residency [Kalka Village, South-East] |
 | `ATA03.e`   | Kalka - Inn [Kalka Village, West] |
@@ -428,6 +431,16 @@ Those files store dialog texts for a certain location.
 | ~~~~~~~~    | ~~~ Water Key ~~~ |
 | `BDA01.e`   | Mermaid Queendom |
 | `BDB01.e`   | West Cape Cave |
+| `BDC01.e`   | |
+| `BDC02.e`   | |
+| `BDC03.e`   | |
+| `BDC04.e`   | |
+| `BDC05.e`   | |
+| `BDC06.e`   | |
+| `BDD01.e`   | |
+| `BDD02.e`   | |
+| `BDD03.e`   | |
+| `BDD04.e`   | |
 | `BDE01.e`   | Volcano Cave - 1F |
 | `BDE02.e`   | Volcano Cave - B1 |
 | `BDE03.e`   | Volcano Cave - B2 |
@@ -466,8 +479,14 @@ Those files store dialog texts for a certain location.
 | `CDD03.e`   | D'Argent's Tower - 3F |
 | `CDD04.e`   | D'Argent's Tower - 4F |
 | `CDD05.e`   | D'Argent's Tower - 5F |
+| `CDE01.e`   | |
+| `CDE02.e`   | |
 | `CDF01.e`   | Northern Mountain Cave [West Entry] |
 | `CDF02.e`   | Northern Mountain Cave [East Entry] |
+| `CDG01.e`   | |
+| `CDH01.e`   | |
+| `CDH02.e`   | |
+| `CDH03.e`   | |
 | `CTA01.e`   | Norden |
 | `CTA02.e`   | Norden - Inn [Norden, Center-East] |
 | `CTA03.e`   | Norden - Item Shop [Norden, South] |
@@ -532,6 +551,10 @@ Those files store dialog texts for a certain location.
 | `EDA09.e`   | Darck's Castle - Throne [???] |
 | `EDA10.e`   | Darck's Castle - Throne [???] |
 | ~~~~~~~~    | ~~~ Mistle Key ~~~ |
+| `FDC01.e`   | |
+| `FDE01.e`   | |
+| `FDF01.e`   | |
+| `FDG01.e`   | |
 | `FTA01.e`   | Mistle Village |
 | `FTA02.e`   | Mistle -　Elder's House [Mistle Village, East] |
 | `FTA03.e`   | Mistle - Weapon & Item Shop [Mistle Village, South-East] |
@@ -545,8 +568,12 @@ Those files store dialog texts for a certain location.
 | `FWA06.e`   | Mistle Minaret - Stairway to Top |
 | `FWA07.e`   | Mistle Minaret - Top |
 | ~~~~~~~     | ~~~ ??? ~~~ |
+| `GDA01.e`   | |
 | ~~~~~~~~    | ~~~ Other Keys ~~~ |
 | `KAA01.e`   | Pedal to the Metal [Metal Menagerie Key] |
+| `KAA02.e`   | |
+| `KAA03.e`   | |
+| `KAA04.e`   | |
 | `KAA05.e`   | Kismet Tower [F-SS Rank Key] |
 | ~~~~~~~~    | ~~~ Great Log ~~~ |
 | `MAA01.e`   | Great Log Castle - Entrance |
@@ -584,6 +611,8 @@ Those files store dialog texts for a certain location.
 | `MAA42.e`   | Monster Arena - Waiting Room [Monster Arena, East] |
 | `MAA43.e`   | Monster Arena - Stage [Monster Arena, North] |
 | ~~~~~~~~    | ~~~ Miscellaneous ~~~ |
+| `DEFAULT.e` | |
 | `OAA01.e`   | Mysterious Gate [Key World Beginning] |
 | `OAB01.e`   | Gate to the Ultimate Key [Mistle Minaret] |
 | `QAA01.e`   | Wi-Fi Lobby - Square |
+| `TES06.e`   | |
