@@ -46,7 +46,7 @@ _Note:_ Files that do not contain text are not listed. For more information on i
 | File              | Progress    | Done   | Comment |
 | ----------------- | ----------- | :----: | ------- |
 | ... | ... | ... | |
-| **Total**         | `0/2958 (0%)` | `0/289` | |
+| **Total**         | `0/2905 (0%)` | `0/236` | |
 
 ### `Field`
 _Note:_ For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#field).
@@ -59,7 +59,7 @@ _Note:_ For more information on individual files read [Event Files](https://gith
 _Note:_ For more information read [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner).
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `banner.cgfx` | - | |
+| `banner.cgfx` | | |
 
 ## `ExeFS`
 _Note:_ For more information on individual modifications read [Code Modifications](https://github.com/Ich73/DQM2-FanTranslation/wiki/Code-Modifications).
@@ -69,13 +69,13 @@ _Note:_ For more information on individual modifications read [Code Modification
 
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `icon.bin` | ✓ | translate game title |
+| `icon.bin` | | translate game title |
 
 ## `Font`
 _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `FontDefault.bcfnt` | - | |
+| `FontDefault.bcfnt` | | |
 | `FontLarge.bcfnt`   | ✓ | |
 
 ## `Menu`
