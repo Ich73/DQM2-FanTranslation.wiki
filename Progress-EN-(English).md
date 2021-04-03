@@ -118,8 +118,9 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `You're the WINNER!!`<br>translate `上位入賞しました!!` as `Took 1st Place!!`<br>translate `上位日指して頑張って!!` as `Work hard to be 1st!!` |
 | `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
 | `ic_beginner.bclim`<br>`ic_no1.bclim` | ✓ | translate `初心者` as `Beginner`<br>translate `1位` as `1st` |
-| `frame_014.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly |
+| `frame_014.bclyt`<br>`frame_019.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly<br>move text box from `x=-167.5` to `x=-167.0` for text to display correctly |
 | `frame_043.bclyt`<br>`frame_044.bclyt` | ✓ | correct font scale to `15 x 18` |
+| `frame_008.bclyt`<br>`frame_047.bclyt`<br>`frame_053.bclyt`<br>`frame_054.bclyt`<br>`frame_063.bclyt`<br>`weapon_status.bclyt` | ✓ | change font spacing to `(0, 0)` |
 
 ## `NaviMap`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
