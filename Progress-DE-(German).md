@@ -118,13 +118,10 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `limited_ranking.bclim`<br>`class_ranking.bclim` | ✓ | translate `ルール限定  チャレンジヤーズGP` as `Eingeschränkte Regeln  Herausforderer GP`<br>translate `めざせ最強!  マスターズGP` as `Auf zu den Sternen  Meister GP` |
 | `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `Du gewinnst!!`<br>translate `上位入賞しました!!` as `Du bist Erster!!`<br>translate `上位日指して頑張って!!` as `Gib nicht auf!!` |
 | `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
-| `ic_beginner.bclim` | ✓ | translate `初心者` as `Anfänger` |
-| `ic_no1.bclim` | ✓ | translate `1位` as `1.` |
-| `guest.bclim` | ✓ | translate `Guest` as `Gast` |
-| `win.bclim` | ✓ | translate `WIN` as `SIEG` |
-| `professional.bclim` | ✓ | translate `⭐PROFESSIONAL⭐` as `⭐PROFI⭐` |
-| `df_professional.bclim` | ✓ | translate `PROFESSIONAL` as `PROFI` |
+| `ic_beginner.bclim`<br>`ic_no1.bclim`<br>`guest.bclim`<br>`win.bclim`<br>`professional.bclim`<br>`df_professional.bclim` | ✓ | translate `初心者` as `Anfänger`<br>translate `1位` as `1.`<br>translate `Guest` as `Gast`<br>translate `WIN` as `SIEG`<br>translate `⭐PROFESSIONAL⭐` as `⭐PROFI⭐`<br>translate `PROFESSIONAL` as `PROFI` |
 | `df_damage.bclim` | ✓ | translate `DAMAGE` as `SCHADEN` |
+| `frame_014.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly |
+| `frame_043.bclyt`<br>`frame_044.bclyt` | ✓ | correct font scale to `15 x 18` |
 | ... | ... | ... |
 
 ## `NaviMap`
