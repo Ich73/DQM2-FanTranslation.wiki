@@ -120,8 +120,9 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
 | `ic_beginner.bclim`<br>`ic_no1.bclim`<br>`guest.bclim`<br>`win.bclim`<br>`professional.bclim`<br>`df_professional.bclim` | ✓ | translate `初心者` as `Anfänger`<br>translate `1位` as `1.`<br>translate `Guest` as `Gast`<br>translate `WIN` as `SIEG`<br>translate `⭐PROFESSIONAL⭐` as `⭐PROFI⭐`<br>translate `PROFESSIONAL` as `PROFI` |
 | `df_damage.bclim` | ✓ | translate `DAMAGE` as `SCHADEN` |
-| `frame_014.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly |
+| `frame_014.bclyt`<br>`frame_019.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly<br>move text box from `x=-167.5` to `x=-167.0` for text to display correctly |
 | `frame_043.bclyt`<br>`frame_044.bclyt` | ✓ | correct font scale to `15 x 18` |
+| `frame_008.bclyt`<br>`frame_047.bclyt`<br>`frame_053.bclyt`<br>`frame_054.bclyt`<br>`frame_063.bclyt`<br>`weapon_status.bclyt` | ✓ | change font spacing to `(0, 0)` |
 | ... | ... | ... |
 
 ## `NaviMap`
