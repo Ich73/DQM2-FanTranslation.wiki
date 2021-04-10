@@ -17,7 +17,6 @@ You need:
     * including [Luma](https://github.com/LumaTeam/Luma3DS)
     * including an FTP Server, I recommend [FTPD](https://github.com/mtheall/ftpd)
   * [Translation Toolkit](https://github.com/Ich73/TranslationToolkit/releases/latest)
-  * [Hacking Toolkit V9](https://github.com/Asia81/HackingToolkit9DS-Deprecated-/releases/tag/9) (_Important:_ use Version 9)
 
 To patch games you need to enable game patching in Luma.
   * Boot the 3DS while holding `SELECT` to launch Luma3DS configuration
@@ -25,50 +24,46 @@ To patch games you need to enable game patching in Luma.
   * Press `START` to save and boot your 3DS
 
 ## Setup Workspace
+First you need to setup a workspace.
+  * Create an empty folder (e.g. `DQM2-Translation`)
+  * Copy `TranslationToolkit.exe` from the previously downloaded `Translation Toolkit` to this folder (e.g. `DQM2-Translation/TranslationToolkit.exe`)
+
 ### The CIA
 #### Dumping
-First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia).  
+Then you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia).  
 If you have the official v1.1 update installed you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update-cia).
 
 #### Extracting
 The next step is to extract the `.cia`.
-  * Install Hacking Toolkit by running `SetupUS.exe` from the previously downloaded `Hacking Toolkit V9`
-    * Click `Install`
-    * Click `Next >`
-    * Click `Finish`
-  * Copy the `.cia` file from the SD card to your computer inside an empty folder and name it something short (e.g. `DQM2/DQM2.cia`)
-  * Copy `HackingToolkit3DS.exe` from the previously downloaded `Hacking Toolkit V9` inside that folder
-  * Run `HackingToolkit3DS.exe`
-    * Enter `CE` to extract the `.cia` file
-    * Enter the name or your `.cia` file (e.g. `DQM2`)
-    * When asked to decompress the `code.bin` file, answer `n`
+  * Copy the `.cia` file from the SD card to the workspace on your computer (e.g. `DQM2-Translation/DQM2.cia`)
+  * Run `TranslationToolkit.exe`
+    * Enter `EG` to extract the game file
+    * Enter the name of your `.cia` file (e.g. `DQM2.cia`)
+    * Enter a name for the CIA folder (e.g. `cia-game`)
+    * Enter `y` to start the script
     * Wait until the process is finished
-    * This will create the folders `ExtractedBanner`, `ExtractedExeFS` and `ExtractedRomFS` among other things
+  * You can now delete the `.cia` file
 
-If you have a `.cia` file of the update as well you need to extract it as well.
-  * Copy the `.cia` file from the SD card to your computer inside a different empty folder and name it something short (e.g. `DQM2-v1.1/DQM2-v1.1.cia`)
-  * Copy `HackingToolkit3DS.exe` from the previously downloaded `Hacking Toolkit V9` inside that folder
-  * Run `HackingToolkit3DS.exe`
-    * Enter `CE` to extract the `.cia` file
-    * Enter the name or your `.cia` file (e.g. `DQM2-v1.1`)
-    * When asked to decompress the `code.bin` file, answer `n`
+If you also have a `.cia` file of the update you need to extract it as well.
+  * Copy the `.cia` file from the SD card to the workspace on your computer (e.g. `DQM2-Translation/DQM2-Update.cia`)
+  * Run `TranslationToolkit.exe`
+    * Enter `EG` to extract the game file
+    * Enter the name or your `.cia` file (e.g. `DQM2-Update.cia`)
+    * Enter a name for the CIA folder (e.g. `cia-update`)
+    * Enter `y` to start the script
     * Wait until the process is finished
-    * This will create the folders `ExtractedExeFS` and `ExtractedRomFS` among other things
+  * You can now delete the `.cia` file of the update
 
 ### The Translation
-Now it is time to prepare your workspace.
-  * Create a new empty translation folder (e.g. `DQM2-Translation`)
-  * Copy `TranslationToolkit.exe` from the previously downloaded `Translation Toolkit` to your translation folder (e.g. `DQM2-Translation/TranslationToolkit.exe`)
-
 To copy the required files from the CIA folder and download and apply all patches do the following.
   * Run `TranslationToolkit.exe`
     * Enter `SW` to setup the workspace
     * Enter the download URL for this repository (`https://github.com/Ich73/DQM2-FanTranslation/archive/master.zip`)
-    * Enter the full path to your CIA folder (e.g. `C:\Users\Cobi\DQM2`)
+    * Enter the name of your CIA folder (e.g. `cia-game`)
     * _If_ you extracted the v1.1 udpdate in the previous step
        * Enter `y`
        * Enter the version `v1.1`
-       * Enter the full path to your update CIA folder (e.g. `C:\Users\Cobi\DQM2-v1.1`)
+       * Enter the name of your update CIA folder (e.g. `cia-update`)
        * Enter `n`
     * _Otherwise_
        * Enter `n`
