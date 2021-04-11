@@ -121,6 +121,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `frame_014.bclyt`<br>`frame_019.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly<br>move text box from `x=-167.5` to `x=-167.0` for text to display correctly |
 | `frame_043.bclyt`<br>`frame_044.bclyt` | ✓ | correct font scale to `15 x 18` |
 | `frame_008.bclyt`<br>`frame_047.bclyt`<br>`frame_053.bclyt`<br>`frame_054.bclyt`<br>`frame_063.bclyt`<br>`weapon_status.bclyt` | ✓ | change font spacing to `(0, 0)` |
+| `frame_046.bclyt`<br>`frame_054.bclyt`<br>`frame_056.bclyt`<br>`frame_057.bclyt` | ✓ | increase margin by `2` |
 
 ## `NaviMap`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
