@@ -1,6 +1,14 @@
 The tool for editing `.e` files is [BinJ Editor](https://github.com/Ich73/BinJEditor).  
 
 ### Import
+#### Batch
+  * Run `TranslationToolkit.exe`
+    * Enter `CS` to create the save files
+    * Enter the full path to your decoding table (e.g. `C:\Users\Cobi\table-xy.txt`)
+    * Enter `y` to start the script
+    * Wait until the process is finished
+
+#### Manual
   * Run `BinJEditor.exe`
   * Select `File > Import...`
     * Go to `DQM2-Translation/Event_JA/Demo` or `DQM2-Translation/Event_JA/Field`
