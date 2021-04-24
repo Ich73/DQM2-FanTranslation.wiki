@@ -115,7 +115,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `jdg_df_02.bclim`<br>`jdg_df_03.bclim`<br>`jdg_df_04.bclim`<br>`jdg_df_05.bclim` | ✓ | translate battle draw<br>`ひきわけ` as `DRAW` |
 | `jdg_df_06.bclim` | ✓ | translate battle win<br>`勝頁あり!` as `!! We have a Victor !!` |
 | `limited_ranking.bclim`<br>`class_ranking.bclim` | ✓ | translate `ルール限定  チャレンジヤーズGP` as `Restricted Rule  Challengers GP`<br>translate `めざせ最強!  マスターズGP` as `Aim for the top  Masters GP` |
-| `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `You're the WINNER!!`<br>translate `上位入賞しました!!` as `Took 1st Place!!`<br>translate `上位日指して頑張って!!` as `Work hard to be 1st!!` |
+| `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `You're the WINNER!!`<br>translate `上位入賞しました!!` as `You won a Top Prize!!`<br>translate `上位日指して頑張って!!` as `Don't give up!!` |
 | `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
 | `ic_beginner.bclim`<br>`ic_no1.bclim` | ✓ | translate `初心者` as `Beginner`<br>translate `1位` as `1st` |
 | `frame_014.bclyt`<br>`frame_019.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly<br>move text box from `x=-167.5` to `x=-167.0` for text to display correctly |
