@@ -116,7 +116,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `jdg_df_02.bclim`<br>`jdg_df_03.bclim`<br>`jdg_df_04.bclim`<br>`jdg_df_05.bclim` | ✓ | translate battle draw<br>`ひきわけ` as `DRAW`<br>_(text in EN)_ |
 | `jdg_df_06.bclim` | ✓ | translate battle win<br>`勝頁あり!` as `!! Wir haben einen Sieger !!` |
 | `limited_ranking.bclim`<br>`class_ranking.bclim` | ✓ | translate `ルール限定  チャレンジヤーズGP` as `Eingeschränkte Regeln  Herausforderer GP`<br>translate `めざせ最強!  マスターズGP` as `Auf zu den Sternen  Meister GP` |
-| `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `Du gewinnst!!`<br>translate `上位入賞しました!!` as `Du bist Erster!!`<br>translate `上位日指して頑張って!!` as `Gib nicht auf!!` |
+| `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `Du gewinnst!!`<br>translate `上位入賞しました!!` as `Spitze, weiter so!!`<br>translate `上位日指して頑張って!!` as `Gib nicht auf!!` |
 | `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
 | `ic_beginner.bclim`<br>`ic_no1.bclim`<br>`guest.bclim`<br>`win.bclim`<br>`professional.bclim`<br>`df_professional.bclim` | ✓ | translate `初心者` as `Anfänger`<br>translate `1位` as `1.`<br>translate `Guest` as `Gast`<br>translate `WIN` as `SIEG`<br>translate `⭐PROFESSIONAL⭐` as `⭐PROFI⭐`<br>translate `PROFESSIONAL` as `PROFI` |
 | `df_damage.bclim` | ✓ | translate `DAMAGE` as `SCHADEN` |
