@@ -15,15 +15,17 @@ _Note:_ The setup is only required to do a single time. Once this is done you ca
 
 ### Dumping
 First you need to obtain a `.cia` _or_ `.3ds` file of the game from your original copy of the game: [Dumping the Game (CIA)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia) _or_ [Dumping the Game (3DS)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-3ds).  
-If you have the official v1.1 update installed you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update-cia).
+_Optional:_ If you have the official v1.1 update installed, you can dump a `.cia` of it as well: [Dumping the Update](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#update-cia).
 
 ### Workspace
 Create a new folder and place the following in it:
   * The `.cia` _or_ `.3ds` file of the original game
-  * _Optional:_ The `.cia` file of the official update
   * The patches for the original game (e.g. `Patches-v1.0-EN.zip`)
-  * _Optional:_ The patches for the official update (e.g. `Patches-v1.1-EN.zip`)
   * `GamePatcher.exe` from the previously downloaded `Game Patcher`
+
+_Optional:_ If you have the official v1.1 update, place the following in the folder, in addition to the above files:
+  * The `.cia` file of the official update
+  * The patches for the official update (e.g. `Patches-v1.1-EN.zip`)
 
 ## Patching
 To apply the downloaded patches to the dumped `.cia`/`.3ds` file(s) do the following:
