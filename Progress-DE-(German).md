@@ -126,8 +126,8 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `frame_008.bclyt`<br>`frame_047.bclyt`<br>`frame_053.bclyt`<br>`weapon_status.bclyt` | ✓ | change font spacing to `(0, 0)` |
 | `frame_054.bclyt`<br>`frame_063.bclyt` | ✓ | change font spacing to `(0, 0)`<br>and enlarge text boxes |
 | `frame_055.bclyt` | ✓ | enlarge text boxes |
-| `frame_046.bclyt`<br>`frame_054.bclyt`<br>`frame_057.bclyt` | ✓ | increase margin by `2` |
-| `frame_056.bclyt` | ✓ |  increase margin by `2`<br>and enlarge text boxes |
+| `frame_054.bclyt`<br>`frame_057.bclyt` | ✓ | increase margin by `2` |
+| `frame_046.bclyt`<br>`frame_056.bclyt` | ✓ | increase margin by `2`<br>and enlarge text boxes |
 | ... | ... | ... |
 
 ## `NaviMap`
