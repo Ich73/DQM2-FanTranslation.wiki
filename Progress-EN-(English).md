@@ -119,13 +119,13 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `resident.bclim` | ✓ | translate `配信中` as `Transfer`<br>translate `募集中` as `Scout` |
 | `ic_beginner.bclim`<br>`ic_no1.bclim` | ✓ | translate `初心者` as `Beginner`<br>translate `1位` as `1st` |
 | `frame_014.bclyt`<br>`frame_019.bclyt` | ✓ | move text box from `y=77.5` to `y=77.0` for text to display correctly<br>move text box from `x=-167.5` to `x=-167.0` for text to display correctly |
+| `frame_009.bclyt`<br>`frame_010.bclyt`<br>`frame_011.bclyt`<br>`frame_050.bclyt`<br>`frame_052.bclyt`<br>`frame_055.bclyt` | ✓ | enlarge text boxes |
 | `frame_020.bclyt`<br>`frame_027.bclyt` | ✓ | modify column widths<br>and enlarge hometown text boxes |
 | `frame_043.bclyt` | ✓ | correct font scale to `15 x 18` |
 | `frame_044.bclyt` | ✓ | correct font scale to `15 x 18`<br>and enlarge text boxes |
 | `frame_008.bclyt`<br>`frame_047.bclyt`<br>`frame_053.bclyt`<br>`weapon_status.bclyt` | ✓ | change font spacing to `(0, 0)` |
 | `frame_042.bclyt`<br>`frame_063.bclyt` | ✓ | change font spacing to `(0, 0)`<br>and enlarge text boxes |
 | `frame_046.bclyt`<br>`frame_056.bclyt` | ✓ | increase margin by `2`<br>and enlarge text boxes |
-| `frame_052.bclyt`<br>`frame_055.bclyt` | ✓ | enlarge text boxes |
 | `frame_054.bclyt` | ✓ | change font spacing to `(0, 0)`,<br>increase margin by `2`<br>and enlarge text boxes
 | `frame_057.bclyt` | ✓ | increase margin by `2` |
 
