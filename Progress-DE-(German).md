@@ -95,7 +95,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
-| `op_title.bcylt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
+| `op_title.bclyt`<br>`op_title_title.bclan`<br>`ttl_alph.bclim`<br>`ttl_kana.bclim`<br>`ttl_kana_w.bclim`<br>`ttl_key.bclim` | ✓ | translate game title and logo for new adventure cutscene |
 | `ir_29_00.bclim`<br>`ir_29_01.bclim`<br>`rk_29_00.bclim`<br>`rk_29_01.bclim` | ✓ | translate game title and logo for staffroll |
 | `attention_low.bclim`<br>`attention_up.bclim` | ✓ | use as about screen |
 | `df_lv.bclim`<br>`df_rank.bclim`<br>`hp.bclim`<br>`df_hp.bclim` | ✓ | change `Lv` to `St` (Stufe)<br>change `RANK:` to `Rank:`<br>change `HP` to `LP` (Lebenspunkte)<br>change `HP` to `LP` (Lebenspunkte) |
