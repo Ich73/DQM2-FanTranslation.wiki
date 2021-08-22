@@ -36,9 +36,9 @@ _Note:_ For more information on individual files read [Message Files](https://gi
 | `msg_suddennet.binJ`    | `83/83 (100%)`     | ✓      | |
 | `msg_taiseiname.binJ`   | `38/38 (100%)`     | ✓      | |
 | `msg_tokusei.binJ`      | `334/334 (100%)`   | ✓      | |
-| `msg_traveler.binJ`     | `0/95 (0%)`        |        | |
+| `msg_traveler.binJ`     | `95/95 (100%)`     | ✓      | |
 | `msg_wifi.binJ`         | `372/372 (100%)`   | ✓      | |
-| **Total**               | `9737/10741 (90%)` | `21/24` | |
+| **Total**               | `9832/10741 (91%)` | `22/24` | |
 
 ## `Event`
 ### `Demo`
@@ -103,6 +103,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `bonusx2.bclim`<br>`bonusx4.bclim` | ✓ | translate battle reward bonus `ボーナス` as `Bonus` |
 | `pop_miss.bclim` | ✓ | translate attack miss `ミス!` as `Daneben!` |
 | `16_gold_G.bclim`<br>`EXP.bclim` | ✓ | change `EXP` to `Erf.` (Erfahrung)<br>match design of `EXP.bclim` |
+| `menu_information.bclim` | ✓ | translate `Hint` as `Tipps` |
 | `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_p_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim`<br>`tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim` | ✓ | translate team `パーテイ` as `Team`<br>translate standby team `スタンバイ` as `Ersatz`<br>translate opposing team `相手パーテイ` as `VS Team`<br>translate opposing standby team `相手スタンバイ` as `VS Ersatz`<br>translate monster farm `預かり所` as `Farm`<br>translate `登録パーティ` as `Reg. Team`<br>translate `交換` as `Wechseln`<br>translate `メンバー` as `Mitglieder`<br>translate `自分` as `Eigene`<br>translate `相手` as `VS` |
 | `start_01.bclim`<br>`start_02.bclim`<br>`start_03.bclim`<br>`start_04.bclim`<br>`start_05.bclim`<br>`start_06.bclim`<br>`start_07.bclim`<br>`start_08.bclim`<br>`start_09.bclim`<br>`start_10.bclim`<br>`start_11.bclim`<br>`start_12.bclim`<br>`X_button_02.bclim`<br>`X_button_03.bclim`<br>`Y_button.bclim`<br>`Y_button_01.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_08.bclim` | ✓ | translate texts |
 | `bt_A.bclim` | ✓ | translate `ボタンで決定` as `Entscheidung` |
