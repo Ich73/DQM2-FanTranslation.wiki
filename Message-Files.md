@@ -148,9 +148,9 @@ Contains all item, weapon and outfit names.
 | `236 - 412` | item names |
 | `413 - 462` | outfit names |
 | `463 - 492` | item, weapon and misc names |
-| `514 - 575` | ? |
+| `514 - 575` | blacksmith trait names |
 | `576 - 579` | breeding item names |
-| `580 - 640` | ? |
+| `580 - 640` | blacksmith trait names |
 
 ### `msg_key.binJ`
 Contains all key names and descriptions as well as menu texts and messages for the key alchemy shop.
