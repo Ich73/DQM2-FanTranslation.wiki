@@ -225,8 +225,8 @@ Comments:
 
 #### b) Translations
 <table><thead>
-<tr><th colspan=2>Address</th><th colspan=2><code>EN</code> English</th><th colspan=2><code>DE</code> German</th></tr>
-<tr><th>v1.0</th><th>v1.1</th><th>Edited Bytes</th><th>Text</th><th>Edited Bytes</th><th>Text</th></tr>
+<tr><th colspan=2>Address</th><th colspan=2><code>EN</code> English</th><th colspan=2><code>DE</code> German</th><th colspan=2><code>FR</code> French</th></tr>
+<tr><th>v1.0</th><th>v1.1</th><th>Edited Bytes</th><th>Text</th><th>Edited Bytes</th><th>Text</th><th>Edited Bytes</th><th>Text</th></tr>
 </thead><tbody>
 <tr><td><code>0x5EA000</code></td><td><code>0x5EB020</code></td>
   <td><pre>
@@ -243,6 +243,14 @@ Comments:
 77 00 65 00  69 00 73 00
 75 00 6E 00  67 00 00 00
 </pre></td><td><code>Talentzuweisung</code></td>
+  <td><pre>
+41 00 74 00  74 00 72 00
+69 00 62 00  75 00 74 00
+69 00 6F 00  6E 00 20 00
+64 00 65 00  73 00 20 00
+74 00 61 00  6C 00 65 00
+6E 00 74 00  73 00 00 00
+</pre></td><td><code>Attribution des talents</code></td>
 </tr>
 <tr><td><code>0x5EA050</code></td><td><code>0x5EB070</code></td>
   <td><pre>
@@ -255,5 +263,10 @@ Comments:
 4E 00 6F 00  63 00 68 00
 20 00 25 00  64 00 00 00
 </pre></td><td><code>Noch %d</code></td>
+  <td><pre>
+52 00 65 00  73 00 74 00
+61 00 6E 00  74 00 3A 00
+20 00 25 00  64 00 00 00
+</pre></td><td><code>Restant: %d</code></td>
 </tr>
 </tbody></table>
