@@ -4,6 +4,10 @@
   * &#x1F4BB; [Installing on Citra](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra)
   * &#x1F527; [Developing Translations](https://github.com/Ich73/DQM2-FanTranslation/wiki/Developing-Translations)
 
+**Helpful Resources**
+  * &#x1F4D3; [Guide](https://github.com/Ich73/DQM2-FanTranslation/wiki/Guide)
+  * &#x1F310; [Website](https://github.com/Ich73/DQM2-FanTranslation/wiki/Website)
+
 **Editing**
   * [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner)
   * [Editing the Code](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Code)
