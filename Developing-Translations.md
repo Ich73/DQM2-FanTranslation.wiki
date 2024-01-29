@@ -94,6 +94,7 @@ The content of the folders is as follows:
   * `Layout` contains `.arc` archives storing `.bclim` images for icons, pictures, frames, etc. (see [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files))
   * `Message` contains `.binJ` files storing texts that can be edited using [BinJ Editor](https://github.com/Ich73/BinJEditor) (see [Editing .binJ Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.binJ-Files) and [Message Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Message-Files))
   * `NaviMap` contains `.arc` archives storing `.bclim` images for icons, pictures, frames, etc. (see [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files))
+  * `Param` contains `.bin` files storing arbitrary configurations
 
 ## Game Patching
 This is done by using two scripts from the `Translation Toolkit`.  
