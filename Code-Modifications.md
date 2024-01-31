@@ -130,6 +130,7 @@ The following modification change the amount of entered characters to zero. So y
 <tr><th colspan=2>Address</th><th rowspan=2>Original Bytes</th><th rowspan=2>Edited Bytes</th></tr>
 <tr><th>v1.0</th><th>v1.1</th></tr>
 </thead><tbody>
+<tr><td><code>0x177960</code></td><td><code>0x178950</code></td><td><code>0C 00 00 0A</code></td><td><code>0C 00 00 EA</code></td></tr>
 <tr><td><code>0x177A24</code></td><td><code>0x178A14</code></td><td><code>02 00 56 E3</code></td><td><code>00 00 56 E3</code></td></tr>
 </tbody></table>
 
