@@ -86,7 +86,7 @@ _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich7
 ## `Param`
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `ActLibTbl.bin`<br>`ItemTbl.bin`<br>`MonsLibTbl.bin`<br>`SkillLibTbl.bin`<br>`TraitLibTbl.bin`<br>`TrophyDataTbl.bin` | | correct alphabetical order |
+| `MonsLibTbl.bin`<br>`SkillLibTbl.bin`<br>`ActLibTbl.bin`<br>`TraitLibTbl.bin`<br>`ItemTbl.bin`<br>`EquipEffectDataTbl.bin`<br>`TrophyDataTbl.bin`<br>`FirstKeywordTbl.bin`<br>`SecondKeywordTbl.bin` | | correct alphabetical order |
 
 ## `Layout`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
