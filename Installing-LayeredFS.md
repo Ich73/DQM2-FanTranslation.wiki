@@ -1,5 +1,6 @@
-These instructions show you how to install the latest changes on your 3DS using Luma's LayeredFS Patching.  
-If you want to install a LayeredFS Patch on Citra read [Installing on Citra (LayeredFS)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra-(LayeredFS)).
+> [!IMPORTANT]
+> These instructions show you how to install the latest changes on your 3DS using Luma's LayeredFS Patching.  
+> If you want to install a LayeredFS Patch on Citra read [Installing on Citra (LayeredFS)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra-(LayeredFS)).
 
 Navigation:
   1. [Prerequisites](#prerequisites)
@@ -71,7 +72,8 @@ To copy the required files from the CIA folder and download and apply all patche
     * Wait until the process is finished
 
 ## Update Workspace
-_Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
+> [!NOTE]
+> This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
 
 To download and apply all patches do the following.
   * Run `TranslationToolkit.exe`

@@ -1,4 +1,5 @@
-Ces instructions vous montrent comment installer [Release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) sur Citra.
+> [!IMPORTANT]
+> Ces instructions vous montrent comment installer [Release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) sur Citra.
 
 ## Prérequis
 Vous avez besoin:
@@ -10,7 +11,8 @@ Vous avez besoin:
   * [Game Patcher](https://github.com/Ich73/GamePatcher/releases/latest)
 
 ## Configuration
-_Note:_ La configuration n'est à faire qu'une seule fois. Une fois que c'est fait, vous pouvez passer à [Patching](#patching) pour mettre à jour le jeu.  
+> [!NOTE]
+> La configuration n'est à faire qu'une seule fois. Une fois que c'est fait, vous pouvez passer à [Patching](#patching) pour mettre à jour le jeu.  
 
 ### Dumping
 Tout d'abord, vous devez obtenir un fichier `.cia` _ou_ `.3ds` du jeu à partir de votre copie originale du jeu: [Dumping the Game (English)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia) _ou_ [Dumping the Game (3DS) (English)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-3ds).  

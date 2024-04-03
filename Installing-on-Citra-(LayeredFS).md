@@ -1,5 +1,6 @@
-These instructions show you how to install the latest changes on Citra using LayeredFS Patching.  
-Alternatively you can use a Release to patch a CIA or 3DS file and run it on Citra by following [Installing on Citra (Release)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra-(Release)).
+> [!IMPORTANT]
+> These instructions show you how to install the latest changes on Citra using LayeredFS Patching.  
+> Alternatively you can use a Release to patch a CIA or 3DS file and run it on Citra by following [Installing on Citra (Release)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installing-on-Citra-(Release)).
 
 Navigation:
   1. [Prerequisites](#prerequisites)
@@ -73,7 +74,8 @@ To install the game on Citra you need to do the following.
     * _Optional:_ Choose `File > Install CIA...` and select the `.cia` file of the official update 
 
 ## Update Workspace
-_Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
+> [!NOTE]
+> This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
 
 To download and apply all patches do the following.
   * Run `TranslationToolkit.exe`

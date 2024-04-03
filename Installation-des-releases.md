@@ -1,5 +1,6 @@
-Ces instructions vous montrent comment installer [Release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) sur votre 3DS avec CFW.  
-Si vous voulez installer un Release sur Citra, lisez [Installation sur Citra (Release)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installation-sur-Citra-(Release)).
+> [!IMPORTANT]
+> Ces instructions vous montrent comment installer [Release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) sur votre 3DS avec CFW.  
+> Si vous voulez installer un Release sur Citra, lisez [Installation sur Citra (Release)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Installation-sur-Citra-(Release)).
 
 ## Prérequis
 Vous avez besoin:
@@ -11,7 +12,8 @@ Vous avez besoin:
   * [Game Patcher](https://github.com/Ich73/GamePatcher/releases/latest)
 
 ## Configuration
-_Note:_ La configuration n'est à faire qu'une seule fois. Une fois que c'est fait, vous pouvez passer à [Patching](#patching) pour mettre à jour le jeu.  
+> [!NOTE]
+> La configuration n'est à faire qu'une seule fois. Une fois que c'est fait, vous pouvez passer à [Patching](#patching) pour mettre à jour le jeu.  
 
 ### Dumping
 Tout d'abord, vous devez obtenir un fichier `.cia` du jeu à partir de votre copie originale du jeu: [Dumping the Game (Ennglish)](https://github.com/Ich73/DQM2-FanTranslation/wiki/Dumping#game-cia).  
@@ -37,7 +39,8 @@ Pour appliquer les correctifs téléchargés au(x) fichier(s) `.cia` ciblés, pr
     * `all` pour supprimer tous les dossiers du répertoire courant ainsi que tous les outils téléchargés
 
 ## Installation
-_Note:_ Pour éviter de perdre votre fichier de sauvegarde, je vous recommande de faire une copie de votre sauvegarde en utilisant [Checkpoint](https://github.com/FlagBrew/Checkpoint) avant d'installer le jeu.  
+> [!WARNING]
+> Pour éviter de perdre votre fichier de sauvegarde, je vous recommande de faire une copie de votre sauvegarde en utilisant [Checkpoint](https://github.com/FlagBrew/Checkpoint) avant d'installer le jeu.  
 
 La dernière étape consiste à installer le ou les fichiers `.cia` corrigés sur votre 3DS.
   * Copiez le(s) fichier(s) `.cia` dans le dossier `/cias` sur la carte SD de votre 3DS

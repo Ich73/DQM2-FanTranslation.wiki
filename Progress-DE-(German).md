@@ -11,7 +11,9 @@ Navigation:
   8. [`NaviMap`](#navimap)
 
 ## `Message`
-_Note:_ For more information on individual files read [Message Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Message-Files).
+> [!NOTE]
+> For more information on individual files read [Message Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Message-Files).
+
 | File                    | Progress           | Done   | Comment |
 | ----------------------- | ------------------ | :----: | ------- |
 | `msg_actionhelp.binJ`   | `288/288 (100%)`   | ✓      | |
@@ -42,27 +44,35 @@ _Note:_ For more information on individual files read [Message Files](https://gi
 
 ## `Event`
 ### `Demo`
-_Note:_ Files that do not contain text are not listed. For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#demo).
+> [!NOTE]
+> Files that do not contain text are not listed. For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#demo).
+
 | File              | Progress    | Done   | Comment |
 | ----------------- | ----------- | :----: | ------- |
 | ... | ... | ... | |
 | **Total**         | `0/2905 (0%)` | `0/236` | |
 
 ### `Field`
-_Note:_ For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#field).
+> [!NOTE]
+> For more information on individual files read [Event Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Event-Files#field).
+
 | File              | Progress     | Done   | Comment |
 | ----------------- | ------------ | :----: | ------- |
 | ... | ... | ... | |
 | **Total**         | `0/10750 (0%)` | `0/203` | |
 
 ## `Banner`
-_Note:_ For more information read [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner).
+> [!NOTE]
+> For more information read [Editing the Banner](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-the-Banner).
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `banner.cgfx` | ✓ | |
 
 ## `ExeFS`
-_Note:_ For more information on individual modifications read [Code Modifications](https://github.com/Ich73/DQM2-FanTranslation/wiki/Code-Modifications).
+> [!NOTE]
+> For more information on individual modifications read [Code Modifications](https://github.com/Ich73/DQM2-FanTranslation/wiki/Code-Modifications).
+
 | Modification | Status | Comment |
 | ------------ | :----: | ------- |
 | Dialogue Buffer | ✓ | |
@@ -79,7 +89,9 @@ _Note:_ For more information on individual modifications read [Code Modification
 | `icon.bin` | ✓ | translate game title |
 
 ## `Font`
-_Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
+> [!NOTE]
+> For more information read [Editing .bcfnt Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.bcfnt-Files).
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `FontDefault.bcfnt` | ✓ | use `M`, `R` and `G` for monster sizes |
@@ -96,7 +108,9 @@ _Note:_ For more information read [Editing .bcfnt Files](https://github.com/Ich7
 | `MonsLibTbl.bin`<br>`SkillLibTbl.bin`<br>`ActLibTbl.bin`<br>`TraitLibTbl.bin`<br>`ItemTbl.bin`<br>`EquipEffectDataTbl.bin`<br>`TrophyDataTbl.bin`<br>`FirstKeywordTbl.bin`<br>`SecondKeywordTbl.bin` | ✓ | correct alphabetical order |
 
 ## `Layout`
-_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+> [!NOTE]
+> Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
@@ -139,7 +153,9 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | ... | ... | ... |
 
 ## `NaviMap`
-_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+> [!NOTE]
+> Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files. For more information read [Editing .arc Files](https://github.com/Ich73/DQM2-FanTranslation/wiki/Editing-.arc-Files).
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `hp.bclim` | ✓ | change `HP` to `LP` (Lebenspunkte) |

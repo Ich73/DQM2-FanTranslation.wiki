@@ -78,7 +78,8 @@ To view and edit a `.bclyt` Layout file do the following.
     * In the `Properties` window select the tab `Text Pane` and enter the `Text`
   * After editing the file select `File > Save As` to save the Layout file
 
-_Note 1:_ If you changed the text you need to update the 2-byte value at offset `0x4E` and set it to the value of the 2-byte value at offset `0x4C` counted from the index of the beginning of a text pane with the header `txt1`. This can be automated by the following Python code:
+> [!NOTE]
+> If you changed the text you need to update the 2-byte value at offset `0x4E` and set it to the value of the 2-byte value at offset `0x4C` counted from the index of the beginning of a text pane with the header `txt1`. This can be automated by the following Python code:
 ```python
 from os import walk
 from os.path import join, splitext
@@ -98,7 +99,8 @@ for bclyt_file in [join(dp, f) for dp, _, fn in walk('.') for f in [n for n in f
 input('Press enter to exit...')
 ```
 
-_Note 2:_ If you added images or want to change the order of appearance in case of an animation you may need to use a hex editor and change some bytes. In the hex editor you will see the names of the individual images. The value at offset `0x34` counted from the beginning of the image name holds information about the image index. You may need to mix those values up.
+> [!NOTE]
+> If you added images or want to change the order of appearance in case of an animation you may need to use a hex editor and change some bytes. In the hex editor you will see the names of the individual images. The value at offset `0x34` counted from the beginning of the image name holds information about the image index. You may need to mix those values up.
 
 
 ### Edit `.bclan` Animations

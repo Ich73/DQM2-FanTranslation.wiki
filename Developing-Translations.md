@@ -76,7 +76,8 @@ To copy the required files from the CIA folder and download and apply all patche
     * Wait until the process is finished
 
 ## Update Workspace
-_Note:_ This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
+> [!NOTE]
+> This step is only required if you want to update your workspace with the latest changes. You can skip this step if you're currently setting up your workspace for the first time.  
 
 To download and apply all patches do the following.
   * Run `TranslationToolkit.exe`
@@ -150,7 +151,8 @@ Use the `Translation Toolkit` to create all needed patches for your commit.
 Now all patches were created and you can send them to me _OR_ commit the changes and create a pull request.
 
 ## Releasing Patches
-_Note:_ This step is only required if you want to create patches like I do for the releases.
+> [!NOTE]
+> This step is only required if you want to create patches like I do for the releases.
 
 ### Prepare CIA Folder
 This step has to be done once for every language and version you want do create patches for.

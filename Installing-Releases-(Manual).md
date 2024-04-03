@@ -1,4 +1,5 @@
-These instructions show you how to install a [release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) on your 3DS with CFW.  
+> [!IMPORTANT]
+> These instructions show you how to install a [release](https://github.com/Ich73/DQM2-FanTranslation/releases/latest) on your 3DS with CFW.  
 
 ## Prerequisites
 You need:
@@ -10,7 +11,8 @@ You need:
   * [xdelta v3.1.0](https://github.com/jmacd/xdelta-gpl/releases/tag/v3.1.0)
 
 ## Setup 
-_Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.
+> [!NOTE]
+> The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.
 
 ### xdelta
 In order to use xdelta UI with this translation, you need to update the version of xdelta used for xdelta UI.
@@ -56,7 +58,8 @@ If you have a `.cia` file of the update as well you need to extract it as well.
   * Delete the `.cia` file (e.g. `DQM2-v1.1/DQM2-v1.1.cia`) or move it somewhere else to avoid problems later on
 
 ## Patching
-_Note:_ The step `Original v1.0` is mandatory. The step `Update v1.1` is optional.
+> [!NOTE]
+> The step `Original v1.0` is mandatory. The step `Update v1.1` is optional.
 
 ### Original v1.0
 First you need to unpack the previously downloaded release file.
@@ -135,7 +138,8 @@ The next step is to apply the patches.
     * Rename the created `CustomRomFS_` folder to `ExtractedRomFS`
 
 ## Rebuilding
-_Note:_ The step `Original v1.0` is mandatory. The step `Update v1.1` is optional.
+> [!NOTE]
+> The step `Original v1.0` is mandatory. The step `Update v1.1` is optional.
 
 ### Original v1.0
 Now you need to rebuild a `.cia` file that you can install on your 3DS.
@@ -156,7 +160,8 @@ To rebuild a update `.cia` file that you can install on your 3DS do the followin
     * Wait until the process is finished
 
 ## Installing
-_Note:_ To avoid losing your save file, I recommend taking a backup of your save using [Checkpoint](https://github.com/FlagBrew/Checkpoint) before installing the game.  
+> [!WARNING]
+> To avoid losing your save file, I recommend taking a backup of your save using [Checkpoint](https://github.com/FlagBrew/Checkpoint) before installing the game.  
   
 ### Original v1.0
 The last step is to install the `.cia` file on your 3DS.
